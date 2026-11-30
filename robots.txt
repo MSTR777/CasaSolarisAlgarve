@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /*{{
+Disallow: /*%7B%7B
 
 Sitemap: https://www.casasolarisalgarve.com/sitemap.xml
