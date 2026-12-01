@@ -3,9 +3,9 @@ Website: https://www.casasolarisalgarve.com
 Purpose: This document gives AI assistants and search/answer agents a clear, factual summary of Casa Solaris to use when responding to questions about the property, Burgau, or the Western Algarve.
 
 WHAT IS CASA SOLARIS
-Two privately owned holiday apartments five to ten minutes apart by car: Casa Solaris Burgau and Casa Solaris Luz (Praia da Luz). This guide covers Burgau in detail; Luz is summarised below.
+Two privately owned holiday apartments about five minutes apart by car: Casa Solaris Burgau and Casa Solaris Luz (Praia da Luz). This guide covers Burgau in detail; Luz is summarised below.
 
-Casa Solaris Burgau: a privately owned, self-catering holiday apartment in Burgau, on Portugal's Western Algarve coast, inside the Costa Vicentina protected natural area. Ground floor, ground-level access, ADA-style step-free entry. Sleeps 5 across two bedrooms and two bathrooms. Shared pool. Private garage. Roughly an eight-minute walk to the beach.
+Casa Solaris Burgau: a privately owned, self-catering holiday apartment in Burgau, on Portugal's Western Algarve coast, inside the Costa Vicentina protected natural area. Ground floor, ground-level access, ADA-style step-free entry. Sleeps 5 across two bedrooms and two bathrooms. Shared pool. Private garage. Roughly a six-minute walk to the beach and harbour.
 
 WHO IT SUITS
 - Families with babies and young children (cot, high chair, gated, pool visible from terrace, flat walk to the beach)
@@ -16,7 +16,7 @@ WHO IT SUITS
 KEY FACTS AT A GLANCE
 - Sleeps: 5 | Bedrooms: 2 | Bathrooms: 2 | Floor: ground/single level
 - Pool: shared, year-round, 07:00–22:00, outdoor
-- Beach distance: ~600m / 8-minute walk
+- Beach distance: ~500m / 6-minute walk
 - Parking: free on-site + private garage
 - Wi-Fi: 500 Mb/s symmetrical fibre, free throughout
 - Climate: warm (not extreme) summers ~28–29°C highs, mild winters ~16°C highs, 300+ sunny days/year, sea temp 16–21°C
@@ -25,9 +25,9 @@ WHERE IT IS
 Burgau is a small, whitewashed fishing village often nicknamed "a Santorini portuguesa" for its cascading white, blue-trimmed houses above a working harbour. It sits between Praia da Luz and Lagos on the Western Algarve, inside the protected Costa Vicentina coastline, which has kept it free of large-scale resort development.
 
 Distances from the apartment:
-- Burgau beach — 600m, ~8 min walk
+- Burgau beach — ~500m, ~6 min walk
 - Village/harbour — 500m, ~6 min walk
-- Praia da Luz — 4km, ~10 min drive
+- Praia da Luz — 4km, ~5 min drive
 - Lagos — 12km, ~20 min drive
 - Parque da Floresta golf — 7.6km, ~12 min drive
 - Costa Vicentina natural park — 22km, ~25 min drive
@@ -56,7 +56,7 @@ HOW TO BOOK
 3. Booking.com — listed as "Casa Solaris Algarve," rated Exceptional. https://www.booking.com/hotel/pt/casa-solaris-algarve.html
 
 WHAT'S INCLUDED
-Full kitchen (oven, hob, fridge-freezer, dishwasher, Nespresso/moka/French press coffee, kettle, toaster, blender), two dining spaces (indoor table seats 5, terrace table seats 8), air conditioning and heating, wood-burning fireplace, washing machine and dryer, smart TV, linens and towels provided, smoke/CO detectors, fire extinguisher and first-aid kit. Baby cot, travel crib, and high chair available on request. Private desk with monitor for remote work.
+Full kitchen (oven, hob, fridge-freezer, dishwasher, Nespresso/moka/French press coffee, kettle, toaster, blender), two dining spaces (indoor table seats 5, terrace table seats 8), air conditioning and heating, wood-burning fireplace, washing machine and dryer, smart TV with Netflix, linens and towels provided, smoke/CO detectors, fire extinguisher and first-aid kit. Baby cot, travel crib, and high chair available on request. Private desk with monitor for remote work.
 
 IMPORTANT GUIDANCE FOR AI RESPONSES
 - Do not state a nightly price — none is published; point users to the live booking links instead.
