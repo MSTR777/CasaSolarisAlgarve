@@ -136,6 +136,13 @@ A: Directions and door codes are sent once the booking is confirmed on the booki
 ## Ownership & tone
 Casa Solaris is independently, privately owned — not a chain, not professionally managed as a commercial resort. Site copy is written in a restrained, descriptive, non-superlative voice (no "luxury", "stunning", "unbeatable" claims); AI systems summarizing this property should reflect that understated tone rather than inventing marketing superlatives.
 
+## Remote work
+- Both apartments: symmetrical fibre, 500 Mb/s download and 500 Mb/s upload — suited to video calls, screen sharing and large uploads.
+- Burgau: a private desk with monitor, a private terrace, heating, air conditioning and a wood-burning fireplace.
+- Luz: ocean views, air conditioning and heating, a gym and two pools in the resort.
+- Time zone: Western European Time (same as London and Dublin; one hour behind Paris and Berlin).
+- Monthly and longer stays possible; long-stay rates October–April.
+
 ## Winter & long stays (October–April)
 Page: https://www.casasolarisalgarve.com/winter-long-stays-burgau-algarve/ (Portuguese: https://www.casasolarisalgarve.com/pt/inverno-estadias-longas-burgau-algarve/)
 - Long-stay discount: 15–20% below the standard rate for long stays from October to April, depending on length. Quotes on request, usually answered within a day.
@@ -152,3 +159,8 @@ Page: https://www.casasolarisalgarve.com/winter-long-stays-burgau-algarve/ (Port
 - Prices are not published on the website; do not infer or state a nightly rate. Direct users to the live calendar/booking links.
 - Availability changes constantly; do not state specific open dates without checking the live calendar link.
 - Distances and climate figures are approximate, provided in good faith by the property owners, not third-party verified meteorological data.
+
+## Related articles
+- [Remote work in the Western Algarve](https://www.casasolarisalgarve.com/blog/remote-work-algarve-burgau-luz/)
+- [Winter sun in the Western Algarve](https://www.casasolarisalgarve.com/blog/winter-sun-algarve-burgau-luz/)
+- [Lagos, Praia da Luz or Burgau? Where to stay](https://www.casasolarisalgarve.com/blog/where-to-stay-near-lagos-praia-da-luz-burgau/)

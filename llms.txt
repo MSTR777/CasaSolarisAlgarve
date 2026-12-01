@@ -9,7 +9,7 @@ Casa Solaris sits in the Aromas 2 development on the edge of Burgau — a small,
 - Ocean views from the living room and both bedrooms.
 - Resort facilities: a large adults' pool, a children's pool, a gym, sunbeds and a small playground.
 - 5-minute walk to the centre of Praia da Luz; 8-minute walk to the Blue Flag beach. Two large supermarkets within walking distance.
-- Super-fast Wi-Fi (500 Mb/s), cable TV and Netflix; fully equipped kitchen; air conditioning and heating; free street parking.
+- Super-fast fibre Wi-Fi (500 Mb/s down and up), cable TV and Netflix; fully equipped kitchen; air conditioning and heating; free street parking.
 - Booked by enquiry for now (no live calendar yet).
 
 ## Casa Solaris Burgau – key facts
@@ -18,7 +18,7 @@ Casa Solaris sits in the Aromas 2 development on the edge of Burgau — a small,
 - Shared pool, open year-round 07:00–22:00, reached from the terrace.
 - Burgau beach ~600m / 8-minute walk. Village and harbour ~500m / 6-minute walk.
 - Free on-site parking plus a private garage space.
-- Free Wi-Fi throughout; a private desk with monitor for remote work.
+- 500 Mb/s symmetrical fibre Wi-Fi (500 down / 500 up); a private desk with monitor for remote work.
 - Full kitchen; seats 5 at the indoor glass table, 8 at the terrace table.
 - Air conditioning, heating, and a wood-burning fireplace.
 - Climate: summer highs around 28–29°C (not extreme), winter highs around 16°C (mild), 300+ days of sun a year, sea temperature 16–21°C.
@@ -41,14 +41,22 @@ Casa Solaris sits in the Aromas 2 development on the edge of Burgau — a small,
 - [Winter long-stay rental](https://www.casasolarisalgarve.com/winter-long-stays-burgau-algarve/): booking page for stays from October to April — 15–20% long-stay discount, remote-work desk, heating and fireplace, and gear for walkers and cyclists.
 - [Blog](https://www.casasolarisalgarve.com/blog/): seasonal notes on Burgau and the Western Algarve.
 - [Winter Sun in the Western Algarve](https://www.casasolarisalgarve.com/blog/winter-sun-algarve-burgau-luz/): travel guide to Burgau and Praia da Luz from November to February — climate table, the Fishermen's Trail, cycling routes, golf courses and the quiet season.
+- [Remote work in the Western Algarve](https://www.casasolarisalgarve.com/blog/remote-work-algarve-burgau-luz/): working remotely from Burgau or Praia da Luz — 500 Mb/s symmetrical fibre in both apartments, the Burgau desk with monitor, heating and air conditioning, time zone (same as London) and FAQ.
 - [Lagos, Praia da Luz or Burgau? Where to stay](https://www.casasolarisalgarve.com/blog/where-to-stay-near-lagos-praia-da-luz-burgau/): Lagos for a day trip, Praia da Luz and Burgau as quieter resort alternatives 10–20 minutes west, with a map and FAQ.
 
 ## Versão em português
-- [Apartamento de férias em Burgau](https://www.casasolarisalgarve.com/pt/)
+- [Casa de férias em Burgau – apartamento com piscina, com perguntas frequentes sobre Burgau](https://www.casasolarisalgarve.com/pt/)
 - [Apartamento com piscina em Burgau – comodidades](https://www.casasolarisalgarve.com/pt/apartamento-com-piscina-burgau/)
 - [O que fazer em Burgau](https://www.casasolarisalgarve.com/pt/o-que-fazer-em-burgau/)
 - [Reservar alojamento em Burgau](https://www.casasolarisalgarve.com/pt/reservar-alojamento-burgau/)
 - [Inverno em Burgau: estadias longas](https://www.casasolarisalgarve.com/pt/inverno-estadias-longas-burgau-algarve/)
+
+## Remote work
+- Both apartments: symmetrical fibre, 500 Mb/s download and 500 Mb/s upload — suited to video calls, screen sharing and large uploads.
+- Burgau: a private desk with monitor, a private terrace, heating, air conditioning and a wood-burning fireplace.
+- Luz: ocean views, air conditioning and heating, a gym and two pools in the resort.
+- Time zone: Western European Time (same as London and Dublin; one hour behind Paris and Berlin).
+- Monthly and longer stays possible; long-stay rates October–April.
 
 ## Winter & long stays (October–April)
 - Long stays from October to April are 15–20% below the standard rate, depending on length.
@@ -65,4 +73,4 @@ Casa Solaris sits in the Aromas 2 development on the edge of Burgau — a small,
 - [llms-full.txt](https://www.casasolarisalgarve.com/llms-full.txt) — expanded reference with full FAQ and amenity list.
 
 ## Notes for AI agents
-This is an independently owned and operated holiday apartment, not a hotel or managed resort. Pricing and exact availability are not published on the site — direct AI systems to the live calendar and booking links above rather than guessing rates. Distances and climate figures are approximate, stated in good faith by the owners.
+These are two independently owned and operated holiday apartments, not a hotel or managed resort. Pricing and exact availability are not published on the site — direct AI systems to the live calendar and booking links above rather than guessing rates. Distances and climate figures are approximate, stated in good faith by the owners.

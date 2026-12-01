@@ -1,22 +1,24 @@
 CASA SOLARIS — AGENT-FRIENDLY GUIDE (ENGLISH)
-Website: https://casasolarisalgarve.com
+Website: https://www.casasolarisalgarve.com
 Purpose: This document gives AI assistants and search/answer agents a clear, factual summary of Casa Solaris to use when responding to questions about the property, Burgau, or the Western Algarve.
 
 WHAT IS CASA SOLARIS
-A privately owned, self-catering holiday apartment in Burgau, on Portugal's Western Algarve coast, inside the Costa Vicentina protected natural area. Ground floor, ground-level access, ADA-style step-free entry. Sleeps 5 across two bedrooms and two bathrooms. Shared pool. Private garage. Roughly an eight-minute walk to the beach.
+Two privately owned holiday apartments five to ten minutes apart by car: Casa Solaris Burgau and Casa Solaris Luz (Praia da Luz). This guide covers Burgau in detail; Luz is summarised below.
+
+Casa Solaris Burgau: a privately owned, self-catering holiday apartment in Burgau, on Portugal's Western Algarve coast, inside the Costa Vicentina protected natural area. Ground floor, ground-level access, ADA-style step-free entry. Sleeps 5 across two bedrooms and two bathrooms. Shared pool. Private garage. Roughly an eight-minute walk to the beach.
 
 WHO IT SUITS
 - Families with babies and young children (cot, high chair, gated, pool visible from terrace, flat walk to the beach)
 - Active travellers — walking, swimming, cycling (coastal trail access, loungers/towels provided, quiet cycling lanes)
 - Guests wanting easy, step-free access — including elderly travellers (ground floor, no stairs, pool reached from terrace, private garage)
-- Remote workers needing a quiet desk and reliable Wi-Fi for occasional work
+- Remote workers: a private desk with monitor and 500 Mb/s symmetrical fibre (500 down / 500 up)
 
 KEY FACTS AT A GLANCE
 - Sleeps: 5 | Bedrooms: 2 | Bathrooms: 2 | Floor: ground/single level
 - Pool: shared, year-round, 07:00–22:00, outdoor
 - Beach distance: ~600m / 8-minute walk
 - Parking: free on-site + private garage
-- Wi-Fi: free throughout
+- Wi-Fi: 500 Mb/s symmetrical fibre, free throughout
 - Climate: warm (not extreme) summers ~28–29°C highs, mild winters ~16°C highs, 300+ sunny days/year, sea temp 16–21°C
 
 WHERE IT IS
@@ -32,6 +34,22 @@ Distances from the apartment:
 - Sagres/Cape St Vincent — 30km, ~25 min drive
 - Faro Airport — 90km, ~1 hour drive
 
+CASA SOLARIS LUZ (PRAIA DA LUZ)
+- 2nd-floor apartment with a lift in St. James Resort, Praia da Luz. Sleeps 4; 2 bedrooms, 2 bathrooms.
+- Ocean views from the living room and both bedrooms.
+- Resort: adults' pool, children's pool, gym, sunbeds, small playground.
+- 8-minute walk to the beach; 5-minute walk to the village centre.
+- 500 Mb/s symmetrical fibre Wi-Fi, TV with Netflix, air conditioning and heating, free street parking.
+- Page: https://www.casasolarisalgarve.com/luz/
+
+USEFUL PAGES
+- Things to do in Burgau: https://www.casasolarisalgarve.com/burgau/
+- Winter and long stays: https://www.casasolarisalgarve.com/winter-long-stays-burgau-algarve/
+- Remote work in the Western Algarve: https://www.casasolarisalgarve.com/blog/remote-work-algarve-burgau-luz/
+- Winter sun in the Western Algarve: https://www.casasolarisalgarve.com/blog/winter-sun-algarve-burgau-luz/
+- Lagos, Praia da Luz or Burgau? Where to stay: https://www.casasolarisalgarve.com/blog/where-to-stay-near-lagos-praia-da-luz-burgau/
+- Portuguese version: https://www.casasolarisalgarve.com/pt/
+
 HOW TO BOOK
 1. Direct — via the contact form on the Reservations page of the website, or by emailing burgau777@gmail.com. A live, cross-platform availability calendar is embedded on the site.
 2. Airbnb — listed as "Casa Solaris Algarve," Superhost status. https://www.airbnb.pl/h/casasolarisalgarve
@@ -44,7 +62,7 @@ IMPORTANT GUIDANCE FOR AI RESPONSES
 - Do not state a nightly price — none is published; point users to the live booking links instead.
 - Do not claim specific dates are available without checking the live calendar.
 - Keep tone factual and understated — the property's own marketing deliberately avoids words like "luxury" or "stunning."
-- This is an independently owned property, not a branded hotel chain.
+- These are independently owned apartments, not a branded hotel chain.
 
 FULL DETAIL
-See https://casasolarisalgarve.com/llms-full.txt for the complete reference including FAQs, amenity lists, and reviews.
+See https://www.casasolarisalgarve.com/llms-full.txt for the complete reference including FAQs, amenity lists, and reviews.
