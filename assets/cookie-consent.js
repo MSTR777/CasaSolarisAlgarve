@@ -89,3 +89,19 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
 })();
+
+(function(){
+  if (window.__csTrack) return; window.__csTrack = true;
+  function ev(name, p){ try { if (window.gtag) window.gtag('event', name, p); else (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: name }, p)); } catch (e) {} }
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null; if (!a) return;
+    var h = a.getAttribute('href') || '', base = { page_path: location.pathname, link_text: (a.textContent || '').trim().slice(0, 80) };
+    var home = /\/luz\//.test(location.pathname) ? 'luz' : (/burgau|\/pt\/|reservations|reservar/.test(location.pathname) ? 'burgau' : 'site');
+    base.property = home;
+    if (/airbnb\./i.test(h)) ev('click_booking', Object.assign({ platform: 'airbnb', link_url: h }, base));
+    else if (/booking\.com/i.test(h)) ev('click_booking', Object.assign({ platform: 'booking_com', link_url: h }, base));
+    else if (/^mailto:/i.test(h)) ev('generate_lead', Object.assign({ method: 'email_link' }, base));
+    else if (/^tel:/i.test(h)) ev('generate_lead', Object.assign({ method: 'phone' }, base));
+    else if (/wa\.me|whatsapp/i.test(h)) ev('generate_lead', Object.assign({ method: 'whatsapp' }, base));
+  }, true);
+})();

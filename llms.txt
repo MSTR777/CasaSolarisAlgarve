@@ -5,7 +5,7 @@
 Casa Solaris sits in the Aromas 2 development on the edge of Burgau — a small, whitewashed fishing village on the Costa Vicentina protected coastline, sometimes called "a Santorini portuguesa." The apartment is ground-floor and step-free, with a private terrace, a shared pool open year-round, and a private garage. It suits families with young children, walkers/swimmers/cyclists, and guests who want step-free, easy-access accommodation.
 
 ## Casa Solaris Luz (Praia da Luz)
-- 2nd-floor apartment with a lift in St. James Resort, Praia da Luz. Sleeps 4; 2 bedrooms, 2 bathrooms.
+- 2nd-floor apartment with a lift in St. James Resort, Praia da Luz (8600-174 Luz). Sleeps 4; 2 bedrooms (one with a king-size double bed, one with two single beds that can be joined), 2 bathrooms.
 - Ocean views from the living room and both bedrooms.
 - Resort facilities: a large adults' pool, a children's pool, a gym, sunbeds and a small playground.
 - 5-minute walk to the centre of Praia da Luz; 8-minute walk to the Blue Flag beach. Two large supermarkets within walking distance.
@@ -45,11 +45,17 @@ Casa Solaris sits in the Aromas 2 development on the edge of Burgau — a small,
 - [Lagos, Praia da Luz or Burgau? Where to stay](https://www.casasolarisalgarve.com/blog/where-to-stay-near-lagos-praia-da-luz-burgau/): Lagos for a day trip, Praia da Luz and Burgau as quieter resort alternatives 10–20 minutes west, with a map and FAQ.
 
 ## Versão em português
-- [Casa de férias em Burgau – apartamento com piscina, com perguntas frequentes sobre Burgau](https://www.casasolarisalgarve.com/pt/)
+- [Início: as duas casas (Burgau e Praia da Luz)](https://www.casasolarisalgarve.com/pt/)
+- [Casa de férias em Burgau – apartamento com piscina, com perguntas frequentes sobre Burgau](https://www.casasolarisalgarve.com/pt/apartamento-burgau/)
+- [Casa Solaris Luz – apartamento com vista mar na Praia da Luz](https://www.casasolarisalgarve.com/pt/luz/)
 - [Apartamento com piscina em Burgau – comodidades](https://www.casasolarisalgarve.com/pt/apartamento-com-piscina-burgau/)
 - [O que fazer em Burgau](https://www.casasolarisalgarve.com/pt/o-que-fazer-em-burgau/)
 - [Reservar alojamento em Burgau](https://www.casasolarisalgarve.com/pt/reservar-alojamento-burgau/)
 - [Inverno em Burgau: estadias longas](https://www.casasolarisalgarve.com/pt/inverno-estadias-longas-burgau-algarve/)
+- [Blog em português](https://www.casasolarisalgarve.com/pt/blog/)
+- [Trabalho à distância no Barlavento Algarvio](https://www.casasolarisalgarve.com/pt/blog/trabalho-a-distancia-algarve-burgau-luz/)
+- [Sol de inverno no Barlavento Algarvio](https://www.casasolarisalgarve.com/pt/blog/sol-de-inverno-algarve-burgau-luz/)
+- [Lagos, Praia da Luz ou Burgau?](https://www.casasolarisalgarve.com/pt/blog/onde-ficar-perto-de-lagos-praia-da-luz-burgau/)
 
 ## Remote work
 - Both apartments: symmetrical fibre, 500 Mb/s download and 500 Mb/s upload — suited to video calls, screen sharing and large uploads.
@@ -70,6 +76,7 @@ Casa Solaris sits in the Aromas 2 development on the edge of Burgau — a small,
 
 ## Agent-friendly guides
 - [Agent-friendly version (EN)](https://www.casasolarisalgarve.com/agent-guide-en.txt) — full plain-text guide for AI agents and assistants.
+- [Versão para agentes de IA (PT)](https://www.casasolarisalgarve.com/agent-guide-pt.txt) — guia factual em português.
 - [llms-full.txt](https://www.casasolarisalgarve.com/llms-full.txt) — expanded reference with full FAQ and amenity list.
 
 ## Notes for AI agents

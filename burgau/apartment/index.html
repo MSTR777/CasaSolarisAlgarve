@@ -16,7 +16,7 @@
     var inPT = /^(Europe\/Lisbon|Atlantic\/Madeira|Atlantic\/Azores)$/.test(tz);
     var wantsPT = saved ? saved === 'pt' : (/(^|,)pt/.test(langs) || inPT);
     if (wantsPT) {
-      var map = { '/burgau/apartment/': '/pt/', '/burgau/amenities/': '/pt/apartamento-com-piscina-burgau/', '/burgau/': '/pt/o-que-fazer-em-burgau/', '/reservations/': '/pt/reservar-alojamento-burgau/', '/winter-long-stays-burgau-algarve/': '/pt/inverno-estadias-longas-burgau-algarve/' };
+      var map = { '/': '/pt/', '/luz/': '/pt/luz/', '/burgau/apartment/': '/pt/apartamento-burgau/', '/burgau/amenities/': '/pt/apartamento-com-piscina-burgau/', '/burgau/': '/pt/o-que-fazer-em-burgau/', '/reservations/': '/pt/reservar-alojamento-burgau/', '/winter-long-stays-burgau-algarve/': '/pt/inverno-estadias-longas-burgau-algarve/' };
       var p = location.pathname.replace(/index\.html$/, ''); if (p.slice(-1) !== '/') p += '/';
       var h = (location.hash || '').replace(/^#\/?/, '');
       var hp = { 'amenities': map['/amenities/'], 'burgau': map['/burgau/'], 'reservations': map['/reservations/'] };
@@ -50,7 +50,7 @@
   <meta name="keywords" content="Casa Solaris Burgau, holiday apartment in Burgau Algarve, Burgau self-catering accommodation, 2 bedroom apartment Burgau, holiday rentals near Burgau beach, Western Algarve family accommodation, book direct Burgau, Costa Vicentina, sea view apartment Portugal">
   <link rel="canonical" href="https://www.casasolarisalgarve.com/burgau/apartment/">
   <link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/burgau/apartment/">
-  <link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/">
+  <link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/apartamento-burgau/">
   <link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/burgau/apartment/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Casa Solaris">
@@ -1538,7 +1538,7 @@ class Component extends DCLogic {
   smoobuCalendarUrl = 'https://login.smoobu.com/en/cockpit/widget/show-calendar-iframe/3120931/079e33183035a3e3743d47bd27f5430cca2319415d007e208eebf28d2238abc1';
   siteLang = 'en';
   siteUrls = {
-    home: { en: '/burgau/apartment/', pt: '/pt/' },
+    home: { en: '/burgau/apartment/', pt: '/pt/apartamento-burgau/' },
     tips: { en: '/burgau/amenities/', pt: '/pt/apartamento-com-piscina-burgau/' },
     burgau: { en: '/burgau/', pt: '/pt/o-que-fazer-em-burgau/' },
     stay: { en: '/reservations/', pt: '/pt/reservar-alojamento-burgau/' }
@@ -1676,7 +1676,7 @@ class Component extends DCLogic {
     lines.push(message || '(no message entered)');
     const body = encodeURIComponent(lines.join('\n'));
     if (typeof window !== 'undefined') {
-      window.location.href = 'mailto:burgau777@gmail.com?subject=' + subject + '&body=' + body;
+      try { if (window.gtag) window.gtag('event', 'generate_lead', { method: 'contact_form', form_location: location.pathname }); } catch (e) {} window.location.href = 'mailto:burgau777@gmail.com?subject=' + subject + '&body=' + body;
     }
   }
 
@@ -1754,7 +1754,7 @@ class Component extends DCLogic {
   }
 
   blogHref() {
-    return this.isProd() ? '/blog/' : 'Casa%20Solaris%20Blog.dc.html';
+    const pt = this.siteLang === 'pt'; return this.isProd() ? (pt ? '/pt/blog/' : '/blog/') : (pt ? 'Casa%20Solaris%20Blog%20PT.dc.html' : 'Casa%20Solaris%20Blog.dc.html');
   }
 
   winterHref() {

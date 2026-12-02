@@ -16,7 +16,7 @@
     var inPT = /^(Europe\/Lisbon|Atlantic\/Madeira|Atlantic\/Azores)$/.test(tz);
     var wantsPT = saved ? saved === 'pt' : (/(^|,)pt/.test(langs) || inPT);
     if (wantsPT) {
-      var map = { '/burgau/apartment/': '/pt/', '/burgau/amenities/': '/pt/apartamento-com-piscina-burgau/', '/burgau/': '/pt/o-que-fazer-em-burgau/', '/reservations/': '/pt/reservar-alojamento-burgau/', '/winter-long-stays-burgau-algarve/': '/pt/inverno-estadias-longas-burgau-algarve/' };
+      var map = { '/': '/pt/', '/luz/': '/pt/luz/', '/burgau/apartment/': '/pt/apartamento-burgau/', '/burgau/amenities/': '/pt/apartamento-com-piscina-burgau/', '/burgau/': '/pt/o-que-fazer-em-burgau/', '/reservations/': '/pt/reservar-alojamento-burgau/', '/winter-long-stays-burgau-algarve/': '/pt/inverno-estadias-longas-burgau-algarve/' };
       var p = location.pathname.replace(/index\.html$/, ''); if (p.slice(-1) !== '/') p += '/';
       var h = (location.hash || '').replace(/^#\/?/, '');
       var hp = { 'amenities': map['/amenities/'], 'burgau': map['/burgau/'], 'reservations': map['/reservations/'] };
@@ -48,9 +48,10 @@
   <title>Casa Solaris Burgau &amp; Praia da Luz – Pool &amp; Beach Apartments</title>
   <meta name="description" content="Casa Solaris: two pool apartments in Burgau and Praia da Luz, Algarve. Magnificent beaches within walking distance, 500 Mb/s Wi-Fi. Check dates and book direct.">
   <link rel="canonical" href="https://www.casasolarisalgarve.com/">
-  <link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/">
-  <link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/">
-  <meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/">
+<link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/">
+<link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/">
+    <meta name="robots" content="index, follow, max-image-preview:large">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Casa Solaris">
   <meta property="og:url" content="https://www.casasolarisalgarve.com/">
@@ -235,7 +236,7 @@
       </div>
       <a href="/blog/" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; white-space:nowrap; color:var(--cs-umber);" style-hover="color:var(--cs-terracotta);">Blog</a>
       <a href="/reservations/" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; white-space:nowrap; color:var(--cs-parchment); background:var(--cs-terracotta); padding:11px 22px; border-radius:3px;" style-hover="background:var(--cs-sunset); color:var(--cs-parchment);">Check availability</a>
-      <span style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; color:var(--cs-umber); border:1px solid rgba(74,27,12,0.22); padding:9px 11px; border-radius:3px;">EN</span>
+      <span style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; color:var(--cs-umber); border:1px solid rgba(74,27,12,0.22); padding:9px 11px; border-radius:3px;">EN</span><a href="/pt/" hreflang="pt" lang="pt" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; color:var(--color-text-secondary); padding:9px 6px;" style-hover="color:var(--cs-terracotta);">PT</a>
     </nav>
 
     <button type="button" class="cs-nav-toggle" onClick="{{ toggleMobile }}" aria-label="Menu" style="align-items:center; justify-content:center; width:44px; height:44px; margin:-8px -8px -8px 0; background:transparent; border:0; cursor:pointer; color:var(--cs-umber);">

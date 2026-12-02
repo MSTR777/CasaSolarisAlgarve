@@ -16,7 +16,7 @@
     var inPT = /^(Europe\/Lisbon|Atlantic\/Madeira|Atlantic\/Azores)$/.test(tz);
     var wantsPT = saved ? saved === 'pt' : (/(^|,)pt/.test(langs) || inPT);
     if (wantsPT) {
-      var map = { '/burgau/apartment/': '/pt/', '/burgau/amenities/': '/pt/apartamento-com-piscina-burgau/', '/burgau/': '/pt/o-que-fazer-em-burgau/', '/reservations/': '/pt/reservar-alojamento-burgau/', '/winter-long-stays-burgau-algarve/': '/pt/inverno-estadias-longas-burgau-algarve/' };
+      var map = { '/': '/pt/', '/luz/': '/pt/luz/', '/burgau/apartment/': '/pt/apartamento-burgau/', '/burgau/amenities/': '/pt/apartamento-com-piscina-burgau/', '/burgau/': '/pt/o-que-fazer-em-burgau/', '/reservations/': '/pt/reservar-alojamento-burgau/', '/winter-long-stays-burgau-algarve/': '/pt/inverno-estadias-longas-burgau-algarve/' };
       var p = location.pathname.replace(/index\.html$/, ''); if (p.slice(-1) !== '/') p += '/';
       var h = (location.hash || '').replace(/^#\/?/, '');
       var hp = { 'amenities': map['/amenities/'], 'burgau': map['/burgau/'], 'reservations': map['/reservations/'] };
@@ -49,6 +49,9 @@
   <meta name="description" content="Looking for the best alternative to Lagos in the Algarve? Praia da Luz and Burgau, 15 minutes west, offer resort beaches, a seafront promenade and quiet village life. Explore Lagos by day, stay in Luz or Burgau.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="https://www.casasolarisalgarve.com/blog/where-to-stay-near-lagos-praia-da-luz-burgau/">
+<link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/blog/where-to-stay-near-lagos-praia-da-luz-burgau/">
+<link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/blog/onde-ficar-perto-de-lagos-praia-da-luz-burgau/">
+<link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/blog/where-to-stay-near-lagos-praia-da-luz-burgau/">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Casa Solaris">
   <meta property="og:locale" content="en_GB">
@@ -329,6 +332,8 @@
     <section id="best-of-both" style="scroll-margin-top:90px;">
       <h2 class="bp-h2" style="font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:30px; line-height:1.25; letter-spacing:0.03em; text-transform:uppercase; color:var(--cs-umber); margin:0 0 22px; text-wrap:balance;">The Best of Both Worlds: The Best Alternative to Lagos in the Algarve</h2>
       <p style="font-size:18px; line-height:1.85; margin:0 0 20px; text-wrap:pretty;">You don't have to miss out on everything Lagos has to offer—enjoy its energy, boutiques, and marina on a leisurely day trip. But when it comes to where you wake up and unwind, choose a setting designed for true relaxation. Skip the urban bustle and embrace the smart alternative: explore Lagos by day, and stay in Luz or Burgau.</p>
+      <p style="font-size:18px; line-height:1.85; margin:0 0 20px; text-wrap:pretty;">Both apartments are set up for the cooler months as well as summer: heating and air conditioning, a TV with Netflix, and symmetrical 500 Mbps fibre (500 Mbps download, 500 Mbps upload) for video calls and <a href="/blog/remote-work-algarve-burgau-luz/" style="text-decoration:underline; text-underline-offset:3px;">remote work</a>.</p>
+      <p style="font-size:17px; line-height:1.7; margin:0 0 40px;"><a href="/winter-long-stays-burgau-algarve/" style="font-weight:bold; text-decoration:underline; text-underline-offset:3px;">Planning a month or more between October and April? See winter and long stays in Burgau and Luz →</a></p>
       <div class="bp-wide" style="position:relative; left:50%; transform:translateX(-50%); width:min(1120px, calc(100vw - 48px)); margin:0 0 32px;"><div class="bp-gal" style="display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:12px;"><figure style="margin:0;"><img src="/images/web/lagos-old-town-night.jpg" alt="A cobbled street in the old town of Lagos at night" loading="lazy" decoding="async" style="display:block; width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:3px;"></figure><figure style="margin:0;"><img src="/images/web/lagos-seafront-monument.jpg" alt="The statue on the seafront in Lagos" loading="lazy" decoding="async" style="display:block; width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:3px;"></figure><figure style="margin:0;"><img src="/images/web/lagos-bay.jpg" alt="The seafront road along the bay in Lagos, lined with palms" loading="lazy" decoding="async" style="display:block; width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:3px;"></figure><figure style="margin:0;"><img src="/images/web/luz-promenade.jpg" alt="The mosaic promenade along the seafront at Praia da Luz" loading="lazy" decoding="async" style="display:block; width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:3px;"></figure><figure style="margin:0;"><img src="/images/burgau-sunset-rooftops.jpg" alt="A red scooter in a whitewashed lane in Burgau" loading="lazy" decoding="async" style="display:block; width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:3px;"></figure><figure style="margin:0;"><img src="/images/web/luz-sunset.jpg" alt="Sunset from the balcony at Casa Solaris Luz" loading="lazy" decoding="async" style="display:block; width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:3px;"></figure></div></div>
     </section>
 
@@ -381,7 +386,7 @@
         <ul style="list-style:none; margin:0 0 30px; padding:16px 0; display:flex; flex-wrap:wrap; gap:10px 26px; border-top:0.5px solid rgba(250,246,238,0.14); border-bottom:0.5px solid rgba(250,246,238,0.14); font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--cs-parchment);">
           <li>2 bedrooms each</li>
           <li>Pools at both</li>
-          <li>8 min to the beach</li>
+          <li>500 Mbps up &amp; down</li>
           <li>Book direct</li>
         </ul>
         <div style="display:flex; flex-wrap:wrap; gap:14px; margin:0 0 20px;">

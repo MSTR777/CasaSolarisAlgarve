@@ -16,7 +16,7 @@
     var inPT = /^(Europe\/Lisbon|Atlantic\/Madeira|Atlantic\/Azores)$/.test(tz);
     var wantsPT = saved ? saved === 'pt' : (/(^|,)pt/.test(langs) || inPT);
     if (wantsPT) {
-      var map = { '/burgau/apartment/': '/pt/', '/burgau/amenities/': '/pt/apartamento-com-piscina-burgau/', '/burgau/': '/pt/o-que-fazer-em-burgau/', '/reservations/': '/pt/reservar-alojamento-burgau/', '/winter-long-stays-burgau-algarve/': '/pt/inverno-estadias-longas-burgau-algarve/' };
+      var map = { '/': '/pt/', '/luz/': '/pt/luz/', '/burgau/apartment/': '/pt/apartamento-burgau/', '/burgau/amenities/': '/pt/apartamento-com-piscina-burgau/', '/burgau/': '/pt/o-que-fazer-em-burgau/', '/reservations/': '/pt/reservar-alojamento-burgau/', '/winter-long-stays-burgau-algarve/': '/pt/inverno-estadias-longas-burgau-algarve/' };
       var p = location.pathname.replace(/index\.html$/, ''); if (p.slice(-1) !== '/') p += '/';
       var h = (location.hash || '').replace(/^#\/?/, '');
       var hp = { 'amenities': map['/amenities/'], 'burgau': map['/burgau/'], 'reservations': map['/reservations/'] };
@@ -49,6 +49,9 @@
   <meta name="description" content="Working remotely from Burgau or Praia da Luz: 500 Mbps symmetrical fibre, a dedicated desk, heating and air conditioning, and the beach after work.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="https://www.casasolarisalgarve.com/blog/remote-work-algarve-burgau-luz/">
+<link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/blog/remote-work-algarve-burgau-luz/">
+<link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/blog/trabalho-a-distancia-algarve-burgau-luz/">
+<link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/blog/remote-work-algarve-burgau-luz/">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Casa Solaris">
   <meta property="og:locale" content="en_GB">
@@ -414,6 +417,7 @@
 </div>
 </section>
 
+    <p style="font-size:18px; line-height:1.85; margin:0 0 32px; text-wrap:pretty;">Heating, a TV with Netflix and 500 Mbps fibre up and down in both apartments. <a href="/winter-long-stays-burgau-algarve/" style="font-weight:bold; text-decoration:underline; text-underline-offset:3px;">See winter and long stays in Burgau and Luz →</a></p>
     <footer style="display:flex; gap:20px; align-items:flex-start; padding:26px 0 0; border-top:0.5px solid rgba(153,60,29,0.18); margin:0 0 24px;">
       <svg width="44" height="44" viewBox="0 0 66 66" aria-hidden="true" style="flex:none;">
         <g transform="translate(33 33)">

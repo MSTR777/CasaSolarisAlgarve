@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="content-language" content="pt">
+<script>
+(function () {
+  try {
+    if (!/casasolarisalgarve\.com$/.test(location.hostname)) return;
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'en' || q === 'pt') localStorage.setItem('cs_lang', q);
+    if (/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) return;
+    var saved = localStorage.getItem('cs_lang');
+    var langs = (navigator.languages || [navigator.language || '']).join(',').toLowerCase();
+    var tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || '');
+    var inPT = /^(Europe\/Lisbon|Atlantic\/Madeira|Atlantic\/Azores)$/.test(tz);
+    var wantsPT = saved ? saved === 'pt' : (/(^|,)pt/.test(langs) || inPT);
+    if (wantsPT) {
+      var map = { '/': '/pt/', '/luz/': '/pt/luz/', '/burgau/apartment/': '/pt/apartamento-burgau/', '/burgau/amenities/': '/pt/apartamento-com-piscina-burgau/', '/burgau/': '/pt/o-que-fazer-em-burgau/', '/reservations/': '/pt/reservar-alojamento-burgau/', '/winter-long-stays-burgau-algarve/': '/pt/inverno-estadias-longas-burgau-algarve/' };
+      var p = location.pathname.replace(/index\.html$/, ''); if (p.slice(-1) !== '/') p += '/';
+      var h = (location.hash || '').replace(/^#\/?/, '');
+      var hp = { 'amenities': map['/amenities/'], 'burgau': map['/burgau/'], 'reservations': map['/reservations/'] };
+      if (map[p]) location.replace(map[p] + (location.hash || ''));
+    }
+  } catch (e) {}
+})();
+</script>
+<!-- Consent Mode v2 defaults (before GTM) -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var c=null;try{c=JSON.parse(localStorage.getItem('cs-consent'))}catch(e){}var a=c&&c.analytics?'granted':'denied',m=c&&c.marketing?'granted':'denied';gtag('consent','default',{analytics_storage:a,ad_storage:m,ad_user_data:m,ad_personalization:m,functionality_storage:'granted',security_storage:'granted',wait_for_update:500});})();</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KV9BSFQJ');</script>
+<!-- End Google Tag Manager -->
+<script src="/assets/cookie-consent.js" defer></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ENQR9VC8M3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ENQR9VC8M3');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>Sol de inverno no Algarve: Burgau e Luz, novembro a fevereiro | Casa Solaris</title>
+  <meta name="description" content="Como é o inverno no Barlavento Algarvio? Cerca de 16–19 °C, cinco a seis horas de sol e quase dez horas de luz, com caminhadas, ciclismo e golfe perto de Burgau e da Luz.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://www.casasolarisalgarve.com/pt/blog/sol-de-inverno-algarve-burgau-luz/">
+<link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/blog/winter-sun-algarve-burgau-luz/">
+<link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/blog/sol-de-inverno-algarve-burgau-luz/">
+<link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/blog/winter-sun-algarve-burgau-luz/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Casa Solaris">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:url" content="https://www.casasolarisalgarve.com/pt/blog/sol-de-inverno-algarve-burgau-luz/">
+  <meta property="og:title" content="Sol de inverno no Barlavento Algarvio: porque é que Burgau e a Luz brilham de novembro a fevereiro">
+  <meta property="og:description" content="Como é o inverno no Barlavento Algarvio? Cerca de 16–19 °C, cinco a seis horas de sol e quase dez horas de luz, com caminhadas, ciclismo e golfe perto de Burgau e da Luz.">
+  <meta property="og:image" content="https://www.casasolarisalgarve.com/images/blog-burgau-harbour-boats-sunset.jpg">
+  <meta property="og:image:width" content="2000">
+  <meta property="og:image:height" content="1500">
+  <meta property="og:image:alt" content="Fishing boats on the slipway at Burgau harbour in the late-afternoon sun">
+  <meta property="article:published_time" content="2026-11-08T09:00:00+00:00">
+  <meta property="article:modified_time" content="2026-11-08T09:00:00+00:00">
+  <meta property="article:section" content="Seasons">
+  <meta property="article:tag" content="Algarve in winter">
+  <meta property="article:tag" content="Fishermen's Trail">
+  <meta property="article:tag" content="Burgau">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sol de inverno no Barlavento Algarvio: porque é que Burgau e a Luz brilham de novembro a fevereiro">
+  <meta name="twitter:description" content="Como é o inverno no Barlavento Algarvio? Cerca de 16–19 °C, cinco a seis horas de sol e quase dez horas de luz, com caminhadas, ciclismo e golfe perto de Burgau e da Luz.">
+  <meta name="twitter:image" content="https://www.casasolarisalgarve.com/images/blog-burgau-harbour-boats-sunset.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link rel="stylesheet" href="/assets/casa-solaris.css">
+  <style>
+    body { margin: 0; background: var(--cs-parchment); -webkit-font-smoothing: antialiased; }
+    a { color: var(--cs-terracotta); text-decoration: none; }
+    a:hover { color: var(--cs-sunset); }
+    * { box-sizing: border-box; }
+    img { max-width: 100%; }
+    .cs-nav-toggle { display: none; }
+    @media (max-width: 860px) {
+      .cs-nav-links { display: none !important; }
+      .cs-nav-toggle { display: flex !important; }
+      .cs-grid-3 { grid-template-columns: 1fr !important; }
+      .bp-h1 { font-size: 34px !important; }
+      .bp-book { grid-template-columns: 1fr !important; }
+      .bp-book > div:nth-child(2) { min-height: 240px !important; }
+      .bp-book-body { padding: 36px 26px 38px !important; }
+    }
+    @media (max-width: 700px) {
+      .bp-pair, .bp-related { grid-template-columns: 1fr !important; }
+    }
+    @media (max-width: 600px) {
+      .bp-wrap { padding-left: 20px !important; padding-right: 20px !important; }
+      .bp-hero { height: 52vh !important; min-height: 300px !important; }
+      .bp-h1 { font-size: 30px !important; line-height: 1.16 !important; letter-spacing: 0 !important; }
+      .bp-dek { font-size: 19px !important; margin-bottom: 18px !important; }
+      .bp-body .bp-crumb li { font-size: 12px !important; }
+      .bp-lead { font-size: 22px !important; }
+      .bp-h2 { font-size: 24px !important; }
+      .bp-body p:not([style*="uppercase"]), .bp-body li { font-size: 17px !important; }
+      .bp-wide { width: calc(100vw - 0px) !important; }
+      .bp-table th, .bp-table td { padding: 12px 10px !important; font-size: 14px !important; }
+    }
+  
+    summary::-webkit-details-marker { display: none; }
+    details[open] > summary .faq-plus { transform: rotate(45deg); }
+
+    @media (max-width: 1080px) { .cs-nav-links { display: none !important; } .cs-nav-toggle { display: flex !important; } }
+
+    .cs-dd-menu { display: flex !important; opacity: 0; visibility: hidden; transform: translateY(-6px); pointer-events: none; transition: opacity 180ms cubic-bezier(0.22,0.61,0.36,1) 120ms, transform 220ms cubic-bezier(0.22,0.61,0.36,1) 120ms, visibility 0s linear 340ms; }
+    .cs-dd:hover > .cs-dd-menu, .cs-dd:focus-within > .cs-dd-menu { opacity: 1; visibility: visible; transform: translateY(0); pointer-events: auto; transition-delay: 0s, 0s, 0s; }
+    .cs-dd > a svg { transition: transform 220ms cubic-bezier(0.22,0.61,0.36,1); }
+    .cs-dd:hover > a svg, .cs-dd:focus-within > a svg { transform: rotate(180deg); }
+    .cs-dd-item > span:first-child { transition: background 180ms ease, transform 180ms ease; }
+    .cs-dd-item:hover > span:first-child { background: #FFFDF8 !important; transform: scale(1.06); }
+    @media (prefers-reduced-motion: reduce) { .cs-dd-menu, .cs-dd > a svg { transition: none !important; } }
+
+    @media (max-width: 860px) { .cs-foot5 { grid-template-columns: 1fr 1fr !important; gap: 32px 24px !important; } .cs-foot5 > :first-child { grid-column: 1 / -1 !important; } }
+
+    @media (max-width: 860px) { .cs-foot5 > :first-child { grid-row: auto !important; } .cs-foot-desc, .cs-foot-ben { grid-column: 1 / -1 !important; } .cs-foot-ben ul { grid-template-columns: 1fr 1fr !important; } .cs-foot-desc ul { grid-template-columns: 1fr !important; } .cs-foot-bottom { grid-template-columns: 1fr !important; justify-items: center !important; text-align: center !important; } }
+
+    .cs-nav-toggle svg.cs-x ~ svg { display: none; }
+</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://www.casasolarisalgarve.com/pt/blog/sol-de-inverno-algarve-burgau-luz/#article",
+        "headline": "Sol de inverno no Barlavento Algarvio: porque é que Burgau e a Luz brilham de novembro a fevereiro",
+        "alternativeHeadline": "Tardes amenas, quase dez horas de luz e uma costa feita para caminhar, pedalar e jogar golfe.",
+        "description": "How warm and sunny is the Western Algarve in winter? Around 16–19 °C, five to six hours of sunshine and nearly ten hours of daylight, plus coastal walks, cycling and golf around Burgau and Luz.",
+        "image": ["https://www.casasolarisalgarve.com/images/blog-burgau-harbour-boats-sunset.jpg", "https://www.casasolarisalgarve.com/images/blog-burgau-coast-cliffs-cove.jpg", "https://www.casasolarisalgarve.com/images/blog-burgau-december-sunset.jpg"],
+        "datePublished": "2026-11-08T09:00:00+00:00",
+        "dateModified": "2026-11-08T09:00:00+00:00",
+        "inLanguage": "pt-PT",
+        "articleSection": "Seasons",
+        "keywords": ["Algarve in winter", "winter sun Algarve", "Burgau", "Praia da Luz", "Fishermen's Trail", "Rota Vicentina", "Ecovia do Litoral", "golf Western Algarve"],
+        "wordCount": 1180,
+        "timeRequired": "PT6M",
+        "author": { "@type": "Organization", "name": "Casa Solaris", "url": "https://www.casasolarisalgarve.com/" },
+        "publisher": { "@type": "Organization", "name": "Casa Solaris", "url": "https://www.casasolarisalgarve.com/", "logo": { "@type": "ImageObject", "url": "https://www.casasolarisalgarve.com/images/casa-solaris-lockup-light.png" } },
+        "mainEntityOfPage": "https://www.casasolarisalgarve.com/pt/blog/sol-de-inverno-algarve-burgau-luz/",
+        "isPartOf": { "@type": "Blog", "@id": "https://www.casasolarisalgarve.com/pt/blog/#blog", "name": "Casa Solaris Blog", "url": "https://www.casasolarisalgarve.com/pt/blog/" },
+        "about": [
+          { "@type": "Place", "name": "Burgau", "address": { "@type": "PostalAddress", "addressLocality": "Burgau", "addressRegion": "Algarve", "addressCountry": "PT" } },
+          { "@type": "Place", "name": "Praia da Luz", "address": { "@type": "PostalAddress", "addressLocality": "Luz", "addressRegion": "Algarve", "addressCountry": "PT" } }
+        ],
+        "mentions": [
+          { "@type": "TouristAttraction", "name": "Fishermen's Trail (Trilho dos Pescadores), Rota Vicentina" },
+          { "@type": "TouristAttraction", "name": "Ecovia do Litoral (EuroVelo 1)" },
+          { "@type": "GolfCourse", "name": "Palmares" },
+          { "@type": "GolfCourse", "name": "Boavista" },
+          { "@type": "GolfCourse", "name": "Espiche" },
+          { "@type": "LodgingBusiness", "name": "Casa Solaris", "url": "https://www.casasolarisalgarve.com/" }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://www.casasolarisalgarve.com/pt/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.casasolarisalgarve.com/pt/blog/" },
+          { "@type": "ListItem", "position": 3, "name": "Sol de inverno no Barlavento Algarvio", "item": "https://www.casasolarisalgarve.com/pt/blog/sol-de-inverno-algarve-burgau-luz/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Pode-se nadar no mar no inverno?", "acceptedAnswer": { "@type": "Answer", "text": "O Atlântico fica nos 15–18 °C, mais fresco do que quente. A maioria dos visitantes de inverno prefere passear na praia e, de vez em quando, dar um mergulho corajoso." } },
+          { "@type": "Question", "name": "Chove muito no inverno no Algarve?", "acceptedAnswer": { "@type": "Answer", "text": "Dezembro é o mês mais chuvoso, com chuva em oito a doze dias, muitas vezes aguaceiros curtos. As abertas são frequentes, e fevereiro costuma ter mais sol." } },
+          { "@type": "Question", "name": "Os restaurantes e as lojas estão abertos no inverno?", "acceptedAnswer": { "@type": "Answer", "text": "Na Luz e em Lagos, a maioria continua aberta; alguns espaços sazonais em Burgau e nas praias fecham. Confirme os horários antes." } },
+          { "@type": "Question", "name": "Qual é a velocidade da internet na Casa Solaris?", "acceptedAnswer": { "@type": "Answer", "text": "Fibra com 500 Mb/s de download e 500 Mb/s de upload, suficiente para videochamadas, envio de ficheiros grandes e streaming ao mesmo tempo." } },
+          { "@type": "Question", "name": "Preciso de carro?", "acceptedAnswer": { "@type": "Answer", "text": "Burgau's beach, restaurants and the coastal path are walkable. A car makes Lagos, the golf courses and Sagres much easier." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</helmet>
+
+<div ref="{{ barRef }}" aria-hidden="true" style="position:fixed; top:0; left:0; right:0; height:3px; background:var(--cs-grad); transform:scaleX(0); transform-origin:0 50%; z-index:70;"></div>
+
+<header style="position:sticky; top:0; z-index:50; background:rgba(250,246,238,0.94); backdrop-filter:blur(10px); border-bottom:0.5px solid rgba(153,60,29,0.18);">
+  <div style="max-width:1200px; margin:0 auto; padding:16px 32px; display:flex; align-items:center; justify-content:space-between; gap:24px;">
+    <a href="/pt/" style="display:flex; align-items:center; gap:12px; text-decoration:none;">
+      <svg width="30" height="30" viewBox="0 0 66 66" aria-hidden="true" style="flex:none;">
+        <g transform="translate(33 33)">
+          <rect x="-24" y="-24" width="48" height="48" rx="3" fill="none" stroke="#993C1D" stroke-width="1.6"></rect>
+          <circle cx="0" cy="0" r="19.5" fill="none" stroke="#D85A30" stroke-width="0.7"></circle>
+          <g fill="#993C1D"><polygon points="0,-19 5,-4.5 0,-7 -5,-4.5"></polygon><polygon points="0,19 5,4.5 0,7 -5,4.5"></polygon><polygon points="-19,0 -4.5,-5 -7,0 -4.5,5"></polygon><polygon points="19,0 4.5,-5 7,0 4.5,5"></polygon></g>
+          <g fill="#D85A30"><polygon points="-13,-13 -3.2,-2 -4.8,-1 -2,-3.2"></polygon><polygon points="13,-13 3.2,-2 4.8,-1 2,-3.2"></polygon><polygon points="-13,13 -3.2,2 -4.8,1 -2,3.2"></polygon><polygon points="13,13 3.2,2 4.8,1 2,3.2"></polygon></g>
+          <circle cx="0" cy="0" r="5.5" fill="none" stroke="#993C1D" stroke-width="0.9"></circle>
+          <circle cx="0" cy="0" r="2.6" fill="#E8A33D"></circle>
+        </g>
+      </svg>
+      <span translate="no" style="white-space:nowrap; font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:22px; letter-spacing:0.18em; color:var(--cs-umber); text-transform:uppercase;">Casa Solaris</span>
+    </a>
+    <nav class="cs-nav-links" style="display:flex; align-items:center; gap:28px;">
+      <div class="cs-dd" style="position:relative;">
+        <a href="/pt/apartamento-burgau/" aria-haspopup="true" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; white-space:nowrap; color:var(--cs-umber); display:flex; align-items:center; gap:6px; padding:12px 0;" style-hover="color:var(--cs-terracotta);">Burgau<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 L5 6.5 L8 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+        <div class="cs-dd-menu" role="menu" style="position:absolute; top:100%; left:-20px; min-width:280px; flex-direction:column; background:#FFFDF8; border:0.5px solid rgba(153,60,29,0.18); border-radius:3px; box-shadow:0 3px 12px rgba(74,27,12,0.18); padding:8px 0; z-index:60;">
+          <a role="menuitem" href="/pt/apartamento-burgau/" class="cs-dd-item" style="display:flex; align-items:center; gap:12px; padding:10px 18px; color:var(--cs-umber); white-space:nowrap;" style-hover="background:var(--cs-stone); color:var(--cs-terracotta);"><span style="flex:none; width:32px; height:32px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"></path><path d="M5 9.5V21h14V9.5"></path><path d="M10 21v-6h4v6"></path></svg></span><span style="display:flex; flex-direction:column; gap:2px;"><span style="font-size:15px; line-height:1.2;">O apartamento</span><span style="font-size:12px; line-height:1.3; color:var(--color-text-secondary);">Rés-do-chão, terraço e piscina</span></span></a>
+          <a role="menuitem" href="/pt/apartamento-com-piscina-burgau/" class="cs-dd-item" style="display:flex; align-items:center; gap:12px; padding:10px 18px; color:var(--cs-umber); white-space:nowrap;" style-hover="background:var(--cs-stone); color:var(--cs-terracotta);"><span style="flex:none; width:32px; height:32px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"></path><path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5H6V11a2 2 0 0 0-4 0Z"></path><path d="M4 18v2"></path><path d="M20 18v2"></path></svg></span><span style="display:flex; flex-direction:column; gap:2px;"><span style="font-size:15px; line-height:1.2;">Comodidades</span><span style="font-size:12px; line-height:1.3; color:var(--color-text-secondary);">Cozinha, Wi-Fi, equipamento para crianças</span></span></a>
+        </div>
+      </div>
+      <div class="cs-dd" style="position:relative;">
+        <a href="/pt/luz/#apartment" aria-haspopup="true" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; white-space:nowrap; color:var(--cs-umber); display:flex; align-items:center; gap:6px; padding:12px 0;" style-hover="color:var(--cs-terracotta);">Praia da Luz<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 L5 6.5 L8 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+        <div class="cs-dd-menu" role="menu" style="position:absolute; top:100%; left:-20px; min-width:280px; flex-direction:column; background:#FFFDF8; border:0.5px solid rgba(153,60,29,0.18); border-radius:3px; box-shadow:0 3px 12px rgba(74,27,12,0.18); padding:8px 0; z-index:60;">
+          <a role="menuitem" href="/pt/luz/#apartment" class="cs-dd-item" style="display:flex; align-items:center; gap:12px; padding:10px 18px; color:var(--cs-umber); white-space:nowrap;" style-hover="background:var(--cs-stone); color:var(--cs-terracotta);"><span style="flex:none; width:32px; height:32px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"></path><path d="M5 9.5V21h14V9.5"></path><path d="M10 21v-6h4v6"></path></svg></span><span style="display:flex; flex-direction:column; gap:2px;"><span style="font-size:15px; line-height:1.2;">O apartamento</span><span style="font-size:12px; line-height:1.3; color:var(--color-text-secondary);">Vista mar, duas piscinas, ginásio</span></span></a>
+          <a role="menuitem" href="/pt/luz/#amenities" class="cs-dd-item" style="display:flex; align-items:center; gap:12px; padding:10px 18px; color:var(--cs-umber); white-space:nowrap;" style-hover="background:var(--cs-stone); color:var(--cs-terracotta);"><span style="flex:none; width:32px; height:32px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"></path><path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5H6V11a2 2 0 0 0-4 0Z"></path><path d="M4 18v2"></path><path d="M20 18v2"></path></svg></span><span style="display:flex; flex-direction:column; gap:2px;"><span style="font-size:15px; line-height:1.2;">Comodidades</span><span style="font-size:12px; line-height:1.3; color:var(--color-text-secondary);">Wi-Fi, Netflix, estacionamento</span></span></a>
+        </div>
+      </div>
+      <a href="/pt/inverno-estadias-longas-burgau-algarve/" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; white-space:nowrap; color:var(--cs-umber);" style-hover="color:var(--cs-terracotta);">Estadias de inverno</a>
+      <div class="cs-dd" style="position:relative;">
+        <a href="/pt/o-que-fazer-em-burgau/" aria-haspopup="true" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; white-space:nowrap; color:var(--cs-umber); display:flex; align-items:center; gap:6px; padding:12px 0;" style-hover="color:var(--cs-terracotta);">Guia<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 L5 6.5 L8 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+        <div class="cs-dd-menu" role="menu" style="position:absolute; top:100%; left:-20px; min-width:280px; flex-direction:column; background:#FFFDF8; border:0.5px solid rgba(153,60,29,0.18); border-radius:3px; box-shadow:0 3px 12px rgba(74,27,12,0.18); padding:8px 0; z-index:60;">
+          <a role="menuitem" href="/pt/o-que-fazer-em-burgau/" class="cs-dd-item" style="display:flex; align-items:center; gap:12px; padding:10px 18px; color:var(--cs-umber); white-space:nowrap;" style-hover="background:var(--cs-stone); color:var(--cs-terracotta);"><span style="flex:none; width:32px; height:32px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m15.5 8.5-2 5-5 2 2-5Z"></path></svg></span><span style="display:flex; flex-direction:column; gap:2px;"><span style="font-size:15px; line-height:1.2;">O que fazer em Burgau</span><span style="font-size:12px; line-height:1.3; color:var(--color-text-secondary);">Praias, caminhadas, o porto</span></span></a>
+          <a role="menuitem" href="/pt/luz/#guide" class="cs-dd-item" style="display:flex; align-items:center; gap:12px; padding:10px 18px; color:var(--cs-umber); white-space:nowrap;" style-hover="background:var(--cs-stone); color:var(--cs-terracotta);"><span style="flex:none; width:32px; height:32px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m15.5 8.5-2 5-5 2 2-5Z"></path></svg></span><span style="display:flex; flex-direction:column; gap:2px;"><span style="font-size:15px; line-height:1.2;">O que fazer na Praia da Luz</span><span style="font-size:12px; line-height:1.3; color:var(--color-text-secondary);">Praia, passeio marítimo, restaurantes</span></span></a>
+        </div>
+      </div>
+      <a href="/pt/blog/" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; white-space:nowrap; color:var(--cs-terracotta);" style-hover="color:var(--cs-terracotta);">Blog</a>
+      <a href="/pt/reservar-alojamento-burgau/" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; white-space:nowrap; color:var(--cs-parchment); background:var(--cs-terracotta); padding:11px 22px; border-radius:3px;" style-hover="background:var(--cs-sunset); color:var(--cs-parchment);">Ver disponibilidade</a>
+    </nav>
+    <span class="cs-nav-toggle" onClick="{{ toggleMenu }}" aria-label="Menu" style="align-items:center; justify-content:center; width:42px; height:42px; margin:-8px -8px -8px 0; cursor:pointer; color:var(--cs-umber);">
+      <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}"><svg class="cs-x" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"></line><line x1="19" y1="5" x2="5" y2="19"></line></svg></sc-if><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="17" x2="21" y2="17"></line></svg>
+    </span>
+  </div>
+</header>
+
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+<div style="max-height:calc(100vh - 63px); overflow-y:auto; position:fixed; top:63px; left:0; right:0; z-index:49; background:rgba(250,246,238,0.98); backdrop-filter:blur(10px); border-bottom:0.5px solid rgba(153,60,29,0.18); box-shadow:0 10px 26px rgba(74,27,12,0.16); padding:8px 24px 22px; display:flex; flex-direction:column;">
+  <button type="button" onClick="{{ toggleMenu }}" aria-label="Fechar menu" style="align-self:flex-end; display:flex; align-items:center; gap:8px; min-height:44px; margin:4px 0 0; padding:0 2px; background:transparent; border:0; cursor:pointer; font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.18em; text-transform:uppercase; color:var(--cs-terracotta);">Fechar <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"></line><line x1="19" y1="5" x2="5" y2="19"></line></svg></button>
+    <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.26em; text-transform:uppercase; color:var(--cs-terracotta); margin:20px 0 2px;">Burgau</p>
+    <a href="/pt/apartamento-burgau/" style="display:flex; align-items:center; gap:12px; font-size:16px; color:var(--cs-umber); padding:11px 0; border-bottom:0.5px solid rgba(153,60,29,0.14); text-decoration:none;"><span style="flex:none; width:30px; height:30px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"></path><path d="M5 9.5V21h14V9.5"></path><path d="M10 21v-6h4v6"></path></svg></span>O apartamento</a>
+    <a href="/pt/apartamento-com-piscina-burgau/" style="display:flex; align-items:center; gap:12px; font-size:16px; color:var(--cs-umber); padding:11px 0; border-bottom:0.5px solid rgba(153,60,29,0.14); text-decoration:none;"><span style="flex:none; width:30px; height:30px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"></path><path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5H6V11a2 2 0 0 0-4 0Z"></path></svg></span>Comodidades</a>
+    <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.26em; text-transform:uppercase; color:var(--cs-terracotta); margin:20px 0 2px;">Praia da Luz</p>
+    <a href="/pt/luz/#apartment" style="display:flex; align-items:center; gap:12px; font-size:16px; color:var(--cs-umber); padding:11px 0; border-bottom:0.5px solid rgba(153,60,29,0.14); text-decoration:none;"><span style="flex:none; width:30px; height:30px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"></path><path d="M5 9.5V21h14V9.5"></path><path d="M10 21v-6h4v6"></path></svg></span>O apartamento</a>
+    <a href="/pt/luz/#amenities" style="display:flex; align-items:center; gap:12px; font-size:16px; color:var(--cs-umber); padding:11px 0; border-bottom:0.5px solid rgba(153,60,29,0.14); text-decoration:none;"><span style="flex:none; width:30px; height:30px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"></path><path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5H6V11a2 2 0 0 0-4 0Z"></path></svg></span>Comodidades</a>
+    <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.26em; text-transform:uppercase; color:var(--cs-terracotta); margin:20px 0 2px;">Guia</p>
+    <a href="/pt/o-que-fazer-em-burgau/" style="display:flex; align-items:center; gap:12px; font-size:16px; color:var(--cs-umber); padding:11px 0; border-bottom:0.5px solid rgba(153,60,29,0.14); text-decoration:none;"><span style="flex:none; width:30px; height:30px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m15.5 8.5-2 5-5 2 2-5Z"></path></svg></span>O que fazer em Burgau</a>
+    <a href="/pt/luz/#guide" style="display:flex; align-items:center; gap:12px; font-size:16px; color:var(--cs-umber); padding:11px 0; border-bottom:0.5px solid rgba(153,60,29,0.14); text-decoration:none;"><span style="flex:none; width:30px; height:30px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m15.5 8.5-2 5-5 2 2-5Z"></path></svg></span>O que fazer na Praia da Luz</a>
+    <a href="/pt/inverno-estadias-longas-burgau-algarve/" style="font-family:'Trebuchet MS',sans-serif; font-size:13px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--cs-umber); padding:16px 0; border-bottom:0.5px solid rgba(153,60,29,0.14); text-decoration:none; margin-top:14px;">Estadias de inverno</a>
+    <a href="/pt/blog/" style="font-family:'Trebuchet MS',sans-serif; font-size:13px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--cs-umber); padding:16px 0; border-bottom:0.5px solid rgba(153,60,29,0.14); text-decoration:none; border-bottom:0; padding-bottom:20px;">Blog</a>
+    <a href="/pt/reservar-alojamento-burgau/" style="align-self:flex-start; margin-top:16px; font-family:'Trebuchet MS',sans-serif; font-size:13px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--cs-terracotta); border-bottom:2px solid var(--cs-terracotta); padding:6px 0; text-decoration:none;">Ver disponibilidade →</a>
+  
+</div>
+</sc-if>
+
+<main data-screen-label="Blog post">
+
+  <section class="bp-hero" style="position:relative; height:70vh; min-height:420px; max-height:760px; overflow:hidden; background:var(--cs-umber);">
+    <img src="/images/blog-burgau-harbour-boats-sunset.jpg" alt="Barcos de pesca na rampa do porto de Burgau ao sol do fim da tarde" width="2000" height="1500" fetchpriority="high" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 58%;">
+  </section>
+
+  <article ref="{{ articleRef }}" class="bp-wrap bp-body" style="max-width:784px; margin:0 auto; padding:30px 32px 24px; color:rgba(74,27,12,0.86);">
+
+    <header style="margin:0 0 34px;">
+      <nav aria-label="Navegação estrutural" class="bp-crumb" style="margin:0 0 14px;">
+        <ol style="list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:6px; font-size:12px; line-height:1.4; color:rgba(74,27,12,0.55);">
+          <li><a href="/pt/apartamento-burgau/" style="color:rgba(74,27,12,0.6);" style-hover="color:var(--cs-terracotta);">Início</a></li>
+          <li aria-hidden="true">/</li>
+          <li><a href="/pt/blog/" style="color:rgba(74,27,12,0.6);" style-hover="color:var(--cs-terracotta);">Blog</a></li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page" style="color:rgba(74,27,12,0.55);">Sol de inverno no Barlavento Algarvio</li>
+        </ol>
+      </nav>
+      <h1 class="bp-h1" style="font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:44px; line-height:1.14; letter-spacing:0; color:var(--cs-umber); margin:0 0 16px; text-wrap:balance;">Sol de inverno no Barlavento Algarvio: porque é que Burgau e a Luz brilham de novembro a fevereiro</h1>
+      <p class="bp-dek" style="font-family:'Cormorant Garamond',Georgia,serif; font-size:24px; line-height:1.45; color:rgba(74,27,12,0.8); margin:0 0 24px; text-wrap:pretty;">Tardes amenas, quase dez horas de luz e uma costa feita para caminhar, pedalar e jogar golfe.</p>
+      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:4px 18px; padding:12px 0; border-top:0.5px solid rgba(153,60,29,0.18); border-bottom:0.5px solid rgba(153,60,29,0.18); font-size:13px; line-height:1.5; color:rgba(74,27,12,0.6);">
+        <span style="color:var(--cs-umber); font-weight:bold;">Pelos anfitriões da Casa Solaris</span>
+        <time datetime="2026-11-08">8 de novembro de 2026</time>
+        <span>6 min de leitura</span>
+      </div>
+    </header>
+
+    <aside aria-label="Em resumo" style="position:relative; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.18); border-radius:3px; padding:28px 32px 26px; margin:0 0 40px; overflow:hidden;">
+      <div style="position:absolute; top:0; left:0; right:0; height:2px; background:var(--cs-grad);"></div>
+      <p style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.22em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 14px;">Em resumo</p>
+      <ul style="list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:10px;">
+        <li style="display:flex; gap:14px; font-size:16px; line-height:1.6;"><span aria-hidden="true" style="flex:none; width:6px; height:6px; margin-top:10px; background:var(--cs-terracotta); transform:rotate(45deg);"></span>Máximas de cerca de 16–19 °C de novembro a fevereiro, e ainda mais calor ao sol.</li>
+        <li style="display:flex; gap:14px; font-size:16px; line-height:1.6;"><span aria-hidden="true" style="flex:none; width:6px; height:6px; margin-top:10px; background:var(--cs-terracotta); transform:rotate(45deg);"></span>Quase dez horas de luz mesmo em dezembro, o mês com os dias mais curtos.</li>
+        <li style="display:flex; gap:14px; font-size:16px; line-height:1.6;"><span aria-hidden="true" style="flex:none; width:6px; height:6px; margin-top:10px; background:var(--cs-terracotta); transform:rotate(45deg);"></span>Cinco a seis horas de sol por dia em pleno inverno, e mais de 300 dias de sol por ano.</li>
+        <li style="display:flex; gap:14px; font-size:16px; line-height:1.6;"><span aria-hidden="true" style="flex:none; width:6px; height:6px; margin-top:10px; background:var(--cs-terracotta); transform:rotate(45deg);"></span>O mar fica nos 15–18 °C: melhor para passeios na praia do que para longos banhos.</li>
+        <li style="display:flex; gap:14px; font-size:16px; line-height:1.6;"><span aria-hidden="true" style="flex:none; width:6px; height:6px; margin-top:10px; background:var(--cs-terracotta); transform:rotate(45deg);"></span>Caminhadas na costa, ciclismo e três campos de golfe a menos de 30 minutos de Burgau.</li>
+      </ul>
+    </aside>
+
+    <p class="bp-lead" style="font-family:'Cormorant Garamond',Georgia,serif; font-size:26px; line-height:1.5; color:var(--cs-umber); margin:0 0 24px; text-wrap:pretty;">Enquanto grande parte da Europa veste roupa térmica e acende as luzes às quatro da tarde, o Barlavento Algarvio vive o inverno de outra maneira. As multidões do verão já partiram, a luz fica suave e dourada, e a aldeia piscatória de Burgau e a vizinha Praia da Luz regressam ao ritmo de quem cá vive todo o ano.</p>
+    <p style="font-size:18px; line-height:1.85; margin:0 0 36px; text-wrap:pretty;">Não é tempo de espreguiçadeira, e é precisamente isso que tem graça. Entre novembro e fevereiro, o Algarve é para caminhadas nas falésias, longos passeios de bicicleta, uma volta de golfe, almoços sem pressa e, para quem trabalha à distância, uma secretária no terraço com o céu do Atlântico em vez de uma janela cinzenta. Vai ficar um mês ou mais? Veja as <a href="/pt/inverno-estadias-longas-burgau-algarve/" style="text-decoration:underline; text-underline-offset:3px;">estadias de inverno e estadias longas em Burgau</a>. Eis o que pode esperar.</p>
+
+    <nav aria-label="Neste artigo" style="border-top:0.5px solid rgba(153,60,29,0.18); border-bottom:0.5px solid rgba(153,60,29,0.18); padding:22px 0; margin:0 0 48px;">
+      <p style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.22em; text-transform:uppercase; color:rgba(74,27,12,0.6); margin:0 0 12px;">Neste artigo</p>
+      <ol style="margin:0; padding:0 0 0 20px; display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:8px 32px; font-size:15px; line-height:1.5;">
+        <li><a href="#the-numbers">Quanto calor e sol faz?</a></li>
+        <li><a href="#fishermens-trail">O Trilho dos Pescadores</a></li>
+        <li><a href="#cycling">Ciclismo na costa atlântica</a></li>
+        <li><a href="#golf">Golfe em janeiro</a></li>
+        <li><a href="#quiet-season">Burgau e a Luz no inverno</a></li>
+        <li><a href="#winter-base">Uma base para o inverno</a></li>
+        <li><a href="#remote-work">Trabalho à distância: 500 Mb/s em download e upload</a></li>
+        <li><a href="#faq">Perguntas frequentes</a></li>
+      </ol>
+    </nav>
+
+    <section id="the-numbers" style="scroll-margin-top:90px;">
+      <h2 class="bp-h2" style="font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:30px; line-height:1.25; letter-spacing:0.03em; text-transform:uppercase; color:var(--cs-umber); margin:0 0 22px; text-wrap:balance;">Os números: quanto calor e sol faz?</h2>
+      <div style="overflow-x:auto; margin:0 0 22px; border:0.5px solid rgba(153,60,29,0.18); border-radius:3px; background:var(--cs-warm-white);">
+        <table class="bp-table" style="width:100%; border-collapse:collapse; font-size:16px; line-height:1.45;">
+          <caption style="caption-side:bottom; text-align:left; padding:10px 16px 12px; font-size:13px; color:rgba(74,27,12,0.6);">Barlavento Algarvio, médias mensais típicas, arredondadas. Temperaturas medidas à sombra.</caption>
+          <thead>
+            <tr style="background:var(--cs-stone);">
+              <th scope="col" style="text-align:left; padding:14px 16px; font-family:'Trebuchet MS',sans-serif; font-size:10px; letter-spacing:0.18em; text-transform:uppercase; color:rgba(74,27,12,0.6);">Mês</th>
+              <th scope="col" style="text-align:left; padding:14px 16px; font-family:'Trebuchet MS',sans-serif; font-size:10px; letter-spacing:0.18em; text-transform:uppercase; color:var(--cs-terracotta);">Máxima diurna</th>
+              <th scope="col" style="text-align:left; padding:14px 16px; font-family:'Trebuchet MS',sans-serif; font-size:10px; letter-spacing:0.18em; text-transform:uppercase; color:rgba(74,27,12,0.6);">Sol por dia</th>
+              <th scope="col" style="text-align:left; padding:14px 16px; font-family:'Trebuchet MS',sans-serif; font-size:10px; letter-spacing:0.18em; text-transform:uppercase; color:rgba(74,27,12,0.6);">Horas de luz</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-top:0.5px solid rgba(153,60,29,0.14);">
+              <th scope="row" style="text-align:left; padding:14px 16px; font-weight:bold; color:var(--cs-umber);">Novembro</th>
+              <td style="padding:14px 16px; font-weight:bold; color:var(--cs-terracotta);">cerca de 19 °C</td>
+              <td style="padding:14px 16px;">cerca de 6 h</td>
+              <td style="padding:14px 16px;">cerca de 10 h 10 min</td>
+            </tr>
+            <tr style="border-top:0.5px solid rgba(153,60,29,0.14);">
+              <th scope="row" style="text-align:left; padding:14px 16px; font-weight:bold; color:var(--cs-umber);">Dezembro</th>
+              <td style="padding:14px 16px; font-weight:bold; color:var(--cs-terracotta);">cerca de 17 °C</td>
+              <td style="padding:14px 16px;">cerca de 5 h</td>
+              <td style="padding:14px 16px;">cerca de 9 h 40 min</td>
+            </tr>
+            <tr style="border-top:0.5px solid rgba(153,60,29,0.14);">
+              <th scope="row" style="text-align:left; padding:14px 16px; font-weight:bold; color:var(--cs-umber);">Janeiro</th>
+              <td style="padding:14px 16px; font-weight:bold; color:var(--cs-terracotta);">cerca de 16 °C</td>
+              <td style="padding:14px 16px;">cerca de 5–6 h</td>
+              <td style="padding:14px 16px;">cerca de 9 h 55 min</td>
+            </tr>
+            <tr style="border-top:0.5px solid rgba(153,60,29,0.14);">
+              <th scope="row" style="text-align:left; padding:14px 16px; font-weight:bold; color:var(--cs-umber);">Fevereiro</th>
+              <td style="padding:14px 16px; font-weight:bold; color:var(--cs-terracotta);">cerca de 17 °C</td>
+              <td style="padding:14px 16px;">cerca de 6 h</td>
+              <td style="padding:14px 16px;">cerca de 10 h 45 min</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:18px; line-height:1.85; margin:0 0 20px; text-wrap:pretty;">São temperaturas à sombra, as que aparecem nas previsões e nas aplicações de meteorologia. Ao sol e abrigado do vento, num terraço ou numa praia abrigada, parecem vários graus a mais, e muitas tardes de inverno pedem apenas mangas de camisa. Os dias também são longos: mesmo em dezembro há quase dez horas de sol no céu, e em fevereiro perto de onze.</p>
+      <p style="font-size:18px; line-height:1.85; margin:0 0 52px; text-wrap:pretty;">Mas sejamos claros: continua a ser inverno. O Algarve tem em média cinco a seis horas de sol por dia em dezembro e janeiro, mais em fevereiro. Dezembro é o mês mais chuvoso, com chuva em oito a doze dias, normalmente aguaceiros curtos e não chuva o dia todo. O Atlântico fica nos 15–18 °C, refrescante de ver e frio para entrar. Leve camadas e um impermeável leve e estará bem preparado.</p>
+      <p style="font-size:17px; line-height:1.7; margin:-30px 0 52px;"><a href="/pt/reservar-alojamento-burgau/" style="font-weight:bold; text-decoration:underline; text-underline-offset:3px;">Ver disponibilidade de inverno na Casa Solaris →</a></p>
+    </section>
+
+    <section id="fishermens-trail" style="scroll-margin-top:90px;">
+      <h2 class="bp-h2" style="font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:30px; line-height:1.25; letter-spacing:0.03em; text-transform:uppercase; color:var(--cs-umber); margin:0 0 22px; text-wrap:balance;">Caminhar na costa pelo Trilho dos Pescadores</h2>
+      <figure class="bp-wide" style="position:relative; left:50%; transform:translateX(-50%); width:min(1120px, calc(100vw - 48px)); margin:0 0 32px;">
+        <img src="/images/blog-burgau-coast-cliffs-cove.jpg" alt="Falésias douradas sobre uma enseada tranquila perto de Burgau" width="1800" height="1350" loading="lazy" decoding="async" style="display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; object-position:center 55%; border-radius:3px;">
+        <figcaption style="max-width:720px; margin:12px auto 0; padding:0 20px; font-size:13px; line-height:1.5; color:rgba(74,27,12,0.6);">A costa perto de Burgau.</figcaption>
+      </figure>
+      <p style="font-size:18px; line-height:1.85; margin:0 0 20px; text-wrap:pretty;">Burgau fica mesmo no Trilho dos Pescadores, o percurso costeiro da <a href="https://rotavicentina.com/" target="_blank" rel="noopener" style="text-decoration:underline; text-underline-offset:3px;">Rota Vicentina</a>, marcado com riscas azuis e verdes. O troço entre Burgau e a Praia da Luz é dos mais suaves: quase plano, com uma única subida e vista do alto das falésias durante todo o caminho. Os percursos curtos à volta de Burgau e das falésias da Luz têm cerca de 3,5–5 km e fazem-se em uma hora a hora e meia, sem pressa.</p>
+      <p style="font-size:18px; line-height:1.85; margin:0 0 40px; text-wrap:pretty;">Quer um dia mais longo? Da Luz a Lagos são cerca de 12 km (três a quatro horas), e o troço de Burgau para Salema é mais exigente, com mais subidas e descidas. Os caminhantes costumam preferir o outono; o inverno é mais tranquilo e continua muito agradável, desde que esteja atento ao tempo, ao vento e à beira das falésias. Não há taxas nem licenças.</p>
+    </section>
+
+    <section id="cycling" style="scroll-margin-top:90px;">
+      <h2 class="bp-h2" style="font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:30px; line-height:1.25; letter-spacing:0.03em; text-transform:uppercase; color:var(--cs-umber); margin:0 0 22px; text-wrap:balance;">Pedalar na costa atlântica</h2>
+      <p style="font-size:18px; line-height:1.85; margin:0 0 20px; text-wrap:pretty;">O Algarve é tão ameno que uma das primeiras provas por etapas da época profissional, a Volta ao Algarve, se realiza aqui todos os anos em fevereiro (a edição de 2026 decorreu de 18 a 22 de fevereiro; as datas de 2027 ainda não estão confirmadas). Para os restantes ciclistas, o eixo principal é a Ecovia do Litoral, parte da EuroVelo 1 (Rota da Costa Atlântica): cerca de 214 km de Vila Real de Santo António ao Cabo de São Vicente, passando por Lagos a caminho de Sagres. A oeste de Lagos a paisagem fica mais selvagem.</p>
+      <p style="font-size:18px; line-height:1.85; margin:0 0 52px; text-wrap:pretty;">Mais perto, o município de Vila do Bispo inaugurou em janeiro de 2025 uma nova ecovia de 26 km entre Sagres e Aljezur, e é possível alugar bicicletas em Lagos.</p>
+    </section>
+
+    <section id="golf" style="scroll-margin-top:90px;">
+      <h2 class="bp-h2" style="font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:30px; line-height:1.25; letter-spacing:0.03em; text-transform:uppercase; color:var(--cs-umber); margin:0 0 22px; text-wrap:balance;">Golfe em janeiro</h2>
+      <p style="font-size:18px; line-height:1.85; margin:0 0 18px; text-wrap:pretty;">Há três campos conhecidos a pouca distância de Burgau, todos a cerca de 15–30 minutos de carro:</p>
+      <ul style="list-style:none; margin:0 0 22px; padding:0; display:flex; flex-direction:column; gap:0; border-top:0.5px solid rgba(153,60,29,0.18);">
+        <li style="font-size:18px; line-height:1.75; padding:14px 0; border-bottom:0.5px solid rgba(153,60,29,0.18);"><strong style="color:var(--cs-umber);">Palmares:</strong> 27 buracos com vista mar sobre a baía de Lagos, considerado um dos melhores campos do Barlavento Algarvio.</li>
+        <li style="font-size:18px; line-height:1.75; padding:14px 0; border-bottom:0.5px solid rgba(153,60,29,0.18);"><strong style="color:var(--cs-umber);">Boavista:</strong> 18 buracos, par 71, no promontório entre Lagos e a Luz, com vista da Praia da Luz ao longo da costa até Sagres.</li>
+        <li style="font-size:18px; line-height:1.75; padding:14px 0; border-bottom:0.5px solid rgba(153,60,29,0.18);"><strong style="color:var(--cs-umber);">Espiche:</strong> 18 buracos, par 72, numa reserva natural, com grande atenção à sustentabilidade.</li>
+      </ul>
+      <p style="font-size:18px; line-height:1.85; margin:0 0 52px; text-wrap:pretty;">Os preços dos green fees mudam de mês para mês, por isso confirme as tarifas e reserve as horas de saída para as suas datas.</p>
+    </section>
+
+    <section id="quiet-season" style="scroll-margin-top:90px;">
+      <h2 class="bp-h2" style="font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:30px; line-height:1.25; letter-spacing:0.03em; text-transform:uppercase; color:var(--cs-umber); margin:0 0 22px; text-wrap:balance;">Duas aldeias na época tranquila</h2>
+      <figure class="bp-wide" style="position:relative; left:50%; transform:translateX(-50%); width:min(1120px, calc(100vw - 48px)); margin:0 0 32px;">
+        <img src="/images/blog-burgau-december-sunset.jpg" alt="Pôr do sol sobre o Atlântico visto de um terraço em Burgau, em dezembro" width="1800" height="1350" loading="lazy" decoding="async" style="display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; object-position:center 45%; border-radius:3px;">
+        <figcaption style="max-width:720px; margin:12px auto 0; padding:0 20px; font-size:13px; line-height:1.5; color:rgba(74,27,12,0.6);">Pôr do sol sobre Burgau em dezembro.</figcaption>
+      </figure>
+      <p style="font-size:18px; line-height:1.85; margin:0 0 40px; text-wrap:pretty;">Sem multidões, Burgau e a Luz mostram o seu dia a dia: barcos de pesca na areia, um café ao sol, um almoço demorado sem filas. Alguns bares de praia fecham no inverno e Burgau é a mais sazonal das duas, por isso confirme os horários antes de sair. Na Luz, a maior parte das lojas e restaurantes continua aberta, e Lagos, a cerca de 10 minutos da Luz, tem a marina, o centro histórico e restaurantes abertos todo o ano.</p>
+      <p style="font-size:18px; line-height:1.85; margin:0 0 52px; text-wrap:pretty;">O calendário de inverno tem os seus pontos altos. A partir de meados de janeiro, as amendoeiras começam a florir no interior algarvio (a Festa da Amendoeira em Flor realiza-se em Alta Mora, no extremo leste, e dá um passeio de um dia de carro). Fevereiro traz o Carnaval de Loulé e a Volta ao Algarve. Vila do Bispo, o concelho de Burgau, também já organizou um festival de astronomia e música no fim do inverno, e o céu escuro daqui é perfeito para observar as estrelas. As datas mudam de ano para ano; o programa regional 365 Algarve (<a href="https://365algarve.pt/" target="_blank" rel="noopener" style="text-decoration:underline; text-underline-offset:3px;">365algarve.pt</a>) é o sítio certo para confirmar.</p>
+    </section>
+
+    <section id="winter-base" style="scroll-margin-top:90px;">
+      <h2 class="bp-h2" style="font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:30px; line-height:1.25; letter-spacing:0.03em; text-transform:uppercase; color:var(--cs-umber); margin:0 0 22px; text-wrap:balance;">Uma base de inverno com lareira e secretária</h2>
+      <div class="bp-pair bp-wide" style="position:relative; left:50%; transform:translateX(-50%); width:min(960px, calc(100vw - 48px)); display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:0 0 32px;">
+        <figure style="margin:0;">
+          <img src="/images/blog-burgau-coffee-in-the-sun.jpg" alt="Café ao sol à porta de um café em Burgau" width="1350" height="1800" loading="lazy" decoding="async" style="display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; border-radius:3px;">
+          <figcaption style="margin:10px 0 0; font-size:13px; line-height:1.5; color:rgba(74,27,12,0.6);">Café ao sol.</figcaption>
+        </figure>
+        <figure style="margin:0;">
+          <img src="/images/blog-burgau-street-down-to-sea.jpg" alt="Uma rua de Burgau a descer até ao mar" width="1350" height="1800" loading="lazy" decoding="async" style="display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; border-radius:3px;">
+          <figcaption style="margin:10px 0 0; font-size:13px; line-height:1.5; color:rgba(74,27,12,0.6);">A descer até ao mar.</figcaption>
+        </figure>
+      </div>
+      <p style="font-size:18px; line-height:1.85; margin:0 0 20px; text-wrap:pretty;"><a href="/pt/apartamento-burgau/" style="text-decoration:underline; text-underline-offset:3px;">Casa Solaris</a> é um apartamento T2 no rés-do-chão para até cinco hóspedes, a cerca de seis minutos a pé da praia de Burgau. Tem ar condicionado e aquecimento, lareira a lenha, cozinha totalmente equipada, terraço privado, secretária, internet por fibra de 500 Mb/s, TV com Netflix e um lugar de garagem privado. A piscina partilhada está aberta todo o ano.</p>
+      <p style="font-size:18px; line-height:1.85; margin:0 0 36px; text-wrap:pretty;">Numa tarde de chuva, acenda a lareira. Numa tarde de sol, leve o portátil para o terraço e desça até ao mar antes do pôr do sol.</p>
+      <h3 id="remote-work" style="scroll-margin-top:90px; font-family:'Trebuchet MS',sans-serif; font-size:13px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 12px;">Trabalho à distância: 500 Mb/s em download e upload</h3>
+      <p style="font-size:18px; line-height:1.85; margin:0 0 36px; text-wrap:pretty;">A ligação por fibra é simétrica: 500 Mb/s de download e 500 Mb/s de upload. Na maioria das casas, o upload é muito mais lento do que o download, e é dele que dependem as videochamadas e o envio de ficheiros. Aqui, a imagem da câmara fica nítida nas chamadas, os ficheiros grandes chegam à nuvem em minutos e alguém pode ver Netflix na TV enquanto trabalha. Mais no nosso guia sobre <a href="/pt/blog/trabalho-a-distancia-algarve-burgau-luz/" style="text-decoration:underline; text-underline-offset:3px;">trabalho à distância no Barlavento Algarvio</a>.</p>
+      <p style="font-size:17px; line-height:1.7; margin:0 0 20px;"><a href="/pt/inverno-estadias-longas-burgau-algarve/" style="font-weight:bold; text-decoration:underline; text-underline-offset:3px;">Vai ficar um mês ou mais? Veja as estadias de inverno e estadias longas na Casa Solaris →</a></p>
+      <p style="font-size:18px; line-height:1.85; margin:0 0 56px; text-wrap:pretty;">Quer deixar para trás os meses escuros? Veja a disponibilidade e pergunte pela tarifa de reserva direta na <a href="/pt/reservar-alojamento-burgau/" style="font-weight:bold; text-decoration:underline; text-underline-offset:3px;">página de reservas</a>.</p>
+    </section>
+
+    <section id="faq" style="scroll-margin-top:90px;">
+      <h2 class="bp-h2" style="font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:30px; line-height:1.25; letter-spacing:0.03em; text-transform:uppercase; color:var(--cs-umber); margin:0 0 6px; text-wrap:balance;">Perguntas frequentes</h2>
+      <div style="display:flex; flex-direction:column; margin:0 0 48px;">
+        <details style="border-bottom:0.5px solid rgba(153,60,29,0.18);">
+          <summary style="list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:20px; padding:20px 0; min-height:44px;">
+            <h3 style="font-size:18px; line-height:1.45; font-weight:bold; color:var(--cs-umber); margin:0;">Pode-se nadar no mar no inverno?</h3>
+            <span class="faq-plus" aria-hidden="true" style="flex:none; font-family:'Trebuchet MS',sans-serif; font-size:24px; line-height:1; color:var(--cs-terracotta); transition:transform 200ms cubic-bezier(0.22,0.61,0.36,1);">+</span>
+          </summary>
+          <p style="font-size:17px; line-height:1.8; margin:0 0 22px;">O Atlântico fica nos 15–18 °C, mais fresco do que quente. A maioria dos visitantes de inverno prefere passear na praia e, de vez em quando, dar um mergulho corajoso.</p>
+        </details>
+        <details style="border-bottom:0.5px solid rgba(153,60,29,0.18);">
+          <summary style="list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:20px; padding:20px 0; min-height:44px;">
+            <h3 style="font-size:18px; line-height:1.45; font-weight:bold; color:var(--cs-umber); margin:0;">Chove muito no inverno no Algarve?</h3>
+            <span class="faq-plus" aria-hidden="true" style="flex:none; font-family:'Trebuchet MS',sans-serif; font-size:24px; line-height:1; color:var(--cs-terracotta); transition:transform 200ms cubic-bezier(0.22,0.61,0.36,1);">+</span>
+          </summary>
+          <p style="font-size:17px; line-height:1.8; margin:0 0 22px;">Dezembro é o mês mais chuvoso, com chuva em oito a doze dias, muitas vezes aguaceiros curtos. As abertas são frequentes, e fevereiro costuma ter mais sol.</p>
+        </details>
+        <details style="border-bottom:0.5px solid rgba(153,60,29,0.18);">
+          <summary style="list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:20px; padding:20px 0; min-height:44px;">
+            <h3 style="font-size:18px; line-height:1.45; font-weight:bold; color:var(--cs-umber); margin:0;">Os restaurantes e as lojas estão abertos no inverno?</h3>
+            <span class="faq-plus" aria-hidden="true" style="flex:none; font-family:'Trebuchet MS',sans-serif; font-size:24px; line-height:1; color:var(--cs-terracotta); transition:transform 200ms cubic-bezier(0.22,0.61,0.36,1);">+</span>
+          </summary>
+          <p style="font-size:17px; line-height:1.8; margin:0 0 22px;">Na Luz e em Lagos, a maioria continua aberta; alguns espaços sazonais em Burgau e nas praias fecham. Confirme os horários antes.</p>
+        </details>
+        <details style="border-bottom:0.5px solid rgba(153,60,29,0.18);">
+          <summary style="list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:20px; padding:20px 0; min-height:44px;">
+            <h3 style="font-size:18px; line-height:1.45; font-weight:bold; color:var(--cs-umber); margin:0;">Qual é a velocidade da internet na Casa Solaris?</h3>
+            <span class="faq-plus" aria-hidden="true" style="flex:none; font-family:'Trebuchet MS',sans-serif; font-size:24px; line-height:1; color:var(--cs-terracotta); transition:transform 200ms cubic-bezier(0.22,0.61,0.36,1);">+</span>
+          </summary>
+          <p style="font-size:17px; line-height:1.8; margin:0 0 22px;">Fibra com 500 Mb/s de download e 500 Mb/s de upload, suficiente para videochamadas, envio de ficheiros grandes e streaming ao mesmo tempo.</p>
+        </details>
+        <details style="border-bottom:0.5px solid rgba(153,60,29,0.18);">
+          <summary style="list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:20px; padding:20px 0; min-height:44px;">
+            <h3 style="font-size:18px; line-height:1.45; font-weight:bold; color:var(--cs-umber); margin:0;">Preciso de carro?</h3>
+            <span class="faq-plus" aria-hidden="true" style="flex:none; font-family:'Trebuchet MS',sans-serif; font-size:24px; line-height:1; color:var(--cs-terracotta); transition:transform 200ms cubic-bezier(0.22,0.61,0.36,1);">+</span>
+          </summary>
+          <p style="font-size:17px; line-height:1.8; margin:0 0 22px;">A praia, os restaurantes e o trilho costeiro de Burgau fazem-se a pé. Com carro, é muito mais fácil ir a Lagos, aos campos de golfe e a Sagres.</p>
+        </details>
+      </div>
+    </section>
+
+    <p style="font-size:18px; line-height:1.85; margin:0 0 32px; text-wrap:pretty;">Aquecimento, TV com Netflix e fibra de 500 Mb/s em download e upload nos dois apartamentos. <a href="/pt/inverno-estadias-longas-burgau-algarve/" style="font-weight:bold; text-decoration:underline; text-underline-offset:3px;">Veja as estadias de inverno e estadias longas em Burgau e na Luz →</a></p>
+    <footer style="display:flex; gap:20px; align-items:flex-start; padding:26px 0 0; border-top:0.5px solid rgba(153,60,29,0.18); margin:0 0 24px;">
+      <svg width="44" height="44" viewBox="0 0 66 66" aria-hidden="true" style="flex:none;">
+        <g transform="translate(33 33)">
+          <rect x="-24" y="-24" width="48" height="48" rx="3" fill="none" stroke="#993C1D" stroke-width="1.6"></rect>
+          <circle cx="0" cy="0" r="19.5" fill="none" stroke="#D85A30" stroke-width="0.7"></circle>
+          <g fill="#993C1D"><polygon points="0,-19 5,-4.5 0,-7 -5,-4.5"></polygon><polygon points="0,19 5,4.5 0,7 -5,4.5"></polygon><polygon points="-19,0 -4.5,-5 -7,0 -4.5,5"></polygon><polygon points="19,0 4.5,-5 7,0 4.5,5"></polygon></g>
+          <circle cx="0" cy="0" r="2.6" fill="#E8A33D"></circle>
+        </g>
+      </svg>
+      <div>
+        <p style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.18em; text-transform:uppercase; color:var(--cs-umber); margin:0 0 6px;">Escrito pelos anfitriões da Casa Solaris</p>
+        <p style="font-size:15px; line-height:1.7; color:rgba(74,27,12,0.7); margin:0 0 8px;">Notas práticas sobre Burgau e o Barlavento Algarvio, de quem cuida da Casa Solaris.</p>
+        <p style="font-size:13px; line-height:1.6; color:rgba(74,27,12,0.6); margin:0;">Publicado <time datetime="2026-11-08">8 de novembro de 2026</time> · Última revisão <time datetime="2026-11-08">8 de novembro de 2026</time></p>
+      </div>
+    </footer>
+  </article>
+
+  <section aria-label="Fique na Casa Solaris" class="bp-wrap" style="padding:40px 32px 88px;">
+    <div class="bp-book" style="max-width:1120px; margin:0 auto; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); background:var(--cs-umber); border-radius:3px; overflow:hidden; position:relative;">
+      <div style="position:absolute; top:0; left:0; right:0; height:3px; background:var(--cs-grad); z-index:1;"></div>
+      <div style="position:relative; min-height:360px;">
+        <img src="/images/reservations-sundeck.jpg" alt="Espreguiçadeiras e terraço junto à piscina da Casa Solaris" width="1800" height="1350" loading="lazy" decoding="async" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover;">
+      </div>
+      <div class="bp-book-body" style="padding:52px 52px 54px; display:flex; flex-direction:column; justify-content:center;">
+        <p style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.28em; text-transform:uppercase; color:var(--cs-amber); margin:0 0 16px;">Fique na Casa Solaris · Reserva direta</p>
+        <p style="font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:34px; line-height:1.2; letter-spacing:0.03em; text-transform:uppercase; color:var(--cs-parchment); margin:0 0 16px; text-wrap:balance;">Uma base de inverno em Burgau</p>
+        <p style="font-size:17px; line-height:1.75; color:rgba(250,246,238,0.85); margin:0 0 24px; text-wrap:pretty;">Dois quartos para até cinco hóspedes, lareira a lenha, secretária e a piscina partilhada aberta todo o ano. A praia de Burgau fica a seis minutos a pé.</p>
+        <ul style="list-style:none; margin:0 0 30px; padding:16px 0; display:flex; flex-wrap:wrap; gap:10px 26px; border-top:0.5px solid rgba(250,246,238,0.14); border-bottom:0.5px solid rgba(250,246,238,0.14); font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--cs-parchment);">
+          <li>2 quartos</li>
+          <li>Até 5 hóspedes</li>
+          <li>Lareira e secretária</li>
+          <li>Garagem privada</li>
+        </ul>
+        <div style="display:flex; flex-wrap:wrap; gap:14px; margin:0 0 20px;">
+          <a href="/pt/reservar-alojamento-burgau/" style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--cs-parchment); background:var(--cs-terracotta); padding:16px 30px; border-radius:3px;" style-hover="background:var(--cs-sunset); color:var(--cs-parchment);">Ver disponibilidade</a>
+          <a href="/pt/inverno-estadias-longas-burgau-algarve/" style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--cs-parchment); border:1px solid rgba(250,246,238,0.5); padding:15px 28px; border-radius:3px;" style-hover="border-color:var(--cs-parchment); color:var(--cs-parchment);">Preços de inverno e estadias longas</a>
+        </div>
+        <p style="font-size:14px; line-height:1.6; color:rgba(250,246,238,0.72); margin:0;"><span style="color:var(--cs-amber); letter-spacing:0.1em;">★★★★★</span> 5,0 em 16 avaliações no Google, Booking.com e Airbnb</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--cs-warm-white); border-top:0.5px solid rgba(153,60,29,0.18); padding:72px 32px 80px;" class="bp-wrap">
+    <div style="max-width:1120px; margin:0 auto;">
+      <div style="display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:12px; margin:0 0 28px;">
+        <h2 style="font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:28px; letter-spacing:0.04em; text-transform:uppercase; color:var(--cs-umber); margin:0;">Mais sobre Burgau</h2>
+        <a href="/pt/blog/" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase;">Todos os artigos →</a>
+      </div>
+      <div class="bp-related" style="display:grid; grid-template-columns:1fr 1fr; gap:28px;">
+        <a href="/pt/o-que-fazer-em-burgau/" style="display:flex; flex-direction:column; background:var(--cs-parchment); border:0.5px solid rgba(153,60,29,0.18); border-radius:3px; overflow:hidden; box-shadow:0 2px 8px rgba(74,27,12,0.12); color:inherit;" style-hover="box-shadow:0 3px 12px rgba(74,27,12,0.18);">
+          <img src="/images/burgau-street-orange-house-sea.jpg" alt="Uma rua calcetada de Burgau a descer até à praia" width="1800" height="1350" loading="lazy" decoding="async" style="display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover;">
+          <div style="padding:22px 24px 26px;">
+            <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.22em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 8px;">Guia local</p>
+            <p style="font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:22px; line-height:1.3; text-transform:uppercase; letter-spacing:0.03em; color:var(--cs-umber); margin:0 0 8px;">O que fazer em Burgau</p>
+            <p style="font-size:15px; line-height:1.7; color:rgba(74,27,12,0.7); margin:0;">Praias, trilhos nas falésias, comida junto ao porto, passeios e o clima mês a mês.</p>
+          </div>
+        </a>
+        <a href="/pt/apartamento-com-piscina-burgau/" style="display:flex; flex-direction:column; background:var(--cs-parchment); border:0.5px solid rgba(153,60,29,0.18); border-radius:3px; overflow:hidden; box-shadow:0 2px 8px rgba(74,27,12,0.12); color:inherit;" style-hover="box-shadow:0 3px 12px rgba(74,27,12,0.18);">
+          <img src="/images/living-wide.jpg" alt="A sala com lareira e zona de refeições da Casa Solaris" width="1800" height="1350" loading="lazy" decoding="async" style="display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover;">
+          <div style="padding:22px 24px 26px;">
+            <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.22em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 8px;">A casa</p>
+            <p style="font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:22px; line-height:1.3; text-transform:uppercase; letter-spacing:0.03em; color:var(--cs-umber); margin:0 0 8px;">Comodidades</p>
+            <p style="font-size:15px; line-height:1.7; color:rgba(74,27,12,0.7); margin:0;">A cozinha, a lareira, a secretária, a garagem e tudo o resto na Casa Solaris.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer style="background:var(--cs-warm-white); padding:64px 32px 40px; border-top:4px solid transparent; border-image:var(--cs-grad) 1;">
+  <div class="cs-foot5" style="max-width:1160px; margin:0 auto; display:grid; grid-template-columns:minmax(0,1.3fr) repeat(4, minmax(0,1fr)); gap:44px 40px;">
+    <div style="grid-row:1 / span 2;">
+      <a href="/pt/" style="display:block;"><img src="/images/casa-solaris-lockup-light.png" alt="Casa Solaris — Barlavento Algarvio" style="width:100%; max-width:280px; height:auto; display:block;"></a>
+    </div>
+    <div>
+      <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.22em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 18px;">Burgau</p>
+      <div style="display:flex; flex-direction:column; gap:12px;">
+        <a href="/pt/apartamento-burgau/" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">O apartamento</a>
+        <a href="/pt/apartamento-com-piscina-burgau/" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Comodidades</a>
+        <a href="/pt/o-que-fazer-em-burgau/" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">O que fazer em Burgau</a>
+      </div>
+    </div>
+    <div>
+      <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.22em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 18px;">Praia da Luz</p>
+      <div style="display:flex; flex-direction:column; gap:12px;">
+        <a href="/pt/luz/#apartment" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">O apartamento</a>
+        <a href="/pt/luz/#amenities" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Comodidades</a>
+        <a href="/pt/luz/#guide" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">O que fazer na Praia da Luz</a>
+      </div>
+    </div>
+    <div>
+      <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.22em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 18px;">Planear</p>
+      <div style="display:flex; flex-direction:column; gap:12px;">
+        <a href="/pt/" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">As duas casas</a>
+        <a href="/pt/inverno-estadias-longas-burgau-algarve/" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Inverno e estadias longas</a>
+        <a href="/pt/blog/" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Blog</a>
+        <a href="/pt/reservar-alojamento-burgau/" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Reservas</a>
+      </div>
+    </div>
+    <div>
+      <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.22em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 18px;">Contacto</p>
+      <div style="display:flex; flex-direction:column; gap:12px;">
+        <a href="/pt/reservar-alojamento-burgau/" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Enviar pedido</a>
+        <a href="https://www.booking.com/hotel/pt/casa-solaris-algarve.html" target="_blank" rel="noopener" style="font-size:14px; color:var(--color-text-secondary); display:inline-flex; align-items:center;" style-hover="color:var(--cs-terracotta);"><span style="display:inline-flex; align-items:center; justify-content:center; width:15px; height:15px; border-radius:3px; background:#003580; margin-right:6px; flex:none;"><span style="font-family:Georgia,serif; font-weight:700; font-size:9.5px; color:#fff; line-height:1;">B</span></span>Booking.com</a>
+        <a href="https://www.airbnb.pl/h/casasolarisalgarve" target="_blank" rel="noopener" style="font-size:14px; color:var(--color-text-secondary); display:inline-flex; align-items:center;" style-hover="color:var(--cs-terracotta);"><span style="display:inline-flex; align-items:center; justify-content:center; width:15px; height:15px; border-radius:3px; background:#FF385C; margin-right:6px; flex:none;"><svg width="9" height="9" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2C9 6 4 12.5 4 16.5A8 5.5 0 0 0 12 22a8 5.5 0 0 0 8-5.5C20 12.5 15 6 12 2z"></path></svg></span>Airbnb</a>
+      </div>
+    </div>
+    <div class="cs-foot-desc" style="grid-column:2 / span 2;">
+      <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.22em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 18px;">Principais características</p>
+      <ul style="list-style:none; margin:0 0 16px; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:10px 24px;">
+        <li style="display:flex; align-items:center; gap:9px; font-size:13.5px; line-height:1.4; color:var(--color-text-secondary);"><span style="flex:none; color:var(--cs-terracotta); display:flex;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path></svg></span>5 hóspedes em Burgau, 4 na Luz</li>
+        <li style="display:flex; align-items:center; gap:9px; font-size:13.5px; line-height:1.4; color:var(--color-text-secondary);"><span style="flex:none; color:var(--cs-terracotta); display:flex;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"></path><path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"></path><path d="M2 17h20"></path></svg></span>2 quartos e 2 casas de banho em cada</li>
+        <li style="display:flex; align-items:center; gap:9px; font-size:13.5px; line-height:1.4; color:var(--color-text-secondary);"><span style="flex:none; color:var(--cs-terracotta); display:flex;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 5a2 2 0 0 0-2 2v11"></path><path d="M9 5a2 2 0 0 0-2 2v11"></path><path d="M7 13h10"></path><path d="M2 19c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"></path></svg></span>Piscina nas duas casas</li>
+        <li style="display:flex; align-items:center; gap:9px; font-size:13.5px; line-height:1.4; color:var(--color-text-secondary);"><span style="flex:none; color:var(--cs-terracotta); display:flex;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11a9 9 0 0 1 18 0Z"></path><path d="M12 11v9"></path><path d="M2 21c2-1.3 4-1.3 6 0s4 1.3 6 0 4-1.3 6 0"></path></svg></span>Praia a 6–8 minutos a pé</li>
+        <li style="display:flex; align-items:center; gap:9px; font-size:13.5px; line-height:1.4; color:var(--color-text-secondary);"><span style="flex:none; color:var(--cs-terracotta); display:flex;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h.01"></path><path d="M2 8.82a15 15 0 0 1 20 0"></path><path d="M5 12.86a10 10 0 0 1 14 0"></path><path d="M8.5 16.43a5 5 0 0 1 7 0"></path></svg></span>Wi-Fi por fibra 500 Mb/s e Netflix</li>
+        <li style="display:flex; align-items:center; gap:9px; font-size:13.5px; line-height:1.4; color:var(--color-text-secondary);"><span style="flex:none; color:var(--cs-terracotta); display:flex;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M9 17V7h4a3 3 0 0 1 0 6H9"></path></svg></span>Estacionamento gratuito</li>
+      </ul>
+      <a href="/pt/reservar-alojamento-burgau/" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--cs-terracotta); border-bottom:1px solid var(--cs-terracotta); padding-bottom:3px;" style-hover="color:var(--cs-sunset); border-color:var(--cs-sunset);">Todas as características →</a>
+    </div>
+    <div class="cs-foot-ben" style="grid-column:4 / span 2;">
+      <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.22em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 18px;">Nas duas casas</p>
+      <ul style="list-style:none; margin:0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:10px 24px;">
+          <li><a href="/pt/#included" style="font-size:13.5px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Piscinas</a></li>
+          <li><a href="/pt/#included" style="font-size:13.5px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">A minutos da praia</a></li>
+          <li><a href="/pt/#included" style="font-size:13.5px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Wi-Fi muito rápido e Netflix</a></li>
+          <li><a href="/pt/#included" style="font-size:13.5px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Cozinha e zona de refeições</a></li>
+          <li><a href="/pt/#included" style="font-size:13.5px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Preparadas para bebés e crianças</a></li>
+          <li><a href="/pt/#included" style="font-size:13.5px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Impecavelmente limpas</a></li>
+          <li><a href="/pt/#included" style="font-size:13.5px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Acesso fácil, estacionamento gratuito</a></li>
+          <li><a href="/pt/#included" style="font-size:13.5px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Ar condicionado e aquecimento</a></li>
+          <li><a href="/pt/#included" style="font-size:13.5px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Grupos até 8, com crianças</a></li>
+          <li><a href="/pt/#included" style="font-size:13.5px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Design e qualidade</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="cs-foot-bottom" style="max-width:1160px; margin:40px auto 0; padding-top:24px; border-top:0.5px solid var(--color-border); display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:12px;">
+    <p style="font-size:12px; color:var(--color-text-tertiary); margin:0;">© 2026 Casa Solaris. All rights reserved.</p>
+    <p style="font-size:13px; color:var(--cs-umber); margin:0; display:flex; align-items:center; gap:7px;">Feito com o calor do Algarve. <svg width="13" height="13" viewBox="0 0 24 24" fill="#D85A30" aria-label="love" role="img" style="flex:none;"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.8 4.5c2.1 0 3.6 1.1 4.6 2.6.9-1.5 2.5-2.6 4.6-2.6 3.8 0 5.9 3.8 4.4 7.2C19.5 16.4 12 21 12 21z"></path></svg></p>
+    <span aria-hidden="true"></span>
+  </div>
+  <div style="max-width:1160px; margin:14px auto 0; display:flex; justify-content:center; flex-wrap:wrap; gap:16px;">
+    <a href="/sitemap.xml" style="font-size:11px; color:var(--color-text-tertiary); text-decoration:underline;" style-hover="color:var(--cs-terracotta);">Mapa do site</a>
+    <a href="/llms.txt" style="font-size:11px; color:var(--color-text-tertiary); text-decoration:underline;" style-hover="color:var(--cs-terracotta);">llms.txt</a>
+    <a href="/llms-full.txt" style="font-size:11px; color:var(--color-text-tertiary); text-decoration:underline;" style-hover="color:var(--cs-terracotta);">llms-full.txt</a>
+    <a href="/agent-guide-pt.txt" style="font-size:11px; color:var(--color-text-tertiary); text-decoration:underline;" style-hover="color:var(--cs-terracotta);">Versão para agentes de IA (PT)</a>
+  </div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { menuOpen: false };
+
+  componentDidMount() {
+    this._onScroll = () => {
+      if (this._raf) return;
+      this._raf = requestAnimationFrame(() => {
+        this._raf = null;
+        const el = this._article, bar = this._bar;
+        if (!el || !bar) return;
+        const r = el.getBoundingClientRect();
+        const total = Math.max(1, r.height - window.innerHeight * 0.5);
+        const p = Math.min(1, Math.max(0, -r.top / total));
+        bar.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+      });
+    };
+    window.addEventListener('scroll', this._onScroll, { passive: true });
+    this._onScroll();
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('scroll', this._onScroll);
+  }
+
+  renderVals() {
+    return {
+      menuOpen: this.state.menuOpen,
+      toggleMenu: () => this.setState((s) => ({ menuOpen: !s.menuOpen })),
+      articleRef: (el) => { this._article = el; },
+      barRef: (el) => { this._bar = el; }
+    };
+  }
+}
+</script>
+</body>
+</html>

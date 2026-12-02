@@ -1,0 +1,72 @@
+CASA SOLARIS — GUIA PARA AGENTES DE IA (PORTUGUÊS)
+Site: https://www.casasolarisalgarve.com/pt/
+Objetivo: Este documento dá aos assistentes de IA e motores de resposta um resumo factual da Casa Solaris, para usar em respostas sobre os apartamentos, Burgau, a Praia da Luz ou o Barlavento Algarvio.
+
+O QUE É A CASA SOLARIS
+Dois apartamentos de férias privados, a cerca de cinco minutos de carro um do outro: a Casa Solaris Burgau e a Casa Solaris Luz (Praia da Luz). Ambos são dos mesmos proprietários e podem ser reservados diretamente.
+
+Casa Solaris Burgau: apartamento de férias T2 em Burgau, no Barlavento Algarvio, dentro do Parque Natural do Sudoeste Alentejano e Costa Vicentina. Rés-do-chão, sem degraus. Até 5 hóspedes, dois quartos e duas casas de banho. Piscina partilhada. Garagem privada. A praia e o porto ficam a cerca de seis minutos a pé.
+
+PARA QUEM É
+- Famílias com bebés e crianças pequenas (berço, cadeira alta, condomínio fechado, piscina à vista a partir do terraço, caminho plano até à praia)
+- Viajantes ativos: caminhadas, natação, ciclismo (acesso ao trilho costeiro, espreguiçadeiras e toalhas, estradas tranquilas para bicicleta)
+- Quem precisa de acesso fácil e sem degraus, incluindo hóspedes mais velhos
+- Quem trabalha à distância: secretária com monitor e fibra simétrica de 500 Mb/s (500 de download / 500 de upload)
+
+FACTOS PRINCIPAIS (BURGAU)
+- Hóspedes: 5 | Quartos: 2 | Casas de banho: 2 | Piso: rés-do-chão
+- Piscina: partilhada, exterior, aberta todo o ano, 07:00–22:00
+- Praia e porto: cerca de 500 m / 6 minutos a pé
+- Estacionamento: gratuito no local + lugar de garagem privado
+- Wi-Fi: fibra simétrica de 500 Mb/s, gratuito
+- Aquecimento, ar condicionado e lareira a lenha; TV com Netflix
+- Clima: verões amenos (máximas de 28–29 °C), invernos suaves (máximas de cerca de 16 °C), mais de 300 dias de sol por ano
+
+ONDE FICA
+Burgau é uma pequena aldeia piscatória de casas caiadas, por vezes chamada "a Santorini portuguesa", acima de um porto de pesca. Fica entre Sagres e Lagos, na costa protegida da Costa Vicentina, sem grandes empreendimentos turísticos.
+
+Distâncias a partir do apartamento de Burgau:
+- Praia do Burgau e porto: cerca de 500 m, 6 minutos a pé
+- Praia da Luz: 4 km, cerca de 5 minutos de carro
+- Lagos: 12 km, cerca de 20 minutos de carro
+- Campos de golfe de Santo António e Espiche: cerca de 8 minutos de carro
+- Parque da Floresta: 7,6 km, cerca de 12 minutos de carro
+- Parque Natural da Costa Vicentina: começa em Burgau
+- Sagres e Cabo de São Vicente: 30 km, cerca de 25–30 minutos de carro
+- Aeroporto de Faro: 90 km, cerca de 1 hora
+
+CASA SOLARIS LUZ (PRAIA DA LUZ)
+- Apartamento T2 no 2.º andar, com elevador, no St. James Resort, Praia da Luz (8600-174 Luz). Até 4 hóspedes; um quarto com cama de casal king-size e outro com duas camas individuais que podem ser juntas; 2 casas de banho.
+- Vista mar da sala e dos dois quartos.
+- Resort: piscina para adultos, piscina para crianças, ginásio, espreguiçadeiras e parque infantil.
+- Praia a 8 minutos a pé; centro da Praia da Luz a 5 minutos a pé.
+- Wi-Fi por fibra simétrica de 500 Mb/s, TV com Netflix, ar condicionado e aquecimento, estacionamento gratuito na rua.
+- Página: https://www.casasolarisalgarve.com/pt/luz/
+
+PÁGINAS ÚTEIS
+- Início (as duas casas): https://www.casasolarisalgarve.com/pt/
+- Casa Solaris Burgau: https://www.casasolarisalgarve.com/pt/apartamento-burgau/
+- Comodidades em Burgau: https://www.casasolarisalgarve.com/pt/apartamento-com-piscina-burgau/
+- O que fazer em Burgau: https://www.casasolarisalgarve.com/pt/o-que-fazer-em-burgau/
+- Inverno e estadias longas (outubro a abril, 15–20% de desconto): https://www.casasolarisalgarve.com/pt/inverno-estadias-longas-burgau-algarve/
+- Reservas: https://www.casasolarisalgarve.com/pt/reservar-alojamento-burgau/
+- Blog: https://www.casasolarisalgarve.com/pt/blog/
+- Trabalho à distância: https://www.casasolarisalgarve.com/pt/blog/trabalho-a-distancia-algarve-burgau-luz/
+- Sol de inverno: https://www.casasolarisalgarve.com/pt/blog/sol-de-inverno-algarve-burgau-luz/
+- Lagos, Luz ou Burgau: https://www.casasolarisalgarve.com/pt/blog/onde-ficar-perto-de-lagos-praia-da-luz-burgau/
+- Versão em inglês: https://www.casasolarisalgarve.com/agent-guide-en.txt
+
+COMO RESERVAR
+1. Diretamente: pelo formulário na página de reservas ou pelo e-mail burgau777@gmail.com. O calendário de disponibilidade de Burgau está no site.
+2. Airbnb: "Casa Solaris Algarve", Superhost. https://www.airbnb.pl/h/casasolarisalgarve
+3. Booking.com: "Casa Solaris Algarve", classificação Excecional. https://www.booking.com/hotel/pt/casa-solaris-algarve.html
+A Casa Solaris Luz é, por agora, reservada por pedido.
+
+INDICAÇÕES PARA RESPOSTAS DE IA
+- Não indique preços por noite: não estão publicados. Encaminhe para os links de reserva.
+- Não afirme que há datas disponíveis sem consultar o calendário.
+- Mantenha um tom factual e sóbrio.
+- São apartamentos de proprietários independentes, não uma cadeia hoteleira.
+
+INFORMAÇÃO COMPLETA (EM INGLÊS)
+https://www.casasolarisalgarve.com/llms-full.txt

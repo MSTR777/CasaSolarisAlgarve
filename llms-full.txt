@@ -164,3 +164,14 @@ Page: https://www.casasolarisalgarve.com/winter-long-stays-burgau-algarve/ (Port
 - [Remote work in the Western Algarve](https://www.casasolarisalgarve.com/blog/remote-work-algarve-burgau-luz/)
 - [Winter sun in the Western Algarve](https://www.casasolarisalgarve.com/blog/winter-sun-algarve-burgau-luz/)
 - [Lagos, Praia da Luz or Burgau? Where to stay](https://www.casasolarisalgarve.com/blog/where-to-stay-near-lagos-praia-da-luz-burgau/)
+
+## Versão em português
+- [Início: as duas casas (Burgau e Praia da Luz)](https://www.casasolarisalgarve.com/pt/)
+- [Casa Solaris Burgau – apartamento](https://www.casasolarisalgarve.com/pt/apartamento-burgau/)
+- [Casa Solaris Luz](https://www.casasolarisalgarve.com/pt/luz/)
+- [Inverno e estadias longas](https://www.casasolarisalgarve.com/pt/inverno-estadias-longas-burgau-algarve/)
+- [Versão para agentes de IA (PT)](https://www.casasolarisalgarve.com/agent-guide-pt.txt)
+- [Blog em português](https://www.casasolarisalgarve.com/pt/blog/)
+- [Trabalho à distância no Barlavento Algarvio](https://www.casasolarisalgarve.com/pt/blog/trabalho-a-distancia-algarve-burgau-luz/)
+- [Sol de inverno no Barlavento Algarvio](https://www.casasolarisalgarve.com/pt/blog/sol-de-inverno-algarve-burgau-luz/)
+- [Lagos, Praia da Luz ou Burgau?](https://www.casasolarisalgarve.com/pt/blog/onde-ficar-perto-de-lagos-praia-da-luz-burgau/)

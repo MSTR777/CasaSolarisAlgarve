@@ -4,19 +4,25 @@
     <loc>https://www.casasolarisalgarve.com/</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/"/>
   </url>
   <url>
     <loc>https://www.casasolarisalgarve.com/burgau/apartment/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/burgau/apartment/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/apartamento-burgau/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/burgau/apartment/"/>
   </url>
   <url>
     <loc>https://www.casasolarisalgarve.com/luz/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/luz/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/luz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/luz/"/>
   </url>
   <url>
     <loc>https://www.casasolarisalgarve.com/burgau/amenities/</loc>
@@ -52,31 +58,43 @@
   </url>
   <url>
     <loc>https://www.casasolarisalgarve.com/blog/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/blog/"/>
   </url>
   <url>
     <loc>https://www.casasolarisalgarve.com/blog/winter-sun-algarve-burgau-luz/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/blog/winter-sun-algarve-burgau-luz/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/blog/sol-de-inverno-algarve-burgau-luz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/blog/winter-sun-algarve-burgau-luz/"/>
   </url>
   <url>
     <loc>https://www.casasolarisalgarve.com/blog/remote-work-algarve-burgau-luz/</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/blog/remote-work-algarve-burgau-luz/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/blog/trabalho-a-distancia-algarve-burgau-luz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/blog/remote-work-algarve-burgau-luz/"/>
   </url>
   <url>
     <loc>https://www.casasolarisalgarve.com/blog/where-to-stay-near-lagos-praia-da-luz-burgau/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/blog/where-to-stay-near-lagos-praia-da-luz-burgau/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/blog/onde-ficar-perto-de-lagos-praia-da-luz-burgau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/blog/where-to-stay-near-lagos-praia-da-luz-burgau/"/>
   </url>
   <url>
     <loc>https://www.casasolarisalgarve.com/pt/</loc>
     <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/burgau/apartment/"/>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/burgau/apartment/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/"/>
   </url>
   <url>
     <loc>https://www.casasolarisalgarve.com/pt/apartamento-com-piscina-burgau/</loc>
@@ -109,5 +127,53 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/winter-long-stays-burgau-algarve/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/inverno-estadias-longas-burgau-algarve/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/winter-long-stays-burgau-algarve/"/>
+  </url>
+  <url>
+    <loc>https://www.casasolarisalgarve.com/pt/apartamento-burgau/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/burgau/apartment/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/apartamento-burgau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/burgau/apartment/"/>
+  </url>
+  <url>
+    <loc>https://www.casasolarisalgarve.com/pt/luz/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/luz/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/luz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/luz/"/>
+  </url>
+  <url>
+    <loc>https://www.casasolarisalgarve.com/pt/blog/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://www.casasolarisalgarve.com/pt/blog/onde-ficar-perto-de-lagos-praia-da-luz-burgau/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/blog/where-to-stay-near-lagos-praia-da-luz-burgau/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/blog/onde-ficar-perto-de-lagos-praia-da-luz-burgau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/blog/where-to-stay-near-lagos-praia-da-luz-burgau/"/>
+  </url>
+  <url>
+    <loc>https://www.casasolarisalgarve.com/pt/blog/sol-de-inverno-algarve-burgau-luz/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/blog/winter-sun-algarve-burgau-luz/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/blog/sol-de-inverno-algarve-burgau-luz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/blog/winter-sun-algarve-burgau-luz/"/>
+  </url>
+  <url>
+    <loc>https://www.casasolarisalgarve.com/pt/blog/trabalho-a-distancia-algarve-burgau-luz/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/blog/remote-work-algarve-burgau-luz/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/blog/trabalho-a-distancia-algarve-burgau-luz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/blog/remote-work-algarve-burgau-luz/"/>
   </url>
 </urlset>
