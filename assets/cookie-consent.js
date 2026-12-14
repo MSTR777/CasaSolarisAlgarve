@@ -64,19 +64,19 @@
     var boxes = w.querySelectorAll('input[data-k]');
     function sync(v){ boxes.forEach(function(b){ b.checked = !!(v && v[b.dataset.k]); }); }
     sync(c);
-    var t, okT;
+    var t, okT, pinned = !c;
     function setOpen(o){ clearTimeout(t); w.classList.toggle('open', o); btn.setAttribute('aria-expanded', o ? 'true' : 'false'); }
-    function commit(v){ save(v); var d = btn.querySelector('.csck-dot'); if (d) d.remove(); ok.textContent = T.saved; ok.classList.add('on'); clearTimeout(okT); okT = setTimeout(function(){ ok.classList.remove('on'); }, 1800); }
+    function commit(v){ pinned = false; save(v); var d = btn.querySelector('.csck-dot'); if (d) d.remove(); ok.textContent = T.saved; ok.classList.add('on'); clearTimeout(okT); okT = setTimeout(function(){ ok.classList.remove('on'); }, 1800); }
     function current(){ var v = {}; boxes.forEach(function(b){ v[b.dataset.k] = b.checked; }); return v; }
     var hover = window.matchMedia('(hover: hover)').matches;
     if (hover) {
       w.addEventListener('mouseenter', function(){ setOpen(true); });
-      w.addEventListener('mouseleave', function(){ t = setTimeout(function(){ if (!w.contains(document.activeElement)) setOpen(false); }, 350); });
+      w.addEventListener('mouseleave', function(){ if (pinned) return; t = setTimeout(function(){ if (!w.contains(document.activeElement)) setOpen(false); }, 350); });
     }
     btn.addEventListener('click', function(){ setOpen(hover ? true : !w.classList.contains('open')); });
-    w.addEventListener('focusout', function(e){ if (!w.contains(e.relatedTarget)) setOpen(false); });
-    document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && w.classList.contains('open')) { setOpen(false); btn.focus(); } });
-    document.addEventListener('click', function(e){ if (!w.contains(e.target)) setOpen(false); });
+    w.addEventListener('focusout', function(e){ if (!pinned && !w.contains(e.relatedTarget)) setOpen(false); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && w.classList.contains('open')) { pinned = false; setOpen(false); btn.focus(); } });
+    document.addEventListener('click', function(e){ if (!pinned && !w.contains(e.target)) setOpen(false); });
     boxes.forEach(function(b){ b.addEventListener('change', function(){ commit(current()); }); });
     w.querySelector('.csck-acc').addEventListener('click', function(){ var v = { analytics: true, marketing: true }; sync(v); commit(v); });
     w.querySelector('.csck-rej').addEventListener('click', function(){ var v = { analytics: false, marketing: false }; sync(v); commit(v); });
@@ -85,6 +85,9 @@
       if (bar) { var cs = getComputedStyle(bar); if (cs.display !== 'none' && cs.position === 'fixed') h = bar.getBoundingClientRect().height; }
       w.style.bottom = h ? 'calc(' + (h + 12) + 'px + env(safe-area-inset-bottom))' : '';
     }
+    // First visit (no stored choice): show the panel so the visitor can actually decide.
+    // Without this almost nobody opens the small icon, analytics_storage stays 'denied' and GA4 shows no data.
+    if (pinned) setTimeout(function(){ setOpen(true); }, 600);
     lift(); window.addEventListener('resize', lift); setTimeout(lift, 800); setTimeout(lift, 2500);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
