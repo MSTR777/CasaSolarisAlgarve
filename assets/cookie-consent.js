@@ -6,7 +6,7 @@
   var T = fr ? {
     label: 'Paramètres des cookies', title: 'Cookies',
     text: 'Nous utilisons des cookies nécessaires au fonctionnement du site et, avec votre accord, des cookies Google de mesure d\u2019audience et de marketing. Vous pouvez modifier votre choix ici à tout moment.',
-    nec: 'Nécessaires', necSub: 'Toujours actifs', ana: 'Mesure d\u2019audience', anaSub: 'Google Analytics : pages consultées', mkt: 'Marketing', mktSub: 'Mesure publicitaire Google',
+    nec: 'Nécessaires', necSub: 'Toujours actifs', ana: 'Mesure d\u2019audience', anaSub: 'Google Analytics\u00a0: pages consultées', mkt: 'Marketing', mktSub: 'Mesure publicitaire Google',
     all: 'Tout accepter', none: 'Tout refuser', saved: 'Choix enregistré'
   } : pt ? {
     label: 'Definições de cookies', title: 'Cookies',
