@@ -287,7 +287,7 @@
   </section>
 
   <!-- INTRO -->
-  <section class="cs-pad" style="background:var(--cs-parchment); padding:96px 32px;">
+  <section class="cs-pad cs-intro-bur" style="background:#EBDCC8; border-top:3px solid transparent; border-image:var(--cs-grad) 1; padding:96px 32px;">
     <div style="max-width:820px; margin:0 auto; text-align:center;">
       <p style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.32em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 26px;">Um apartamento privado acima de Burgau</p>
       <p style="font-family:'Cormorant Garamond',Georgia,serif; font-size:30px; line-height:1.5; color:var(--cs-umber); margin:0 0 28px; letter-spacing:0.01em;">A Casa Solaris, em Burgau, no Barlavento Algarvio, é um apartamento acolhedor, moderno e espaçoso, com as melhores avaliações: dois quartos, duas casas de banho e uma sala ampla com cozinha totalmente equipada. No rés-do-chão, tem piscina grande, terraço e vista para o jardim.</p>
@@ -1267,7 +1267,7 @@
               <div onClick="{{ item.toggle }}" style="padding:18px 22px; display:flex; align-items:flex-start; justify-content:space-between; gap:16px; cursor:pointer;">
                 <div style="flex:1;">
                   <p style="font-family:'Cormorant Garamond',Georgia,serif; font-size:19px; font-weight:700; color:var(--cs-umber); margin:0 0 5px;">{{ item.q }}</p>
-                  <p style="font-size:14px; line-height:1.6; color:var(--color-text-secondary); margin:0;">{{ item.first }}</p>
+                  <sc-if value="{{ item.open }}" hint-placeholder-val="{{ false }}"><p style="font-size:14px; line-height:1.6; color:var(--color-text-secondary); margin:0;">{{ item.first }}</p></sc-if>
                 </div>
                 <span style="flex:none; width:26px; height:26px; border-radius:50%; background:var(--cs-stone); color:var(--cs-terracotta); font-family:'Trebuchet MS',sans-serif; font-weight:bold; font-size:16px; display:flex; align-items:center; justify-content:center; margin-top:2px;">{{ item.glyph }}</span>
               </div>
@@ -1389,7 +1389,7 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
-  state = { page: 'home', lightbox: null, menuOpen: false, openFaq: { 'getting-in': true } };
+  state = { page: 'home', lightbox: null, menuOpen: false, openFaq: {} };
 
   faqData = [
     { id: 'getting-in', q: 'Chegada', first: 'O Aeroporto de Faro fica a cerca de uma hora de carro.', rest: 'O seu lugar de estacionamento privado está incluído — um verdadeiro luxo na aldeia. As indicações e os detalhes das chaves são enviados antes da viagem. Check-in a partir das 14h · check-out até às 10h.' },
