@@ -1,8 +1,14 @@
 (function(){
   if (window.__csCookie) return; window.__csCookie = true;
   var KEY = 'cs-consent';
-  var pt = (document.documentElement.lang || '').toLowerCase().indexOf('pt') === 0;
-  var T = pt ? {
+  var lng = (document.documentElement.lang || '').toLowerCase();
+  var pt = lng.indexOf('pt') === 0, fr = lng.indexOf('fr') === 0;
+  var T = fr ? {
+    label: 'Paramètres des cookies', title: 'Cookies',
+    text: 'Nous utilisons des cookies nécessaires au fonctionnement du site et, avec votre accord, des cookies Google de mesure d\u2019audience et de marketing. Vous pouvez modifier votre choix ici à tout moment.',
+    nec: 'Nécessaires', necSub: 'Toujours actifs', ana: 'Mesure d\u2019audience', anaSub: 'Google Analytics\u00a0: pages consultées', mkt: 'Marketing', mktSub: 'Mesure publicitaire Google',
+    all: 'Tout accepter', none: 'Tout refuser', saved: 'Choix enregistré'
+  } : pt ? {
     label: 'Definições de cookies', title: 'Cookies',
     text: 'Usamos cookies necessários para o site funcionar e, com a sua autorização, cookies de análise e marketing da Google. Pode mudar a sua escolha aqui a qualquer momento.',
     nec: 'Necessários', necSub: 'Sempre ativos', ana: 'Análise', anaSub: 'Google Analytics: que páginas são lidas', mkt: 'Marketing', mktSub: 'Medição de anúncios da Google',
@@ -104,7 +110,7 @@
   document.addEventListener('click', function(e){
     var a = e.target && e.target.closest ? e.target.closest('a[href]') : null; if (!a) return;
     var h = a.getAttribute('href') || '', base = { page_path: location.pathname, link_text: (a.textContent || '').trim().slice(0, 80) };
-    var home = /\/luz\//.test(location.pathname) ? 'luz' : (/burgau|\/pt\/|reservations|reservar/.test(location.pathname) ? 'burgau' : 'site');
+    var home = /\/luz\/|praia-da-luz/.test(location.pathname) ? 'luz' : (/burgau|\/pt\/|reservations|reservar/.test(location.pathname) ? 'burgau' : 'site');
     base.property = home;
     if (/airbnb\./i.test(h)) ev('click_booking', Object.assign({ platform: 'airbnb', link_url: h }, base));
     else if (/booking\.com/i.test(h)) ev('click_booking', Object.assign({ platform: 'booking_com', link_url: h }, base));

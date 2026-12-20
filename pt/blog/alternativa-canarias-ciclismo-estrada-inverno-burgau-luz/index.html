@@ -3,23 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta http-equiv="content-language" content="pt">
+<link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/blog/alternative-to-canary-islands-winter-road-cycling-burgau-luz/">
+<link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/blog/alternativa-canarias-ciclismo-estrada-inverno-burgau-luz/">
+<link rel="alternate" hreflang="fr" href="https://www.casasolarisalgarve.com/fr/blog/alternative-canaries-velo-route-hiver-burgau-luz/">
+<link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/blog/alternative-to-canary-islands-winter-road-cycling-burgau-luz/">
 <script>
 (function () {
   try {
     if (!/casasolarisalgarve\.com$/.test(location.hostname)) return;
     var q = new URLSearchParams(location.search).get('lang');
-    if (q === 'en' || q === 'pt') localStorage.setItem('cs_lang', q);
+    if (q === 'en' || q === 'pt' || q === 'fr') localStorage.setItem('cs_lang', q);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[hreflang], a[lang]') : null;
+      var l = a ? (a.getAttribute('hreflang') || a.getAttribute('lang') || '').slice(0, 2).toLowerCase() : '';
+      if (l === 'en' || l === 'pt' || l === 'fr') { try { localStorage.setItem('cs_lang', l); } catch (x) {} }
+    }, true);
     if (/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) return;
     var saved = localStorage.getItem('cs_lang');
     var langs = (navigator.languages || [navigator.language || '']).join(',').toLowerCase();
     var tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || '');
     var inPT = /^(Europe\/Lisbon|Atlantic\/Madeira|Atlantic\/Azores)$/.test(tz);
-    var wantsPT = saved ? saved === 'pt' : (/(^|,)pt/.test(langs) || inPT);
-    if (wantsPT) {
-      var map = { '/': '/pt/', '/luz/': '/pt/luz/', '/burgau/apartment/': '/pt/apartamento-burgau/', '/burgau/amenities/': '/pt/apartamento-com-piscina-burgau/', '/burgau/': '/pt/o-que-fazer-em-burgau/', '/reservations/': '/pt/reservar-alojamento-burgau/', '/winter-long-stays-burgau-algarve/': '/pt/inverno-estadias-longas-burgau-algarve/' };
+    var want = saved || ((/(^|,)pt/.test(langs) || inPT) ? 'pt' : (/^fr/.test(langs) ? 'fr' : 'en'));
+    var maps = {
+      pt: {'/': '/pt/', '/burgau/apartment/': '/pt/apartamento-burgau/', '/burgau/amenities/': '/pt/apartamento-com-piscina-burgau/', '/burgau/': '/pt/o-que-fazer-em-burgau/', '/reservations/': '/pt/reservar-alojamento-burgau/', '/luz/': '/pt/luz/', '/winter-long-stays-burgau-algarve/': '/pt/inverno-estadias-longas-burgau-algarve/'},
+      fr: {'/': '/fr/', '/burgau/apartment/': '/fr/location-appartement-burgau/', '/burgau/amenities/': '/fr/appartement-avec-piscine-burgau/', '/burgau/': '/fr/que-faire-a-burgau/', '/reservations/': '/fr/reserver-location-burgau/', '/luz/': '/fr/appartement-praia-da-luz/', '/winter-long-stays-burgau-algarve/': '/fr/hiver-longs-sejours-burgau-algarve/', '/blog/': '/fr/blog/', '/blog/alternative-to-canary-islands-winter-road-cycling-burgau-luz/': '/fr/blog/alternative-canaries-velo-route-hiver-burgau-luz/'}
+    };
+    var map = maps[want];
+    if (map) {
       var p = location.pathname.replace(/index\.html$/, ''); if (p.slice(-1) !== '/') p += '/';
-      var h = (location.hash || '').replace(/^#\/?/, '');
-      var hp = { 'amenities': map['/amenities/'], 'burgau': map['/burgau/'], 'reservations': map['/reservations/'] };
       if (map[p]) location.replace(map[p] + (location.hash || ''));
     }
   } catch (e) {}
@@ -49,12 +60,11 @@
   <meta name="description" content="Ciclismo de estrada no inverno no Barlavento Algarvio, em Burgau e na Luz: asfalto tranquilo, 3 percursos flexíveis (partida de Burgau ou da Luz), GPX e estadias na Casa Solaris.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="https://www.casasolarisalgarve.com/pt/blog/alternativa-canarias-ciclismo-estrada-inverno-burgau-luz/">
-<link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/blog/alternative-to-canary-islands-winter-road-cycling-burgau-luz/">
-<link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/blog/alternativa-canarias-ciclismo-estrada-inverno-burgau-luz/">
-<link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/blog/alternative-to-canary-islands-winter-road-cycling-burgau-luz/">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Casa Solaris">
   <meta property="og:locale" content="pt_PT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="fr_FR">
   <meta property="og:url" content="https://www.casasolarisalgarve.com/pt/blog/alternativa-canarias-ciclismo-estrada-inverno-burgau-luz/">
   <meta property="og:title" content="Alternativa às Canárias para ciclismo de estrada no inverno: percursos em Burgau e na Luz">
   <meta property="og:description" content="Ciclismo de estrada no inverno no Barlavento Algarvio, em Burgau e na Luz: asfalto tranquilo, 3 percursos flexíveis (partida de Burgau ou da Luz), GPX e estadias na Casa Solaris.">
@@ -484,7 +494,8 @@
         </figure>
       </div>
       <p style="font-size:18px; line-height:1.85; margin:0 0 20px; text-wrap:pretty;">Escolha <a href="/pt/apartamento-burgau/" style="text-decoration:underline; text-underline-offset:3px;">Burgau</a> ou a <a href="/pt/luz/" style="text-decoration:underline; text-underline-offset:3px;">Luz</a>: ambas são uma ótima base para um bloco de treino de inverno. Na Casa Solaris, os ciclistas de estrada são muito bem-vindos em qualquer um dos nossos alojamentos (registo AL: 9728/AL).</p>
-      <p style="font-size:18px; line-height:1.85; margin:0 0 56px; text-wrap:pretty;">Veja a nossa página de <a href="/pt/inverno-estadias-longas-burgau-algarve/" style="font-weight:bold; text-decoration:underline; text-underline-offset:3px;">estadias longas de inverno em Burgau, Algarve</a> para disponibilidade fora de época, Wi-Fi simétrico de 500 Mbps, aquecimento e a piscina e o terraço para os dias de recuperação. Para o quadro geral do inverno, leia <a href="/pt/blog/sol-de-inverno-algarve-burgau-luz/" style="text-decoration:underline; text-underline-offset:3px;">sol de inverno no Barlavento Algarvio</a>.</p>
+      <p style="font-size:18px; line-height:1.85; margin:0 0 24px; text-wrap:pretty;">Veja a nossa página de <a href="/pt/inverno-estadias-longas-burgau-algarve/" style="font-weight:bold; text-decoration:underline; text-underline-offset:3px;">estadias longas de inverno em Burgau, Algarve</a> para disponibilidade fora de época, Wi-Fi simétrico de 500 Mbps, aquecimento e a piscina e o terraço para os dias de recuperação. Para o quadro geral do inverno, leia <a href="/pt/blog/sol-de-inverno-algarve-burgau-luz/" style="text-decoration:underline; text-underline-offset:3px;">sol de inverno no Barlavento Algarvio</a>.</p>
+      <div class="cs-post-cta" style="display:flex; flex-wrap:wrap; gap:14px; margin:0 0 56px;"><a href="/pt/reservar-alojamento-burgau/#calendar" style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--cs-parchment); background:var(--cs-terracotta); padding:16px 28px; border-radius:3px; text-decoration:none;" style-hover="background:var(--cs-sunset); color:var(--cs-parchment);">Reservar a sua estadia →</a><a href="/pt/inverno-estadias-longas-burgau-algarve/" style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--cs-terracotta); border:1px solid var(--cs-terracotta); padding:15px 26px; border-radius:3px; text-decoration:none;" style-hover="background:var(--cs-terracotta); color:var(--cs-parchment);">Saiba mais sobre estadias de inverno</a></div>
     </section>
 
     <footer style="display:flex; gap:20px; align-items:flex-start; padding:26px 0 0; border-top:0.5px solid rgba(153,60,29,0.18); margin:0 0 24px;">
