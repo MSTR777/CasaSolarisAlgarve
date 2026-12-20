@@ -78,8 +78,10 @@
     document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && w.classList.contains('open')) { pinned = false; setOpen(false); btn.focus(); } });
     document.addEventListener('click', function(e){ if (!pinned && !w.contains(e.target)) setOpen(false); });
     boxes.forEach(function(b){ b.addEventListener('change', function(){ commit(current()); }); });
-    w.querySelector('.csck-acc').addEventListener('click', function(){ var v = { analytics: true, marketing: true }; sync(v); commit(v); });
-    w.querySelector('.csck-rej').addEventListener('click', function(){ var v = { analytics: false, marketing: false }; sync(v); commit(v); });
+    // After Accept/Reject close the panel (briefly showing "saved"), otherwise on phones it stays over the page.
+    function done(v){ sync(v); commit(v); t = setTimeout(function(){ setOpen(false); }, 700); }
+    w.querySelector('.csck-acc').addEventListener('click', function(){ done({ analytics: true, marketing: true }); });
+    w.querySelector('.csck-rej').addEventListener('click', function(){ done({ analytics: false, marketing: false }); });
     function lift(){
       var bar = document.querySelector('.cs-mbar, .cs-mobile-book, [data-sticky-book]'), h = 0;
       if (bar) { var cs = getComputedStyle(bar); if (cs.display !== 'none' && cs.position === 'fixed') h = bar.getBoundingClientRect().height; }
@@ -87,8 +89,11 @@
     }
     // First visit (no stored choice): show the panel so the visitor can actually decide.
     // Without this almost nobody opens the small icon, analytics_storage stays 'denied' and GA4 shows no data.
-    if (pinned) setTimeout(function(){ setOpen(true); }, 600);
-    lift(); window.addEventListener('resize', lift); setTimeout(lift, 800); setTimeout(lift, 2500);
+    // Wait until the page itself is rendered (header visible), so the panel does not appear over a blank page
+    // and compete with the page boot for taps; give up waiting after 8 s.
+    function rendered(){ var h = document.querySelector('header'); return h && h.getBoundingClientRect().height > 0; }
+    if (pinned) { var t0 = Date.now(); (function wait(){ if (rendered() || Date.now() - t0 > 8000) { lift(); setTimeout(function(){ if (pinned) setOpen(true); }, 400); } else setTimeout(wait, 150); })(); }
+    lift(); window.addEventListener('resize', lift); window.addEventListener('load', lift); setTimeout(lift, 800); setTimeout(lift, 2500); setTimeout(lift, 6000);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
 })();
