@@ -245,3 +245,7 @@ html body .cs-am-tabs > .cs-am-tab { white-space: nowrap; }
   html body .cs-am-tabs > .cs-am-tab { flex: 1 1 0; padding: 11px 10px !important; letter-spacing: 0.12em !important; font-size: 12px !important; }
   html body .cs-am-pre { display: none; }
 }
+
+/* Burgau intro ("A private apartment above Burgau"): darker sand background
+   to separate it from the hero and the key-facts band; keep body text readable. */
+html body .cs-intro-bur > div > p:last-child { color: rgba(74,27,12,0.8) !important; }
