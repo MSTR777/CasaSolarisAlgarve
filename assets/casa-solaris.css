@@ -190,3 +190,45 @@
 
 
 
+
+/* ================================================================
+   MOBILE FIXES (Dec 2026)
+   Selectors start with "html body" so they win over the per-page
+   !important rules in each page's inline <style>.
+   ================================================================ */
+
+/* Long Portuguese words (ESPREGUIÇADEIRAS, ESTACIONAMENTO…) must never
+   spill into the neighbouring column. */
+html body .cs-feat-item h3,
+html body .lz-acts p { overflow-wrap: break-word; -webkit-hyphens: auto; hyphens: auto; max-width: 100%; }
+html body .cs-feat-item > * { max-width: 100%; }
+
+@media (max-width: 860px) {
+  /* The 1020px rule (3 columns) came later in the page CSS and beat the 860px one. */
+  html body .cs-feat .cs-feat-item { flex-basis: calc(50% - 8px) !important; }
+  html body .cs-feat-item h3 { font-size: 19px !important; letter-spacing: 0.03em !important; }
+  /* Luz "resort" cards: two equal columns, odd last card spans both. */
+  html body .lz-acts { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  html body .lz-acts > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  html body .lz-acts > li > p:first-child { font-size: 17px !important; letter-spacing: 0.02em !important; }
+}
+
+@media (max-width: 600px) {
+  /* Feature icons: one tidy list (icon left, text right) instead of two
+     ragged columns where titles collided and icons sat at uneven heights. */
+  html body .cs-feat { flex-direction: column !important; flex-wrap: nowrap !important; align-items: stretch !important; gap: 26px !important; max-width: 440px; margin-left: auto; margin-right: auto; }
+  html body .cs-feat .cs-feat-item { flex: none !important; width: 100% !important; display: grid !important; grid-template-columns: 52px minmax(0, 1fr); column-gap: 18px; align-items: start !important; text-align: left !important; }
+  html body .cs-feat-item > span { grid-row: 1 / span 2; width: 52px !important; height: 52px !important; margin: 0 !important; }
+  html body .cs-feat-item > span svg { width: 26px; height: 26px; }
+  html body .cs-feat-item h3 { font-size: 18px !important; margin: 4px 0 4px !important; text-wrap: balance; -webkit-hyphens: manual; hyphens: manual; }
+  html body .cs-feat-item p { max-width: none !important; font-size: 14.5px !important; line-height: 1.6 !important; }
+
+  /* The cookie button sits bottom-left: leave room under the last footer
+     links so it never covers them. */
+  html body footer { padding-bottom: 72px !important; }
+}
+
+/* Cookie button must not cover the mobile menu (e.g. "Blog"), and needs a
+   light ring so it stays visible over dark umber sections. */
+html body .csck-btn { box-shadow: 0 0 0 1px rgba(250,246,238,0.6), 0 2px 8px rgba(74,27,12,0.18); }
+body:has(.cs-mmenu) .csck { display: none !important; }
