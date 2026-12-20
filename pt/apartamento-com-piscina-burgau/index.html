@@ -3,12 +3,36 @@
 <head>
 <meta charset="utf-8">
 <meta http-equiv="content-language" content="pt">
+<link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/burgau/amenities/">
+<link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/apartamento-com-piscina-burgau/">
+<link rel="alternate" hreflang="fr" href="https://www.casasolarisalgarve.com/fr/appartement-avec-piscine-burgau/">
+<link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/burgau/amenities/">
 <script>
 (function () {
   try {
     if (!/casasolarisalgarve\.com$/.test(location.hostname)) return;
     var q = new URLSearchParams(location.search).get('lang');
-    if (q === 'en' || q === 'pt') localStorage.setItem('cs_lang', q);
+    if (q === 'en' || q === 'pt' || q === 'fr') localStorage.setItem('cs_lang', q);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[hreflang], a[lang]') : null;
+      var l = a ? (a.getAttribute('hreflang') || a.getAttribute('lang') || '').slice(0, 2).toLowerCase() : '';
+      if (l === 'en' || l === 'pt' || l === 'fr') { try { localStorage.setItem('cs_lang', l); } catch (x) {} }
+    }, true);
+    if (/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) return;
+    var saved = localStorage.getItem('cs_lang');
+    var langs = (navigator.languages || [navigator.language || '']).join(',').toLowerCase();
+    var tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || '');
+    var inPT = /^(Europe\/Lisbon|Atlantic\/Madeira|Atlantic\/Azores)$/.test(tz);
+    var want = saved || ((/(^|,)pt/.test(langs) || inPT) ? 'pt' : (/^fr/.test(langs) ? 'fr' : 'en'));
+    var maps = {
+      pt: {'/': '/pt/', '/burgau/apartment/': '/pt/apartamento-burgau/', '/burgau/amenities/': '/pt/apartamento-com-piscina-burgau/', '/burgau/': '/pt/o-que-fazer-em-burgau/', '/reservations/': '/pt/reservar-alojamento-burgau/', '/luz/': '/pt/luz/', '/winter-long-stays-burgau-algarve/': '/pt/inverno-estadias-longas-burgau-algarve/'},
+      fr: {'/': '/fr/', '/burgau/apartment/': '/fr/location-appartement-burgau/', '/burgau/amenities/': '/fr/appartement-avec-piscine-burgau/', '/burgau/': '/fr/que-faire-a-burgau/', '/reservations/': '/fr/reserver-location-burgau/', '/luz/': '/fr/appartement-praia-da-luz/', '/winter-long-stays-burgau-algarve/': '/fr/hiver-longs-sejours-burgau-algarve/', '/blog/': '/fr/blog/', '/blog/alternative-to-canary-islands-winter-road-cycling-burgau-luz/': '/fr/blog/alternative-canaries-velo-route-hiver-burgau-luz/'}
+    };
+    var map = maps[want];
+    if (map) {
+      var p = location.pathname.replace(/index\.html$/, ''); if (p.slice(-1) !== '/') p += '/';
+      if (map[p]) location.replace(map[p] + (location.hash || ''));
+    }
   } catch (e) {}
 })();
 </script>
@@ -36,9 +60,6 @@
   <meta name="description" content="Piscina, cozinha equipada, ar condicionado, Wi-Fi, garagem e equipamento para bebés: tudo o que encontra neste apartamento com piscina em Burgau, no Algarve.">
   <meta name="keywords" content="apartamento Burgau, alojamento Burgau, casa de férias Burgau, apartamento com piscina Burgau, alojamento local Burgau, apartamento de férias Burgau, T2 Burgau, Praia do Burgau, o que fazer em Burgau, arrendamento de férias Burgau, Algarve">
   <link rel="canonical" href="https://www.casasolarisalgarve.com/pt/apartamento-com-piscina-burgau/">
-  <link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/burgau/amenities/">
-  <link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/apartamento-com-piscina-burgau/">
-  <link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/burgau/amenities/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Casa Solaris">
   <meta property="og:url" content="https://www.casasolarisalgarve.com/pt/apartamento-com-piscina-burgau/">
@@ -47,6 +68,7 @@
   <meta property="og:image" content="https://www.casasolarisalgarve.com/images/pool-loungers-hero.jpg">
   <meta property="og:locale" content="pt_PT">
   <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="fr_FR">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="robots" content="index, follow">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1417,10 +1439,10 @@ class Component extends DCLogic {
   smoobuCalendarUrl = 'https://login.smoobu.com/en/cockpit/widget/show-calendar-iframe/3120931/079e33183035a3e3743d47bd27f5430cca2319415d007e208eebf28d2238abc1';
   siteLang = 'pt';
   siteUrls = {
-    home: { en: '/burgau/apartment/', pt: '/pt/apartamento-burgau/' },
-    tips: { en: '/burgau/amenities/', pt: '/pt/apartamento-com-piscina-burgau/' },
-    burgau: { en: '/burgau/', pt: '/pt/o-que-fazer-em-burgau/' },
-    stay: { en: '/reservations/', pt: '/pt/reservar-alojamento-burgau/' }
+    home: { en: '/burgau/apartment/', pt: '/pt/apartamento-burgau/', fr: '/fr/location-appartement-burgau/' },
+    tips: { en: '/burgau/amenities/', pt: '/pt/apartamento-com-piscina-burgau/', fr: '/fr/appartement-avec-piscine-burgau/' },
+    burgau: { en: '/burgau/', pt: '/pt/o-que-fazer-em-burgau/', fr: '/fr/que-faire-a-burgau/' },
+    stay: { en: '/reservations/', pt: '/pt/reservar-alojamento-burgau/', fr: '/fr/reserver-location-burgau/' }
   };
   previewHash = { home: '#/', tips: '#/amenities', burgau: '#/burgau', stay: '#/reservations' };
 
@@ -1614,7 +1636,8 @@ class Component extends DCLogic {
 
   languages = [
     { code: 'en', hreflang: 'en', label: 'English', short: 'EN', preview: 'Casa%20Solaris%20Website.dc.html' },
-    { code: 'pt', hreflang: 'pt-PT', label: 'Português', short: 'PT', preview: 'Casa%20Solaris%20Website%20PT.dc.html' }
+    { code: 'pt', hreflang: 'pt-PT', label: 'Português', short: 'PT', preview: 'Casa%20Solaris%20Website%20PT.dc.html' },
+    { code: 'fr', hreflang: 'fr', label: 'Français', short: 'FR', preview: 'Casa%20Solaris%20Website.dc.html' }
   ];
 
   chooseLang(code) {
