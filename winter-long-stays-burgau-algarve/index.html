@@ -6,27 +6,29 @@
 <link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/winter-long-stays-burgau-algarve/">
 <link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/inverno-estadias-longas-burgau-algarve/">
 <link rel="alternate" hreflang="fr" href="https://www.casasolarisalgarve.com/fr/hiver-longs-sejours-burgau-algarve/">
+<link rel="alternate" hreflang="de" href="https://www.casasolarisalgarve.com/de/ueberwintern-algarve-burgau/">
 <link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/winter-long-stays-burgau-algarve/">
 <script>
 (function () {
   try {
     if (!/casasolarisalgarve\.com$/.test(location.hostname)) return;
     var q = new URLSearchParams(location.search).get('lang');
-    if (q === 'en' || q === 'pt' || q === 'fr') localStorage.setItem('cs_lang', q);
+    if (q === 'en' || q === 'pt' || q === 'fr' || q === 'de') localStorage.setItem('cs_lang', q);
     document.addEventListener('click', function (e) {
       var a = e.target && e.target.closest ? e.target.closest('a[hreflang], a[lang]') : null;
       var l = a ? (a.getAttribute('hreflang') || a.getAttribute('lang') || '').slice(0, 2).toLowerCase() : '';
-      if (l === 'en' || l === 'pt' || l === 'fr') { try { localStorage.setItem('cs_lang', l); } catch (x) {} }
+      if (l === 'en' || l === 'pt' || l === 'fr' || l === 'de') { try { localStorage.setItem('cs_lang', l); } catch (x) {} }
     }, true);
     if (/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) return;
     var saved = localStorage.getItem('cs_lang');
     var langs = (navigator.languages || [navigator.language || '']).join(',').toLowerCase();
     var tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || '');
     var inPT = /^(Europe\/Lisbon|Atlantic\/Madeira|Atlantic\/Azores)$/.test(tz);
-    var want = saved || ((/(^|,)pt/.test(langs) || inPT) ? 'pt' : (/^fr/.test(langs) ? 'fr' : 'en'));
+    var want = saved || ((/(^|,)pt/.test(langs) || inPT) ? 'pt' : (/^fr/.test(langs) ? 'fr' : (/^de/.test(langs) ? 'de' : 'en')));
     var maps = {
       pt: {'/': '/pt/', '/burgau/apartment/': '/pt/apartamento-burgau/', '/burgau/amenities/': '/pt/apartamento-com-piscina-burgau/', '/burgau/': '/pt/o-que-fazer-em-burgau/', '/reservations/': '/pt/reservar-alojamento-burgau/', '/luz/': '/pt/luz/', '/winter-long-stays-burgau-algarve/': '/pt/inverno-estadias-longas-burgau-algarve/'},
-      fr: {'/': '/fr/', '/burgau/apartment/': '/fr/location-appartement-burgau/', '/burgau/amenities/': '/fr/appartement-avec-piscine-burgau/', '/burgau/': '/fr/que-faire-a-burgau/', '/reservations/': '/fr/reserver-location-burgau/', '/luz/': '/fr/appartement-praia-da-luz/', '/winter-long-stays-burgau-algarve/': '/fr/hiver-longs-sejours-burgau-algarve/', '/blog/': '/fr/blog/', '/blog/alternative-to-canary-islands-winter-road-cycling-burgau-luz/': '/fr/blog/alternative-canaries-velo-route-hiver-burgau-luz/'}
+      fr: {'/': '/fr/', '/burgau/apartment/': '/fr/location-appartement-burgau/', '/burgau/amenities/': '/fr/appartement-avec-piscine-burgau/', '/burgau/': '/fr/que-faire-a-burgau/', '/reservations/': '/fr/reserver-location-burgau/', '/luz/': '/fr/appartement-praia-da-luz/', '/winter-long-stays-burgau-algarve/': '/fr/hiver-longs-sejours-burgau-algarve/', '/blog/': '/fr/blog/', '/blog/alternative-to-canary-islands-winter-road-cycling-burgau-luz/': '/fr/blog/alternative-canaries-velo-route-hiver-burgau-luz/'},
+      de: {'/': '/de/', '/burgau/apartment/': '/de/ferienwohnung-burgau/', '/burgau/amenities/': '/de/ferienwohnung-mit-pool-burgau/', '/burgau/': '/de/burgau-sehenswuerdigkeiten/', '/reservations/': '/de/ferienwohnung-burgau-buchen/', '/luz/': '/de/ferienwohnung-praia-da-luz/', '/winter-long-stays-burgau-algarve/': '/de/ueberwintern-algarve-burgau/', '/blog/': '/de/blog/', '/blog/alternative-to-canary-islands-winter-road-cycling-burgau-luz/': '/de/blog/rennrad-algarve-winter-alternative-kanaren/'}
     };
     var map = maps[want];
     if (map) {
@@ -65,6 +67,7 @@
   <meta property="og:locale" content="en_GB">
   <meta property="og:locale:alternate" content="pt_PT">
   <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
   <meta property="og:url" content="https://www.casasolarisalgarve.com/winter-long-stays-burgau-algarve/">
   <meta property="og:title" content="Winter long-stay rental in Burgau, Algarve: October–April">
   <meta property="og:description" content="Mild days, quiet villages and a house set up for staying a month or more. 15–20% off long stays from October to April.">
@@ -332,7 +335,7 @@
       </div>
       <a href="/blog/" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; white-space:nowrap; color:var(--cs-umber);" style-hover="color:var(--cs-terracotta);">Blog</a>
       <a href="/reservations/" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; white-space:nowrap; color:var(--cs-parchment); background:var(--cs-terracotta); padding:11px 22px; border-radius:3px;" style-hover="background:var(--cs-sunset); color:var(--cs-parchment);">Check availability</a>
-      <span class="cs-langs" style="display:flex; align-items:center; gap:0; white-space:nowrap;"><a href="/pt/inverno-estadias-longas-burgau-algarve/" lang="pt-PT" hreflang="pt" title="Versão em português" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; color:var(--color-text-secondary); padding:9px 6px;" style-hover="color:var(--cs-terracotta);">PT</a><a href="/fr/hiver-longs-sejours-burgau-algarve/" lang="fr" hreflang="fr" title="Version française" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; color:var(--color-text-secondary); padding:9px 6px;" style-hover="color:var(--cs-terracotta);">FR</a></span>
+      <span class="cs-langs" style="display:flex; align-items:center; gap:0; white-space:nowrap;"><a href="/pt/inverno-estadias-longas-burgau-algarve/" lang="pt-PT" hreflang="pt" title="Versão em português" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; color:var(--color-text-secondary); padding:9px 6px;" style-hover="color:var(--cs-terracotta);">PT</a><a href="/fr/hiver-longs-sejours-burgau-algarve/" lang="fr" hreflang="fr" title="Version française" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; color:var(--color-text-secondary); padding:9px 6px;" style-hover="color:var(--cs-terracotta);">FR</a><a href="/de/ueberwintern-algarve-burgau/" lang="de" hreflang="de" title="Deutsche Version" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; color:var(--color-text-secondary); padding:9px 6px;" style-hover="color:var(--cs-terracotta);">DE</a></span>
     </nav>
     <span class="cs-nav-toggle" onClick="{{ toggleMenu }}" aria-label="Menu" style="align-items:center; justify-content:center; width:42px; height:42px; margin:-8px -8px -8px 0; cursor:pointer; color:var(--cs-umber);">
       <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}"><svg class="cs-x" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"></line><line x1="19" y1="5" x2="5" y2="19"></line></svg></sc-if><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="17" x2="21" y2="17"></line></svg>
@@ -360,6 +363,7 @@
     <span style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--cs-terracotta);">English</span>
     <a href="/pt/inverno-estadias-longas-burgau-algarve/" lang="pt-PT" hreflang="pt" style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-text-secondary);">Português</a>
     <a href="/fr/hiver-longs-sejours-burgau-algarve/" lang="fr" hreflang="fr" style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-text-secondary);">Français</a>
+    <a href="/de/ueberwintern-algarve-burgau/" lang="de" hreflang="de" style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-text-secondary);">Deutsch</a>
   </div>
 </div>
 </sc-if>
@@ -719,6 +723,7 @@
   <div style="max-width:1160px; margin:14px auto 0; display:flex; justify-content:center; flex-wrap:wrap; gap:16px;">
     <a href="/pt/inverno-estadias-longas-burgau-algarve/" lang="pt-PT" hreflang="pt" style="font-size:11px; color:var(--color-text-tertiary); text-decoration:underline;" style-hover="color:var(--cs-terracotta);">Português</a>
     <a href="/fr/hiver-longs-sejours-burgau-algarve/" lang="fr" hreflang="fr" style="font-size:11px; color:var(--color-text-tertiary); text-decoration:underline;" style-hover="color:var(--cs-terracotta);">Français</a>
+    <a href="/de/ueberwintern-algarve-burgau/" lang="de" hreflang="de" style="font-size:11px; color:var(--color-text-tertiary); text-decoration:underline;" style-hover="color:var(--cs-terracotta);">Deutsch</a>
     <a href="/sitemap.xml" style="font-size:11px; color:var(--color-text-tertiary); text-decoration:underline;" style-hover="color:var(--cs-terracotta);">Sitemap</a>
     <a href="/llms.txt" style="font-size:11px; color:var(--color-text-tertiary); text-decoration:underline;" style-hover="color:var(--cs-terracotta);">llms.txt</a>
     <a href="/llms-full.txt" style="font-size:11px; color:var(--color-text-tertiary); text-decoration:underline;" style-hover="color:var(--cs-terracotta);">llms-full.txt</a>
@@ -732,7 +737,7 @@ class Component extends DCLogic {
 
   ensureHreflang() {
     if (typeof document === 'undefined' || !document.head) return;
-    const want = [['en', 'https://www.casasolarisalgarve.com/winter-long-stays-burgau-algarve/'], ['pt', 'https://www.casasolarisalgarve.com/pt/inverno-estadias-longas-burgau-algarve/'], ['fr', 'https://www.casasolarisalgarve.com/fr/hiver-longs-sejours-burgau-algarve/'], ['x-default', 'https://www.casasolarisalgarve.com/winter-long-stays-burgau-algarve/']];
+    const want = [['en', 'https://www.casasolarisalgarve.com/winter-long-stays-burgau-algarve/'], ['pt', 'https://www.casasolarisalgarve.com/pt/inverno-estadias-longas-burgau-algarve/'], ['fr', 'https://www.casasolarisalgarve.com/fr/hiver-longs-sejours-burgau-algarve/'], ['de', 'https://www.casasolarisalgarve.com/de/ueberwintern-algarve-burgau/'], ['x-default', 'https://www.casasolarisalgarve.com/winter-long-stays-burgau-algarve/']];
     const have = document.head.querySelectorAll('link[rel="alternate"][hreflang]');
     if (have.length === want.length && want.every(([l, h], i) => have[i].getAttribute('hreflang') === l && have[i].getAttribute('href') === h)) return;
     have.forEach((el) => el.remove());
