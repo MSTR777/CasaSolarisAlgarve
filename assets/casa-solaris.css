@@ -232,3 +232,16 @@ html body .cs-feat-item > * { max-width: 100%; }
    light ring so it stays visible over dark umber sections. */
 html body .csck-btn { box-shadow: 0 0 0 1px rgba(250,246,238,0.6), 0 2px 8px rgba(74,27,12,0.18); }
 body:has(.cs-mmenu) .csck { display: none !important; }
+
+/* Sticky top menu: the page runtime sets #dc-root/.sc-host to height:100%,
+   so the sticky header was released after one screen. Let them grow. */
+#dc-root, #dc-root > .sc-host { height: auto !important; min-height: 100%; }
+
+/* Burgau / Luz switcher (availability calendar): always side by side. */
+html body .cs-am-tabs { flex-wrap: nowrap !important; max-width: 100%; }
+html body .cs-am-tabs > .cs-am-tab { white-space: nowrap; }
+@media (max-width: 600px) {
+  html body .cs-am-tabs { width: 100%; max-width: 360px; }
+  html body .cs-am-tabs > .cs-am-tab { flex: 1 1 0; padding: 11px 10px !important; letter-spacing: 0.12em !important; font-size: 12px !important; }
+  html body .cs-am-pre { display: none; }
+}
