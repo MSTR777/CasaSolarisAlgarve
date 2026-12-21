@@ -294,3 +294,43 @@ html body .cs-intro-bur > div > p:last-child { color: rgba(74,27,12,0.8) !import
     }
   }
 }
+
+/* ================================================================
+   GUEST REVIEWS – one row, scrolls sideways (Dec 2026)
+   Home page Guest book + Reservations. Buttons: assets/cs-reviews.js
+   ================================================================ */
+html body .cs-rev-row {
+  display: flex !important; grid-template-columns: none !important;
+  overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain;
+  padding: 4px 2px 14px; scrollbar-width: thin; scrollbar-color: rgba(153,60,29,0.35) transparent;
+}
+html body .cs-rev-row > figure { flex: 0 0 calc((100% - 48px) / 3); min-width: 0; scroll-snap-align: start; }
+html body .cs-rev-btn:disabled { opacity: 0.35; cursor: default; }
+@media (max-width: 860px) {
+  html body .cs-rev-row { margin: 0 -32px; padding: 4px 32px 14px; scroll-padding: 0 32px; gap: 16px !important; }
+  html body .cs-rev-row > figure { flex-basis: 82%; }
+}
+@media (max-width: 600px) {
+  html body .cs-rev-row { margin: 0 -20px; padding: 4px 20px 14px; scroll-padding: 0 20px; }
+  html body .cs-rev-row > figure { flex-basis: 86%; }
+}
+
+/* ================================================================
+   RESERVATIONS – sketch map with both apartments (Dec 2026)
+   ================================================================ */
+@media (max-width: 700px) {
+  html body .cs-resmap { aspect-ratio: 4 / 3 !important; }
+  html body .cs-resmap .cs-rm-n, html body .cs-resmap .cs-rm-sub { display: none !important; }
+  html body .cs-resmap .cs-rm-name { font-size: 13px !important; letter-spacing: 0.05em !important; }
+  html body .cs-resmap .cs-rm-pin { padding: 6px 9px 7px !important; }
+  html body .cs-resmap .cs-rm-pt { font-size: 15px !important; letter-spacing: 0.04em !important; }
+  html body .cs-resmap .cs-rm-ps { font-size: 7.5px !important; letter-spacing: 0.1em !important; margin-top: 3px !important; }
+  html body .cs-resmap .cs-rm-dot { left: -8px !important; top: -8px !important; width: 16px !important; height: 16px !important; box-shadow: 0 0 0 4px rgba(232,163,61,0.4) !important; }
+  html body .cs-resmap .cs-rm-car span { font-size: 8px !important; letter-spacing: 0.12em !important; padding: 4px 8px !important; }
+  html body .cs-resmap .cs-rm-ocean { font-size: 9px !important; letter-spacing: 0.3em !important; }
+}
+@media (max-width: 700px) {
+  html body .cs-resmap .cs-rm-salema { display: none !important; }
+  html body .cs-resmap .cs-rm-car { left: 74% !important; top: 74% !important; }
+}
