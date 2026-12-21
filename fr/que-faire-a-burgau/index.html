@@ -1419,6 +1419,31 @@
         </div>
       </div>
       </sc-if>
+      <!-- Ask us — directly below the calendar -->
+      <div id="ask-us" style="max-width:1120px; margin:40px auto 0; background:var(--cs-warm-white); border:0.5px solid var(--color-border); border-radius:4px; box-shadow:0 3px 14px rgba(74,27,12,0.12); overflow:hidden; scroll-margin-top:76px;">
+    <div style="height:5px; background:var(--cs-grad);"></div>
+    <div style="padding:40px;">
+      <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.24em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 10px;">Encore une question ?</p>
+      <h2 style="font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; color:var(--cs-umber); margin:0 0 8px;">Écrivez-nous</h2>
+      <p style="font-size:14px; line-height:1.7; color:var(--color-text-secondary); margin:0 0 28px;">Envoyez-nous un mot et nous vous répondrons avant votre réservation, en général sous 24 heures.</p>
+
+      <div class="cs-grid-2" style="display:grid; grid-template-columns:1fr 1fr; gap:18px;">
+        <div>
+          <label style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--color-text-tertiary); display:block; margin-bottom:7px;">Votre nom</label>
+          <input type="text" ref="{{ askNameRef }}" placeholder="Votre nom" style="width:100%; font-family:'Trebuchet MS',sans-serif; font-size:14px; color:var(--cs-umber); padding:11px 12px; border:1px solid var(--color-border); border-radius:3px; background:var(--cs-parchment);">
+        </div>
+        <div>
+          <label style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--color-text-tertiary); display:block; margin-bottom:7px;">Votre e-mail</label>
+          <input type="email" ref="{{ askEmailRef }}" placeholder="vous@email.com" style="width:100%; font-family:'Trebuchet MS',sans-serif; font-size:14px; color:var(--cs-umber); padding:11px 12px; border:1px solid var(--color-border); border-radius:3px; background:var(--cs-parchment);">
+        </div>
+      </div>
+      <div style="margin-top:18px;">
+        <label style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--color-text-tertiary); display:block; margin-bottom:7px;">Message</label>
+        <textarea rows="4" ref="{{ askMessageRef }}" placeholder="Tout ce que vous souhaitez savoir sur la maison ou la région." style="width:100%; font-family:'Trebuchet MS',sans-serif; font-size:14px; color:var(--cs-umber); padding:11px 12px; border:1px solid var(--color-border); border-radius:3px; background:var(--cs-parchment); resize:vertical;"></textarea>
+      </div>
+      <button type="button" onClick="{{ sendAsk }}" style="margin-top:18px; width:100%; text-align:center; font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--cs-parchment); background:var(--cs-terracotta); padding:15px; border-radius:3px; border:none; cursor:pointer;" style-hover="background:var(--cs-sunset);">Envoyer le message</button>
+    </div>
+  </div>
     </div>
   </section>
 
@@ -1468,31 +1493,6 @@
 
     </div>
 
-    <!-- Ask us — below FAQ, full width -->
-    <div id="ask-us" style="max-width:1120px; margin:40px auto 0; background:var(--cs-warm-white); border:0.5px solid var(--color-border); border-radius:4px; box-shadow:0 3px 14px rgba(74,27,12,0.12); overflow:hidden; scroll-margin-top:76px;">
-    <div style="height:5px; background:var(--cs-grad);"></div>
-    <div style="padding:40px;">
-      <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.24em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 10px;">Encore une question ?</p>
-      <h2 style="font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:700; color:var(--cs-umber); margin:0 0 8px;">Écrivez-nous</h2>
-      <p style="font-size:14px; line-height:1.7; color:var(--color-text-secondary); margin:0 0 28px;">Envoyez-nous un mot et nous vous répondrons avant votre réservation, en général sous 24 heures.</p>
-
-      <div class="cs-grid-2" style="display:grid; grid-template-columns:1fr 1fr; gap:18px;">
-        <div>
-          <label style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--color-text-tertiary); display:block; margin-bottom:7px;">Votre nom</label>
-          <input type="text" ref="{{ askNameRef }}" placeholder="Votre nom" style="width:100%; font-family:'Trebuchet MS',sans-serif; font-size:14px; color:var(--cs-umber); padding:11px 12px; border:1px solid var(--color-border); border-radius:3px; background:var(--cs-parchment);">
-        </div>
-        <div>
-          <label style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--color-text-tertiary); display:block; margin-bottom:7px;">Votre e-mail</label>
-          <input type="email" ref="{{ askEmailRef }}" placeholder="vous@email.com" style="width:100%; font-family:'Trebuchet MS',sans-serif; font-size:14px; color:var(--cs-umber); padding:11px 12px; border:1px solid var(--color-border); border-radius:3px; background:var(--cs-parchment);">
-        </div>
-      </div>
-      <div style="margin-top:18px;">
-        <label style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--color-text-tertiary); display:block; margin-bottom:7px;">Message</label>
-        <textarea rows="4" ref="{{ askMessageRef }}" placeholder="Tout ce que vous souhaitez savoir sur la maison ou la région." style="width:100%; font-family:'Trebuchet MS',sans-serif; font-size:14px; color:var(--cs-umber); padding:11px 12px; border:1px solid var(--color-border); border-radius:3px; background:var(--cs-parchment); resize:vertical;"></textarea>
-      </div>
-      <button type="button" onClick="{{ sendAsk }}" style="margin-top:18px; width:100%; text-align:center; font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--cs-parchment); background:var(--cs-terracotta); padding:15px; border-radius:3px; border:none; cursor:pointer;" style-hover="background:var(--cs-sunset);">Envoyer le message</button>
-    </div>
-  </div>
   </section>
 
   <section id="amenities-list" class="cs-pad" style="background:var(--cs-stone); padding:80px 32px; scroll-margin-top:80px;">
