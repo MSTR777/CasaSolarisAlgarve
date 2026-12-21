@@ -249,3 +249,48 @@ html body .cs-am-tabs > .cs-am-tab { white-space: nowrap; }
 /* Burgau intro ("A private apartment above Burgau"): darker sand background
    to separate it from the hero and the key-facts band; keep body text readable. */
 html body .cs-intro-bur > div > p:last-child { color: rgba(74,27,12,0.8) !important; }
+
+/* ================================================================
+   KEY FEATURES ICONS – gentle reveal (Dec 2026)
+   "What each apartment offers" on the Reservations page. The hidden
+   start state only applies once /assets/cs-motion.js has added
+   html.cs-motion, so without JS (or with reduced motion) nothing is hidden.
+   ================================================================ */
+@media (prefers-reduced-motion: no-preference) {
+  html.cs-motion #amenities-list .cs-am-pop > li,
+  html.cs-motion #amenities-list .cs-am-cats > div {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 520ms ease-out, transform 520ms cubic-bezier(.2,.7,.3,1);
+  }
+  html.cs-motion #amenities-list .cs-am-pop > li > span:first-child svg,
+  html.cs-motion #amenities-list .cs-am-cats > div > p > span:first-child svg {
+    opacity: 0;
+    transform: scale(.55) rotate(-14deg);
+    transition: transform 620ms cubic-bezier(.34,1.56,.64,1) 140ms, opacity 300ms ease-out 140ms;
+  }
+  html.cs-motion #amenities-list .cs-am-pop > li.cs-in,
+  html.cs-motion #amenities-list .cs-am-cats > div.cs-in,
+  html.cs-motion #amenities-list .cs-am-pop > li.cs-in > span:first-child svg,
+  html.cs-motion #amenities-list .cs-am-cats > div.cs-in > p > span:first-child svg {
+    opacity: 1;
+    transform: none;
+  }
+  /* Stagger: each tile starts a little after the previous one. */
+  html.cs-motion #amenities-list .cs-am-pop > li:nth-child(2), html.cs-motion #amenities-list .cs-am-cats > div:nth-child(2) { transition-delay: 60ms; }
+  html.cs-motion #amenities-list .cs-am-pop > li:nth-child(3), html.cs-motion #amenities-list .cs-am-cats > div:nth-child(3) { transition-delay: 120ms; }
+  html.cs-motion #amenities-list .cs-am-pop > li:nth-child(4) { transition-delay: 180ms; }
+  html.cs-motion #amenities-list .cs-am-pop > li:nth-child(5) { transition-delay: 240ms; }
+  html.cs-motion #amenities-list .cs-am-pop > li:nth-child(6) { transition-delay: 300ms; }
+  html.cs-motion #amenities-list .cs-am-pop > li:nth-child(7) { transition-delay: 360ms; }
+  html.cs-motion #amenities-list .cs-am-pop > li:nth-child(8) { transition-delay: 420ms; }
+  html.cs-motion #amenities-list .cs-am-pop > li:nth-child(9) { transition-delay: 480ms; }
+  html.cs-motion #amenities-list .cs-am-pop > li:nth-child(n+10) { transition-delay: 540ms; }
+  /* Small lift of the icon on hover (desktop). */
+  @media (hover: hover) {
+    html.cs-motion #amenities-list .cs-am-pop > li.cs-in:hover > span:first-child svg {
+      transform: translateY(-2px) scale(1.12);
+      transition: transform 220ms ease-out;
+    }
+  }
+}
