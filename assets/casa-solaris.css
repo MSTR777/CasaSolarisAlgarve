@@ -339,3 +339,7 @@ html body .cs-rev-btn:disabled { opacity: 0.35; cursor: default; }
 @media (max-width: 860px) {
   html body .cs-faq-grid { grid-template-columns: 1fr !important; gap: 8px !important; }
 }
+
+/* Language switcher: one style everywhere (EN PT FR DE row) */
+html body .cs-langs a:hover { color: var(--cs-terracotta) !important; }
+@media (max-width: 1440px) { html body nav.cs-nav-links { gap: 22px !important; } }
