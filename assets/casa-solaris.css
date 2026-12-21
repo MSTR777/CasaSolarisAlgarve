@@ -334,3 +334,8 @@ html body .cs-rev-btn:disabled { opacity: 0.35; cursor: default; }
   html body .cs-resmap .cs-rm-salema { display: none !important; }
   html body .cs-resmap .cs-rm-car { left: 74% !important; top: 74% !important; }
 }
+
+/* RESERVATIONS – compact FAQ: heading left, accordion right; one column on phones */
+@media (max-width: 860px) {
+  html body .cs-faq-grid { grid-template-columns: 1fr !important; gap: 8px !important; }
+}
