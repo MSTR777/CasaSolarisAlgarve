@@ -6,27 +6,29 @@
 <link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/burgau/">
 <link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/o-que-fazer-em-burgau/">
 <link rel="alternate" hreflang="fr" href="https://www.casasolarisalgarve.com/fr/que-faire-a-burgau/">
+<link rel="alternate" hreflang="de" href="https://www.casasolarisalgarve.com/de/burgau-sehenswuerdigkeiten/">
 <link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/burgau/">
 <script>
 (function () {
   try {
     if (!/casasolarisalgarve\.com$/.test(location.hostname)) return;
     var q = new URLSearchParams(location.search).get('lang');
-    if (q === 'en' || q === 'pt' || q === 'fr') localStorage.setItem('cs_lang', q);
+    if (q === 'en' || q === 'pt' || q === 'fr' || q === 'de') localStorage.setItem('cs_lang', q);
     document.addEventListener('click', function (e) {
       var a = e.target && e.target.closest ? e.target.closest('a[hreflang], a[lang]') : null;
       var l = a ? (a.getAttribute('hreflang') || a.getAttribute('lang') || '').slice(0, 2).toLowerCase() : '';
-      if (l === 'en' || l === 'pt' || l === 'fr') { try { localStorage.setItem('cs_lang', l); } catch (x) {} }
+      if (l === 'en' || l === 'pt' || l === 'fr' || l === 'de') { try { localStorage.setItem('cs_lang', l); } catch (x) {} }
     }, true);
     if (/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) return;
     var saved = localStorage.getItem('cs_lang');
     var langs = (navigator.languages || [navigator.language || '']).join(',').toLowerCase();
     var tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || '');
     var inPT = /^(Europe\/Lisbon|Atlantic\/Madeira|Atlantic\/Azores)$/.test(tz);
-    var want = saved || ((/(^|,)pt/.test(langs) || inPT) ? 'pt' : (/^fr/.test(langs) ? 'fr' : 'en'));
+    var want = saved || ((/(^|,)pt/.test(langs) || inPT) ? 'pt' : (/^fr/.test(langs) ? 'fr' : (/^de/.test(langs) ? 'de' : 'en')));
     var maps = {
       pt: {'/': '/pt/', '/burgau/apartment/': '/pt/apartamento-burgau/', '/burgau/amenities/': '/pt/apartamento-com-piscina-burgau/', '/burgau/': '/pt/o-que-fazer-em-burgau/', '/reservations/': '/pt/reservar-alojamento-burgau/', '/luz/': '/pt/luz/', '/winter-long-stays-burgau-algarve/': '/pt/inverno-estadias-longas-burgau-algarve/'},
-      fr: {'/': '/fr/', '/burgau/apartment/': '/fr/location-appartement-burgau/', '/burgau/amenities/': '/fr/appartement-avec-piscine-burgau/', '/burgau/': '/fr/que-faire-a-burgau/', '/reservations/': '/fr/reserver-location-burgau/', '/luz/': '/fr/appartement-praia-da-luz/', '/winter-long-stays-burgau-algarve/': '/fr/hiver-longs-sejours-burgau-algarve/', '/blog/': '/fr/blog/', '/blog/alternative-to-canary-islands-winter-road-cycling-burgau-luz/': '/fr/blog/alternative-canaries-velo-route-hiver-burgau-luz/'}
+      fr: {'/': '/fr/', '/burgau/apartment/': '/fr/location-appartement-burgau/', '/burgau/amenities/': '/fr/appartement-avec-piscine-burgau/', '/burgau/': '/fr/que-faire-a-burgau/', '/reservations/': '/fr/reserver-location-burgau/', '/luz/': '/fr/appartement-praia-da-luz/', '/winter-long-stays-burgau-algarve/': '/fr/hiver-longs-sejours-burgau-algarve/', '/blog/': '/fr/blog/', '/blog/alternative-to-canary-islands-winter-road-cycling-burgau-luz/': '/fr/blog/alternative-canaries-velo-route-hiver-burgau-luz/'},
+      de: {'/': '/de/', '/burgau/apartment/': '/de/ferienwohnung-burgau/', '/burgau/amenities/': '/de/ferienwohnung-mit-pool-burgau/', '/burgau/': '/de/burgau-sehenswuerdigkeiten/', '/reservations/': '/de/ferienwohnung-burgau-buchen/', '/luz/': '/de/ferienwohnung-praia-da-luz/', '/winter-long-stays-burgau-algarve/': '/de/ueberwintern-algarve-burgau/', '/blog/': '/de/blog/', '/blog/alternative-to-canary-islands-winter-road-cycling-burgau-luz/': '/de/blog/rennrad-algarve-winter-alternative-kanaren/'}
     };
     var map = maps[want];
     if (map) {
@@ -69,6 +71,7 @@
   <meta property="og:locale" content="en_GB">
   <meta property="og:locale:alternate" content="pt_PT">
   <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="robots" content="index, follow">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1563,10 +1566,10 @@ class Component extends DCLogic {
   smoobuCalendarUrl = 'https://login.smoobu.com/en/cockpit/widget/show-calendar-iframe/3120931/079e33183035a3e3743d47bd27f5430cca2319415d007e208eebf28d2238abc1';
   siteLang = 'en';
   siteUrls = {
-    home: { en: '/burgau/apartment/', pt: '/pt/apartamento-burgau/', fr: '/fr/location-appartement-burgau/' },
-    tips: { en: '/burgau/amenities/', pt: '/pt/apartamento-com-piscina-burgau/', fr: '/fr/appartement-avec-piscine-burgau/' },
-    burgau: { en: '/burgau/', pt: '/pt/o-que-fazer-em-burgau/', fr: '/fr/que-faire-a-burgau/' },
-    stay: { en: '/reservations/', pt: '/pt/reservar-alojamento-burgau/', fr: '/fr/reserver-location-burgau/' }
+    home: { en: '/burgau/apartment/', pt: '/pt/apartamento-burgau/', fr: '/fr/location-appartement-burgau/', de: '/de/ferienwohnung-burgau/' },
+    tips: { en: '/burgau/amenities/', pt: '/pt/apartamento-com-piscina-burgau/', fr: '/fr/appartement-avec-piscine-burgau/', de: '/de/ferienwohnung-mit-pool-burgau/' },
+    burgau: { en: '/burgau/', pt: '/pt/o-que-fazer-em-burgau/', fr: '/fr/que-faire-a-burgau/', de: '/de/burgau-sehenswuerdigkeiten/' },
+    stay: { en: '/reservations/', pt: '/pt/reservar-alojamento-burgau/', fr: '/fr/reserver-location-burgau/', de: '/de/ferienwohnung-burgau-buchen/' }
   };
   previewHash = { home: '#/', tips: '#/amenities', burgau: '#/burgau', stay: '#/reservations' };
 
@@ -1763,7 +1766,8 @@ class Component extends DCLogic {
   languages = [
     { code: 'en', hreflang: 'en', label: 'English', short: 'EN', preview: 'Casa%20Solaris%20Website.dc.html' },
     { code: 'pt', hreflang: 'pt-PT', label: 'Português', short: 'PT', preview: 'Casa%20Solaris%20Website%20PT.dc.html' },
-    { code: 'fr', hreflang: 'fr', label: 'Français', short: 'FR', preview: 'Casa%20Solaris%20Website.dc.html' }
+    { code: 'fr', hreflang: 'fr', label: 'Français', short: 'FR', preview: 'Casa%20Solaris%20Website.dc.html' },
+    { code: 'de', hreflang: 'de', label: 'Deutsch', short: 'DE', preview: 'Casa%20Solaris%20Website.dc.html' }
   ];
 
   chooseLang(code) {

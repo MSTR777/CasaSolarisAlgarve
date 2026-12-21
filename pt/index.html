@@ -6,27 +6,29 @@
 <link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/">
 <link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/">
 <link rel="alternate" hreflang="fr" href="https://www.casasolarisalgarve.com/fr/">
+<link rel="alternate" hreflang="de" href="https://www.casasolarisalgarve.com/de/">
 <link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/">
 <script>
 (function () {
   try {
     if (!/casasolarisalgarve\.com$/.test(location.hostname)) return;
     var q = new URLSearchParams(location.search).get('lang');
-    if (q === 'en' || q === 'pt' || q === 'fr') localStorage.setItem('cs_lang', q);
+    if (q === 'en' || q === 'pt' || q === 'fr' || q === 'de') localStorage.setItem('cs_lang', q);
     document.addEventListener('click', function (e) {
       var a = e.target && e.target.closest ? e.target.closest('a[hreflang], a[lang]') : null;
       var l = a ? (a.getAttribute('hreflang') || a.getAttribute('lang') || '').slice(0, 2).toLowerCase() : '';
-      if (l === 'en' || l === 'pt' || l === 'fr') { try { localStorage.setItem('cs_lang', l); } catch (x) {} }
+      if (l === 'en' || l === 'pt' || l === 'fr' || l === 'de') { try { localStorage.setItem('cs_lang', l); } catch (x) {} }
     }, true);
     if (/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) return;
     var saved = localStorage.getItem('cs_lang');
     var langs = (navigator.languages || [navigator.language || '']).join(',').toLowerCase();
     var tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || '');
     var inPT = /^(Europe\/Lisbon|Atlantic\/Madeira|Atlantic\/Azores)$/.test(tz);
-    var want = saved || ((/(^|,)pt/.test(langs) || inPT) ? 'pt' : (/^fr/.test(langs) ? 'fr' : 'en'));
+    var want = saved || ((/(^|,)pt/.test(langs) || inPT) ? 'pt' : (/^fr/.test(langs) ? 'fr' : (/^de/.test(langs) ? 'de' : 'en')));
     var maps = {
       pt: {'/': '/pt/', '/burgau/apartment/': '/pt/apartamento-burgau/', '/burgau/amenities/': '/pt/apartamento-com-piscina-burgau/', '/burgau/': '/pt/o-que-fazer-em-burgau/', '/reservations/': '/pt/reservar-alojamento-burgau/', '/luz/': '/pt/luz/', '/winter-long-stays-burgau-algarve/': '/pt/inverno-estadias-longas-burgau-algarve/'},
-      fr: {'/': '/fr/', '/burgau/apartment/': '/fr/location-appartement-burgau/', '/burgau/amenities/': '/fr/appartement-avec-piscine-burgau/', '/burgau/': '/fr/que-faire-a-burgau/', '/reservations/': '/fr/reserver-location-burgau/', '/luz/': '/fr/appartement-praia-da-luz/', '/winter-long-stays-burgau-algarve/': '/fr/hiver-longs-sejours-burgau-algarve/', '/blog/': '/fr/blog/', '/blog/alternative-to-canary-islands-winter-road-cycling-burgau-luz/': '/fr/blog/alternative-canaries-velo-route-hiver-burgau-luz/'}
+      fr: {'/': '/fr/', '/burgau/apartment/': '/fr/location-appartement-burgau/', '/burgau/amenities/': '/fr/appartement-avec-piscine-burgau/', '/burgau/': '/fr/que-faire-a-burgau/', '/reservations/': '/fr/reserver-location-burgau/', '/luz/': '/fr/appartement-praia-da-luz/', '/winter-long-stays-burgau-algarve/': '/fr/hiver-longs-sejours-burgau-algarve/', '/blog/': '/fr/blog/', '/blog/alternative-to-canary-islands-winter-road-cycling-burgau-luz/': '/fr/blog/alternative-canaries-velo-route-hiver-burgau-luz/'},
+      de: {'/': '/de/', '/burgau/apartment/': '/de/ferienwohnung-burgau/', '/burgau/amenities/': '/de/ferienwohnung-mit-pool-burgau/', '/burgau/': '/de/burgau-sehenswuerdigkeiten/', '/reservations/': '/de/ferienwohnung-burgau-buchen/', '/luz/': '/de/ferienwohnung-praia-da-luz/', '/winter-long-stays-burgau-algarve/': '/de/ueberwintern-algarve-burgau/', '/blog/': '/de/blog/', '/blog/alternative-to-canary-islands-winter-road-cycling-burgau-luz/': '/de/blog/rennrad-algarve-winter-alternative-kanaren/'}
     };
     var map = maps[want];
     if (map) {
@@ -69,6 +71,7 @@
   <meta property="og:locale" content="pt_PT">
   <meta property="og:locale:alternate" content="en_GB">
   <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Casa Solaris","url":"https://www.casasolarisalgarve.com/pt/"},{"@type":"ItemList","name":"Casa Solaris holiday apartments","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"VacationRental","name":"Casa Solaris Burgau","url":"https://www.casasolarisalgarve.com/pt/apartamento-burgau/","address":{"@type":"PostalAddress","addressLocality":"Burgau","addressRegion":"Faro","addressCountry":"PT"}}},{"@type":"ListItem","position":2,"item":{"@type":"VacationRental","name":"Casa Solaris Luz","url":"https://www.casasolarisalgarve.com/pt/luz/","address":{"@type":"PostalAddress","addressLocality":"Praia da Luz","addressRegion":"Faro","addressCountry":"PT"}}}]}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -246,7 +249,7 @@
       </div>
       <a href="/pt/blog/" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; white-space:nowrap; color:var(--cs-umber);" style-hover="color:var(--cs-terracotta);">Blog</a>
       <a href="/pt/reservar-alojamento-burgau/" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; white-space:nowrap; color:var(--cs-parchment); background:var(--cs-terracotta); padding:11px 22px; border-radius:3px;" style-hover="background:var(--cs-sunset); color:var(--cs-parchment);">Ver disponibilidade</a>
-      <span class="cs-langs" style="display:flex; align-items:center; gap:0;"><a href="/" hreflang="en" lang="en" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; color:var(--color-text-secondary); padding:9px 6px;" style-hover="color:var(--cs-terracotta);">EN</a><span style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; color:var(--cs-umber); border:1px solid rgba(74,27,12,0.22); padding:9px 11px; border-radius:3px;">PT</span><a href="/fr/" hreflang="fr" lang="fr" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; color:var(--color-text-secondary); padding:9px 6px;" style-hover="color:var(--cs-terracotta);">FR</a></span>
+      <span class="cs-langs" style="display:flex; align-items:center; gap:0;"><a href="/" hreflang="en" lang="en" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; color:var(--color-text-secondary); padding:9px 6px;" style-hover="color:var(--cs-terracotta);">EN</a><span style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; color:var(--cs-umber); border:1px solid rgba(74,27,12,0.22); padding:9px 11px; border-radius:3px;">PT</span><a href="/fr/" hreflang="fr" lang="fr" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; color:var(--color-text-secondary); padding:9px 6px;" style-hover="color:var(--cs-terracotta);">FR</a><a href="/de/" hreflang="de" lang="de" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; color:var(--color-text-secondary); padding:9px 6px;" style-hover="color:var(--cs-terracotta);">DE</a></span>
     </nav>
 
     <button type="button" class="cs-nav-toggle" onClick="{{ toggleMobile }}" aria-label="Menu" style="align-items:center; justify-content:center; width:44px; height:44px; margin:-8px -8px -8px 0; background:transparent; border:0; cursor:pointer; color:var(--cs-umber);">
@@ -270,7 +273,7 @@
     <a href="/pt/luz/#guide" style="display:flex; align-items:center; gap:12px; font-size:16px; color:var(--cs-umber); padding:11px 0; border-bottom:0.5px solid rgba(153,60,29,0.14); text-decoration:none;"><span style="flex:none; width:30px; height:30px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m15.5 8.5-2 5-5 2 2-5Z"></path></svg></span>O que fazer na Praia da Luz</a>
     <a href="/pt/inverno-estadias-longas-burgau-algarve/" style="font-family:'Trebuchet MS',sans-serif; font-size:13px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--cs-umber); padding:16px 0; border-bottom:0.5px solid rgba(153,60,29,0.14); text-decoration:none; margin-top:14px;">Estadias de inverno</a>
     <a href="/pt/blog/" style="font-family:'Trebuchet MS',sans-serif; font-size:13px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--cs-umber); padding:16px 0; border-bottom:0.5px solid rgba(153,60,29,0.14); text-decoration:none; border-bottom:0; padding-bottom:20px;">Blog</a>
-    <div class="cs-mlang" style="display:flex; flex-wrap:wrap; gap:22px; padding:16px 0; border-bottom:0.5px solid rgba(153,60,29,0.14);"><a href="/" hreflang="en" lang="en" style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-text-secondary);">English</a><span style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--cs-terracotta);">Português</span><a href="/fr/" hreflang="fr" lang="fr" style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-text-secondary);">Français</a></div>
+    <div class="cs-mlang" style="display:flex; flex-wrap:wrap; gap:22px; padding:16px 0; border-bottom:0.5px solid rgba(153,60,29,0.14);"><a href="/" hreflang="en" lang="en" style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-text-secondary);">English</a><span style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--cs-terracotta);">Português</span><a href="/fr/" hreflang="fr" lang="fr" style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-text-secondary);">Français</a><a href="/de/" hreflang="de" lang="de" style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-text-secondary);">Deutsch</a></div>
     <a href="/pt/reservar-alojamento-burgau/" style="align-self:flex-start; margin-top:16px; font-family:'Trebuchet MS',sans-serif; font-size:13px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--cs-terracotta); border-bottom:2px solid var(--cs-terracotta); padding:6px 0; text-decoration:none;">Ver disponibilidade →</a>
   
 </div>

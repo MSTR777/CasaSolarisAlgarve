@@ -2,8 +2,13 @@
   if (window.__csCookie) return; window.__csCookie = true;
   var KEY = 'cs-consent';
   var lng = (document.documentElement.lang || '').toLowerCase();
-  var pt = lng.indexOf('pt') === 0, fr = lng.indexOf('fr') === 0;
-  var T = fr ? {
+  var pt = lng.indexOf('pt') === 0, fr = lng.indexOf('fr') === 0, de = lng.indexOf('de') === 0;
+  var T = de ? {
+    label: 'Cookie-Einstellungen', title: 'Cookies',
+    text: 'Wir verwenden Cookies, die für den Betrieb der Website notwendig sind, und mit Ihrer Einwilligung Analyse- und Marketing-Cookies von Google. Sie können Ihre Auswahl hier jederzeit ändern.',
+    nec: 'Notwendig', necSub: 'Immer aktiv', ana: 'Analyse', anaSub: 'Google Analytics: aufgerufene Seiten', mkt: 'Marketing', mktSub: 'Google-Anzeigenmessung',
+    all: 'Alle akzeptieren', none: 'Alle ablehnen', saved: 'Auswahl gespeichert'
+  } : fr ? {
     label: 'Paramètres des cookies', title: 'Cookies',
     text: 'Nous utilisons des cookies nécessaires au fonctionnement du site et, avec votre accord, des cookies Google de mesure d\u2019audience et de marketing. Vous pouvez modifier votre choix ici à tout moment.',
     nec: 'Nécessaires', necSub: 'Toujours actifs', ana: 'Mesure d\u2019audience', anaSub: 'Google Analytics\u00a0: pages consultées', mkt: 'Marketing', mktSub: 'Mesure publicitaire Google',
