@@ -343,3 +343,8 @@ html body .cs-rev-btn:disabled { opacity: 0.35; cursor: default; }
 /* Language switcher: one style everywhere (EN PT FR DE row) */
 html body .cs-langs a:hover { color: var(--cs-terracotta) !important; }
 @media (max-width: 1440px) { html body nav.cs-nav-links { gap: 22px !important; } }
+
+/* Smoobu calendar: show one iframe per screen size. Both were shown before,
+   so the hidden-in-practice 540px phone iframe stretched the box on desktop. */
+@media (min-width: 768px) { html body iframe.smallDevices { display: none !important; } }
+@media (max-width: 767px) { html body iframe.bigDevices { display: none !important; } }
