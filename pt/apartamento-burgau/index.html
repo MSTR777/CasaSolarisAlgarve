@@ -1623,7 +1623,7 @@ class Component extends DCLogic {
   }
 
   pageFromPath() {
-    if (!this.isProd()) return null;
+    if (!this.isProd() && !/\.netlify\.app$/.test(window.location.hostname)) return null;
     let p = window.location.pathname.replace(/index\.html$/, '').replace(/\.html$/, '');
     if (p.slice(-1) !== '/') p += '/';
     for (const k in this.siteUrls) if (this.siteUrls[k][this.siteLang] === p) return k;
