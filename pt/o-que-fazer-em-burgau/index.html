@@ -1310,32 +1310,7 @@
       
         <p style="font-size:14px; line-height:1.8; color:var(--color-text-secondary); margin:0 auto; padding:4px 24px 22px; max-width:680px; text-align:center;">As datas estão sincronizadas entre o Airbnb, o Booking.com e este site. As datas assinaladas estão indisponíveis — envie um pedido abaixo para reservar as que estão livres.</p>
       </div>
-      </sc-if>
-      <sc-if value="{{ calIsL }}" hint-placeholder-val="{{ false }}">
-      <div style="background:var(--cs-warm-white); border:0.5px solid var(--color-border); border-radius:4px; overflow:hidden; box-shadow:0 2px 8px rgba(74,27,12,0.08);">
-        <div style="height:5px; background:var(--cs-grad);"></div>
-        <div style="padding:52px 32px; text-align:center; max-width:620px; margin:0 auto;">
-          <p style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.24em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 14px;"><span translate="no">Casa Solaris Luz</span> · <span translate="no">Praia da Luz</span></p>
-          <h3 style="font-family:'Cormorant Garamond',Georgia,serif; font-size:30px; font-weight:700; color:var(--cs-umber); margin:0 0 14px; line-height:1.15;">Pergunte pela disponibilidade</h3>
-          <p style="font-size:15px; line-height:1.8; color:var(--color-text-secondary); margin:0 0 28px; text-wrap:pretty;">Envie-nos as suas datas e o número de hóspedes e confirmamos a disponibilidade e o preço da <span translate="no">Casa Solaris Luz</span>, normalmente no prazo de um dia.</p>
-          <div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:14px 24px;">
-            <button type="button" onClick="{{ askLuz }}" style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--cs-parchment); background:var(--cs-terracotta); padding:15px 28px; border-radius:3px; border:none; cursor:pointer; min-height:44px;" style-hover="background:var(--cs-sunset);">Pedir disponibilidade</button>
-          </div>
-        </div>
-      </div>
-      </sc-if>
-    </div>
-  </section>
-
-  <!-- ══════════ ENQUIRE ABOUT YOUR DATES — PRIMARY PATH ══════════ -->
-  <section id="enquire-now" class="cs-pad" style="background:var(--cs-parchment); padding:72px 32px 80px; scroll-margin-top:76px;">
-    <div style="max-width:1120px; margin:0 auto;">
-      <div style="text-align:center; margin:0 auto 40px; max-width:640px;">
-        <p style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.28em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 16px;">Reservas</p>
-        <h2 style="font-family:'Cormorant Garamond',Georgia,serif; font-size:38px; font-weight:700; color:var(--cs-umber); margin:0 0 16px; line-height:1.15;">Pergunte pelas suas datas</h2>
-        <p style="font-size:16px; line-height:1.85; color:var(--color-text-secondary); margin:0;">A <span translate="no">Casa Solaris</span> é reservada e contactada através do Airbnb e do Booking.com — consulte as datas em tempo real e envie o seu pedido diretamente em qualquer uma das plataformas.</p>
-      </div>
-      <div class="cs-grid-2" style="display:grid; grid-template-columns:1fr 1fr; gap:24px; max-width:920px; margin:0 auto;">
+      <div class="cs-grid-2" style="display:grid; grid-template-columns:1fr 1fr; gap:24px; max-width:920px; margin:28px auto 0;">
 
         <div style="background:var(--cs-warm-white); border:0.5px solid var(--color-border); border-radius:4px; padding:36px 32px; box-shadow:0 2px 8px rgba(74,27,12,0.08); display:flex; flex-direction:column; align-items:center; text-align:center;">
           <div style="flex:none; width:68px; height:68px; border-radius:6px; background:#F3F3F3; display:flex; align-items:center; justify-content:center; margin-bottom:20px; padding:8px;">
@@ -1362,6 +1337,26 @@
         </div>
 
       </div>
+      </sc-if>
+      <sc-if value="{{ calIsL }}" hint-placeholder-val="{{ false }}">
+      <div style="background:var(--cs-warm-white); border:0.5px solid var(--color-border); border-radius:4px; overflow:hidden; box-shadow:0 2px 8px rgba(74,27,12,0.08);">
+        <div style="height:5px; background:var(--cs-grad);"></div>
+        <div style="padding:52px 32px; text-align:center; max-width:620px; margin:0 auto;">
+          <p style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.24em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 14px;"><span translate="no">Casa Solaris Luz</span> · <span translate="no">Praia da Luz</span></p>
+          <h3 style="font-family:'Cormorant Garamond',Georgia,serif; font-size:30px; font-weight:700; color:var(--cs-umber); margin:0 0 14px; line-height:1.15;">Pergunte pela disponibilidade</h3>
+          <p style="font-size:15px; line-height:1.8; color:var(--color-text-secondary); margin:0 0 28px; text-wrap:pretty;">Envie-nos as suas datas e o número de hóspedes e confirmamos a disponibilidade e o preço da <span translate="no">Casa Solaris Luz</span>, normalmente no prazo de um dia.</p>
+          <div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:14px 24px;">
+            <button type="button" onClick="{{ askLuz }}" style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--cs-parchment); background:var(--cs-terracotta); padding:15px 28px; border-radius:3px; border:none; cursor:pointer; min-height:44px;" style-hover="background:var(--cs-sunset);">Pedir disponibilidade</button>
+          </div>
+        </div>
+      </div>
+      </sc-if>
+    </div>
+  </section>
+
+  <!-- ══════════ ASK US (the Airbnb / Booking.com cards now sit under the Burgau calendar) ══════════ -->
+  <section id="enquire-now" class="cs-pad cs-ask-sec" style="background:var(--cs-parchment); padding:32px 32px 80px; scroll-margin-top:76px;">
+    <div style="max-width:1120px; margin:0 auto;">
       <!-- Ask us — below the booking options -->
       <div id="ask-us" style="max-width:1120px; margin:40px auto 0; background:var(--cs-warm-white); border:0.5px solid var(--color-border); border-radius:4px; box-shadow:0 3px 14px rgba(74,27,12,0.12); overflow:hidden; scroll-margin-top:76px;">
       <div style="height:5px; background:var(--cs-grad);"></div>
@@ -1392,7 +1387,7 @@
   </section>
 
 
-  <section style="background:var(--cs-parchment); padding:72px 32px 80px;">
+  <section class="cs-pad cs-faq-sec" style="background:var(--cs-parchment); padding:72px 32px 80px;">
     <div style="max-width:1120px; margin:0 auto;">
 
       <!-- FAQ: heading left, compact accordion right -->
