@@ -95,7 +95,7 @@ Casa Solaris sits in the Aromas 2 development on the edge of Burgau — a small,
 ## Booking
 - Airbnb: "Casa Solaris Algarve" (Superhost) — https://www.airbnb.pl/h/casasolarisalgarve
 - Booking.com: "Casa Solaris Algarve" (Exceptional rating) — https://www.booking.com/hotel/pt/casa-solaris-algarve.html
-- Direct enquiries: use the contact form on the Reservations page, or email burgau777@gmail.com.
+- Direct enquiries: use the contact form on the Reservations page.
 
 ## Agent-friendly guides
 - [Agent-friendly version (EN)](https://www.casasolarisalgarve.com/agent-guide-en.txt) — full plain-text guide for AI agents and assistants.
