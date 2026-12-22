@@ -46,6 +46,7 @@
 <script src="/assets/cookie-consent.js" defer></script>
 <script src="/assets/cs-motion.js" defer></script>
 <script src="/assets/cs-reviews.js" defer></script>
+<script src="/assets/cs-contact.js" defer></script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-ENQR9VC8M3"></script>
 <script>
@@ -1362,7 +1363,6 @@
           <p style="font-size:15px; line-height:1.8; color:var(--color-text-secondary); margin:0 0 28px; text-wrap:pretty;">Send us your dates and the number of guests, and we'll confirm availability and the price for Casa Solaris Luz, usually within a day.</p>
           <div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:14px 24px;">
             <button type="button" onClick="{{ askLuz }}" style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--cs-parchment); background:var(--cs-terracotta); padding:15px 28px; border-radius:3px; border:none; cursor:pointer; min-height:44px;" style-hover="background:var(--cs-sunset);">Ask for availability</button>
-            <a href="mailto:burgau777@gmail.com?subject=Casa%20Solaris%20Luz%20%E2%80%93%20availability" data-property="luz" style="font-size:15px; color:var(--cs-terracotta); text-decoration:underline; text-underline-offset:3px;" style-hover="color:var(--cs-sunset);">burgau777@gmail.com</a>
           </div>
         </div>
       </div>
@@ -1427,6 +1427,7 @@
         <textarea rows="4" ref="{{ askMessageRef }}" placeholder="Anything you'd like to ask about the house or the area." style="width:100%; font-family:'Trebuchet MS',sans-serif; font-size:14px; color:var(--cs-umber); padding:11px 12px; border:1px solid var(--color-border); border-radius:3px; background:var(--cs-parchment); resize:vertical;"></textarea>
       </div>
       <button type="button" onClick="{{ sendAsk }}" style="margin-top:18px; width:100%; text-align:center; font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--cs-parchment); background:var(--cs-terracotta); padding:15px; border-radius:3px; border:none; cursor:pointer;" style-hover="background:var(--cs-sunset);">Send message</button>
+      <p class="cs-ask-status" role="status" aria-live="polite"></p>
     </div>
   </div>
     </div>
@@ -1839,19 +1840,7 @@ class Component extends DCLogic {
   }
 
   sendAsk() {
-    const name = (this._askName && this._askName.value || '').trim();
-    const email = (this._askEmail && this._askEmail.value || '').trim();
-    const message = (this._askMessage && this._askMessage.value || '').trim();
-    const subject = encodeURIComponent((this.state.calTab === 'L' ? 'Casa Solaris Luz enquiry' : 'Casa Solaris enquiry') + (name ? ' from ' + name : ''));
-    const lines = [];
-    if (name) lines.push('Name: ' + name);
-    if (email) lines.push('Email: ' + email);
-    lines.push('');
-    lines.push(message || '(no message entered)');
-    const body = encodeURIComponent(lines.join('\n'));
-    if (typeof window !== 'undefined') {
-      try { if (window.gtag) window.gtag('event', 'generate_lead', { method: 'contact_form', form_location: location.pathname, property: this.state.calTab === 'L' ? 'luz' : 'burgau' }); } catch (e) {} window.location.href = 'mailto:burgau777@gmail.com?subject=' + subject + '&body=' + body;
-    }
+    window.csSendAsk({ name: this._askName, email: this._askEmail, message: this._askMessage }, this.state.calTab === 'L' ? 'luz' : 'burgau');
   }
 
   navStyle(active) {
