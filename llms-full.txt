@@ -129,7 +129,7 @@ Q: When do I receive arrival details?
 A: Directions and door codes are sent once the booking is confirmed on the booking platform used.
 
 ## Booking channels
-- Direct: contact form on the Reservations page of the website, or email burgau777@gmail.com. A live availability calendar (powered by Smoobu, synced across channels) is embedded on the Reservations page.
+- Direct: contact form on the Reservations page of the website. A live availability calendar (powered by Smoobu, synced across channels) is embedded on the Reservations page.
 - Airbnb: "Casa Solaris Algarve" — https://www.airbnb.pl/h/casasolarisalgarve (Superhost)
 - Booking.com: "Casa Solaris Algarve" — https://www.booking.com/hotel/pt/casa-solaris-algarve.html (Exceptional rating)
 
