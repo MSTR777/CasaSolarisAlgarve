@@ -359,3 +359,23 @@ html body .cs-langs a:hover { color: var(--cs-terracotta) !important; }
 @media (max-width: 600px) {
   html body .cs-enq-btn { font-size: 11px !important; letter-spacing: 0.08em !important; padding: 15px 12px !important; white-space: nowrap; }
 }
+
+/* ================================================================
+   RESERVATIONS – phone spacing (Dec 2026): even side margins, tighter
+   vertical rhythm, comfortable tap targets, cookie button less in the way
+   ================================================================ */
+@media (max-width: 600px) {
+  html body main[data-screen-label="Reservations"] .cs-pad { padding: 48px 20px !important; }
+  html body main[data-screen-label="Reservations"] #calendar.cs-pad { padding: 40px 16px 32px !important; }
+  html body main[data-screen-label="Reservations"] .cs-ask-sec.cs-pad { padding: 8px 16px 40px !important; }
+  html body main[data-screen-label="Reservations"] .cs-faq-sec.cs-pad { padding: 40px 20px 48px !important; }
+  html body #ask-us { margin-top: 24px !important; }
+  html body #ask-us > div:nth-child(2) { padding: 26px 20px 24px !important; }
+  html body #calendar .cs-grid-2 > div { padding: 28px 20px !important; }
+  html body #calendar .cs-grid-2 { gap: 16px !important; margin-top: 20px !important; }
+  html body #calendar .cs-am-tab { min-height: 44px !important; }
+  html body .csck { left: 10px !important; bottom: calc(10px + env(safe-area-inset-bottom)) !important; }
+  html body .csck:not(.open) .csck-btn { width: 36px !important; height: 36px !important; opacity: 0.6; }
+  html body .csck:not(.open) .csck-btn svg { width: 18px; height: 18px; }
+  html body .csck:not(.open) .csck-dot { top: 5px; right: 5px; }
+}
