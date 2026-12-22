@@ -379,3 +379,15 @@ html body .cs-langs a:hover { color: var(--cs-terracotta) !important; }
   html body .csck:not(.open) .csck-btn svg { width: 18px; height: 18px; }
   html body .csck:not(.open) .csck-dot { top: 5px; right: 5px; }
 }
+
+/* LOCATION TABS (Burgau / Luz) – label + bold place name */
+html body .cs-am-tab.cs-loc-tab { display:inline-flex !important; flex-direction:column; align-items:center; justify-content:center; gap:3px; padding:10px 26px !important; min-height:60px !important; min-width:140px; line-height:1.1; }
+html body .cs-loc-tab .cs-loc-k { font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; opacity:0.75; }
+html body .cs-loc-tab .cs-loc-v { display:inline-flex; align-items:center; gap:6px; font-family:'Cormorant Garamond',Georgia,serif; font-size:22px; font-weight:700; letter-spacing:0.02em; text-transform:none; }
+html body .cs-loc-tab .cs-loc-pin { flex:none; margin-top:1px; }
+html body .cs-am-tab:focus { outline:none; }
+html body .cs-am-tab:focus-visible { outline:2px solid var(--cs-sunset, #D97A3A); outline-offset:3px; }
+@media (max-width:600px) {
+  html body .cs-am-tab.cs-loc-tab { flex:1 1 0; min-width:0; padding:10px 12px !important; min-height:58px !important; }
+  html body .cs-loc-tab .cs-loc-v { font-size:20px; }
+}
