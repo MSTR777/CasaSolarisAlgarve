@@ -335,6 +335,12 @@ html body .cs-rev-btn:disabled { opacity: 0.35; cursor: default; }
   html body .cs-resmap .cs-rm-car { left: 74% !important; top: 74% !important; }
 }
 
+/* "Ask us" form: message under the button (assets/cs-contact.js) */
+html body .cs-ask-status { margin: 14px 0 0; padding: 12px 14px; border-left: 3px solid var(--cs-terracotta); background: var(--cs-parchment); font-size: 15px; line-height: 1.6; color: var(--cs-umber); }
+html body .cs-ask-status:empty { display: none; }
+html body .cs-ask-status[data-kind="ok"] { border-left-color: #5B7F4B; }
+html body #ask-us [aria-invalid="true"] { border-color: var(--cs-terracotta) !important; }
+
 /* RESERVATIONS – compact FAQ: heading left, accordion right; one column on phones */
 @media (max-width: 860px) {
   html body .cs-faq-grid { grid-template-columns: 1fr !important; gap: 8px !important; }
