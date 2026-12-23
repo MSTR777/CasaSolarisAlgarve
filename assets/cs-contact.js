@@ -1,5 +1,5 @@
 /* Casa Solaris – sends the "Ask us" form to Netlify Forms without leaving the page.
-   Called by sendAsk() on the Burgau / Reservations pages (EN, PT, FR, DE).
+   Called by sendAsk() on the Burgau / Reservations pages (EN, PT, FR, DE, NL).
    The form is registered with Netlify by the static copy in /__forms.html:
    field names in both files must match. */
 (function () {
@@ -31,6 +31,13 @@
       sending: 'Wird gesendet…',
       ok: 'Vielen Dank! Ihre Nachricht wurde gesendet. Wir antworten in der Regel innerhalb eines Tages.',
       error: 'Ihre Nachricht konnte nicht gesendet werden. Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut. Ihr Text ist noch da.'
+    },
+    nl: {
+      email: 'Vul een geldig e-mailadres in, zodat we kunnen antwoorden.',
+      message: 'Schrijf een kort bericht.',
+      sending: 'Bezig met versturen…',
+      ok: 'Bedankt! Je bericht is verstuurd. We antwoorden meestal binnen een dag.',
+      error: 'Je bericht kon niet worden verstuurd. Controleer je verbinding en probeer het opnieuw. Je tekst staat er nog.'
     }
   };
   var EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
