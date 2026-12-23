@@ -101,7 +101,7 @@
     function lift(){
       var bar = document.querySelector('.cs-mbar, .cs-mobile-book, [data-sticky-book]'), h = 0;
       if (bar) { var cs = getComputedStyle(bar); if (cs.display !== 'none' && cs.position === 'fixed') h = bar.getBoundingClientRect().height; }
-      w.style.bottom = h ? 'calc(' + (h + 12) + 'px + env(safe-area-inset-bottom))' : '';
+      if (h) w.style.setProperty('bottom', 'calc(' + (h + 12) + 'px + env(safe-area-inset-bottom))', 'important'); else w.style.removeProperty('bottom');
     }
     // First visit (no stored choice): show the panel so the visitor can actually decide.
     // Without this almost nobody opens the small icon, analytics_storage stays 'denied' and GA4 shows no data.
