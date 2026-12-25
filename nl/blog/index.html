@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="content-language" content="nl">
+<link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/blog/">
+<link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/blog/">
+<link rel="alternate" hreflang="fr" href="https://www.casasolarisalgarve.com/fr/blog/">
+<link rel="alternate" hreflang="de" href="https://www.casasolarisalgarve.com/de/blog/">
+<link rel="alternate" hreflang="nl" href="https://www.casasolarisalgarve.com/nl/blog/">
+<link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/blog/">
+<script>
+(function () {
+  try {
+    if (!/casasolarisalgarve\.com$/.test(location.hostname)) return;
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'en' || q === 'pt' || q === 'fr' || q === 'de' || q === 'nl') localStorage.setItem('cs_lang', q);
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[hreflang], a[lang]') : null;
+      var l = a ? (a.getAttribute('hreflang') || a.getAttribute('lang') || '').slice(0, 2).toLowerCase() : '';
+      if (l === 'en' || l === 'pt' || l === 'fr' || l === 'de' || l === 'nl') { try { localStorage.setItem('cs_lang', l); } catch (x) {} }
+    }, true);
+    if (/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) return;
+    var saved = localStorage.getItem('cs_lang');
+    var langs = (navigator.languages || [navigator.language || '']).join(',').toLowerCase();
+    var tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || '');
+    var inPT = /^(Europe\/Lisbon|Atlantic\/Madeira|Atlantic\/Azores)$/.test(tz);
+    var want = saved || ((/(^|,)pt/.test(langs) || inPT) ? 'pt' : (/^fr/.test(langs) ? 'fr' : (/^de/.test(langs) ? 'de' : (/^nl/.test(langs) ? 'nl' : 'en'))));
+    var maps = {
+      pt: {'/': '/pt/', '/burgau/apartment/': '/pt/apartamento-burgau/', '/burgau/amenities/': '/pt/apartamento-com-piscina-burgau/', '/burgau/': '/pt/o-que-fazer-em-burgau/', '/reservations/': '/pt/reservar-alojamento-burgau/', '/luz/': '/pt/luz/', '/winter-long-stays-burgau-algarve/': '/pt/inverno-estadias-longas-burgau-algarve/'},
+      fr: {'/': '/fr/', '/burgau/apartment/': '/fr/location-appartement-burgau/', '/burgau/amenities/': '/fr/appartement-avec-piscine-burgau/', '/burgau/': '/fr/que-faire-a-burgau/', '/reservations/': '/fr/reserver-location-burgau/', '/luz/': '/fr/appartement-praia-da-luz/', '/winter-long-stays-burgau-algarve/': '/fr/hiver-longs-sejours-burgau-algarve/', '/blog/': '/fr/blog/', '/blog/alternative-to-canary-islands-winter-road-cycling-burgau-luz/': '/fr/blog/alternative-canaries-velo-route-hiver-burgau-luz/'},
+      de: {'/': '/de/', '/burgau/apartment/': '/de/ferienwohnung-burgau/', '/burgau/amenities/': '/de/ferienwohnung-mit-pool-burgau/', '/burgau/': '/de/burgau-sehenswuerdigkeiten/', '/reservations/': '/de/ferienwohnung-burgau-buchen/', '/luz/': '/de/ferienwohnung-praia-da-luz/', '/winter-long-stays-burgau-algarve/': '/de/ueberwintern-algarve-burgau/', '/blog/': '/de/blog/', '/blog/alternative-to-canary-islands-winter-road-cycling-burgau-luz/': '/de/blog/rennrad-algarve-winter-alternative-kanaren/'},
+      nl: {'/': '/nl/', '/burgau/apartment/': '/nl/vakantieappartement-burgau/', '/burgau/amenities/': '/nl/appartement-met-zwembad-burgau/', '/burgau/': '/nl/wat-te-doen-in-burgau/', '/reservations/': '/nl/appartement-burgau-boeken/', '/luz/': '/nl/vakantieappartement-praia-da-luz/', '/winter-long-stays-burgau-algarve/': '/nl/overwinteren-algarve-burgau/', '/blog/': '/nl/blog/', '/blog/alternative-to-canary-islands-winter-road-cycling-burgau-luz/': '/nl/blog/wielrennen-algarve-winter-alternatief-canarische-eilanden/'}
+    };
+    var map = maps[want];
+    if (map) {
+      var p = location.pathname.replace(/index\.html$/, ''); if (p.slice(-1) !== '/') p += '/';
+      if (map[p]) location.replace(map[p] + (location.hash || ''));
+    }
+  } catch (e) {}
+})();
+</script>
+<!-- Consent Mode v2 defaults (before GTM) -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var c=null;try{c=JSON.parse(localStorage.getItem('cs-consent'))}catch(e){}var a=c&&c.analytics?'granted':'denied',m=c&&c.marketing?'granted':'denied';gtag('consent','default',{analytics_storage:a,ad_storage:m,ad_user_data:m,ad_personalization:m,functionality_storage:'granted',security_storage:'granted',wait_for_update:500});})();</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KV9BSFQJ');</script>
+<!-- End Google Tag Manager -->
+<script src="/assets/cookie-consent.js" defer></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ENQR9VC8M3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ENQR9VC8M3');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>Blog: tips voor Burgau en de westelijke Algarve | Casa Solaris</title>
+  <meta name="description" content="Seizoenen, kustwandelingen, stranden en praktische tips voor Burgau, Praia da Luz en de westelijke Algarve, van de eigenaren van Casa Solaris.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://www.casasolarisalgarve.com/nl/blog/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Casa Solaris">
+  <meta property="og:locale" content="nl_NL">
+  <meta property="og:locale:alternate" content="pt_PT">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:url" content="https://www.casasolarisalgarve.com/nl/blog/">
+  <meta property="og:title" content="Blog: tips voor Burgau en de westelijke Algarve | Casa Solaris">
+  <meta property="og:description" content="Seizoenen, kustwandelingen, stranden en praktische tips voor Burgau en de westelijke Algarve.">
+  <meta property="og:image" content="https://www.casasolarisalgarve.com/images/blog-burgau-harbour-boats-sunset.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/rss+xml" title="Casa Solaris-blog" href="https://www.casasolarisalgarve.com/blog/feed.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link rel="stylesheet" href="/assets/casa-solaris.css">
+  <style>
+    body { margin: 0; background: var(--cs-parchment); -webkit-font-smoothing: antialiased; }
+    a { color: var(--cs-terracotta); text-decoration: none; }
+    a:hover { color: var(--cs-sunset); }
+    * { box-sizing: border-box; }
+    img { max-width: 100%; }
+    .cs-nav-toggle { display: none; }
+    @media (max-width: 860px) {
+      .cs-nav-links { display: none !important; }
+      .cs-nav-toggle { display: flex !important; }
+      .cs-grid-3 { grid-template-columns: 1fr !important; }
+      .bl-featured { grid-template-columns: 1fr !important; }
+      .bl-featured-body { padding: 28px 24px 32px !important; }
+      .bl-grid { grid-template-columns: 1fr 1fr !important; }
+    }
+    @media (max-width: 600px) {
+      .bl-wrap { padding-left: 20px !important; padding-right: 20px !important; }
+      .bl-h1 { font-size: 34px !important; }
+      .bl-grid { grid-template-columns: 1fr !important; }
+    }
+  
+    @media (max-width: 1080px) { .cs-nav-links { display: none !important; } .cs-nav-toggle { display: flex !important; } }
+
+    .cs-dd-menu { display: flex !important; opacity: 0; visibility: hidden; transform: translateY(-6px); pointer-events: none; transition: opacity 180ms cubic-bezier(0.22,0.61,0.36,1) 120ms, transform 220ms cubic-bezier(0.22,0.61,0.36,1) 120ms, visibility 0s linear 340ms; }
+    .cs-dd:hover > .cs-dd-menu, .cs-dd:focus-within > .cs-dd-menu { opacity: 1; visibility: visible; transform: translateY(0); pointer-events: auto; transition-delay: 0s, 0s, 0s; }
+    .cs-dd > a svg { transition: transform 220ms cubic-bezier(0.22,0.61,0.36,1); }
+    .cs-dd:hover > a svg, .cs-dd:focus-within > a svg { transform: rotate(180deg); }
+    .cs-dd-item > span:first-child { transition: background 180ms ease, transform 180ms ease; }
+    .cs-dd-item:hover > span:first-child { background: #FFFDF8 !important; transform: scale(1.06); }
+    @media (prefers-reduced-motion: reduce) { .cs-dd-menu, .cs-dd > a svg { transition: none !important; } }
+
+    @media (max-width: 860px) { .cs-foot5 { grid-template-columns: 1fr 1fr !important; gap: 32px 24px !important; } .cs-foot5 > :first-child { grid-column: 1 / -1 !important; } }
+
+    @media (max-width: 860px) { .cs-foot5 > :first-child { grid-row: auto !important; } .cs-foot-desc, .cs-foot-ben { grid-column: 1 / -1 !important; } .cs-foot-ben ul { grid-template-columns: 1fr 1fr !important; } .cs-foot-desc ul { grid-template-columns: 1fr !important; } .cs-foot-bottom { grid-template-columns: 1fr !important; justify-items: center !important; text-align: center !important; } }
+
+    .cs-nav-toggle svg.cs-x ~ svg { display: none; }
+</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Blog",
+        "@id": "https://www.casasolarisalgarve.com/nl/blog/#blog",
+        "name": "Casa Solaris-blog",
+        "url": "https://www.casasolarisalgarve.com/nl/blog/",
+        "description": "Seizoenen, kustwandelingen, stranden en praktische tips voor Burgau en de westelijke Algarve.",
+        "inLanguage": "nl",
+        "publisher": { "@type": "Organization", "name": "Casa Solaris", "url": "https://www.casasolarisalgarve.com/nl/" },
+        "blogPost": [
+          {
+            "@type": "BlogPosting",
+            "headline": "Wielrennen in de Algarve in de winter: het alternatief voor de Canarische Eilanden",
+            "url": "https://www.casasolarisalgarve.com/nl/blog/wielrennen-algarve-winter-alternatief-canarische-eilanden/",
+            "datePublished": "2026-12-20T09:00:00+00:00",
+            "image": "https://www.casasolarisalgarve.com/images/blog-cycling-hero-inland-road-almadena.jpg"
+          },
+          {
+            "@type": "BlogPosting",
+            "headline": "Winterzon in de westelijke Algarve: waarom Burgau en Luz van november t/m februari op hun best zijn",
+            "url": "https://www.casasolarisalgarve.com/blog/winter-sun-algarve-burgau-luz/",
+            "datePublished": "2026-11-08T09:00:00+00:00",
+            "image": "https://www.casasolarisalgarve.com/images/blog-burgau-harbour-boats-sunset.jpg"
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.casasolarisalgarve.com/nl/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.casasolarisalgarve.com/nl/blog/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</helmet>
+
+<header style="position:sticky; top:0; z-index:50; background:rgba(250,246,238,0.94); backdrop-filter:blur(10px); border-bottom:0.5px solid rgba(153,60,29,0.18);">
+  <div style="max-width:1200px; margin:0 auto; padding:16px 32px; display:flex; align-items:center; justify-content:space-between; gap:24px;">
+    <a href="/nl/" style="display:flex; align-items:center; gap:12px; text-decoration:none;">
+      <svg width="30" height="30" viewBox="0 0 66 66" aria-hidden="true" style="flex:none;">
+        <g transform="translate(33 33)">
+          <rect x="-24" y="-24" width="48" height="48" rx="3" fill="none" stroke="#993C1D" stroke-width="1.6"></rect>
+          <circle cx="0" cy="0" r="19.5" fill="none" stroke="#D85A30" stroke-width="0.7"></circle>
+          <g fill="#993C1D"><polygon points="0,-19 5,-4.5 0,-7 -5,-4.5"></polygon><polygon points="0,19 5,4.5 0,7 -5,4.5"></polygon><polygon points="-19,0 -4.5,-5 -7,0 -4.5,5"></polygon><polygon points="19,0 4.5,-5 7,0 4.5,5"></polygon></g>
+          <g fill="#D85A30"><polygon points="-13,-13 -3.2,-2 -4.8,-1 -2,-3.2"></polygon><polygon points="13,-13 3.2,-2 4.8,-1 2,-3.2"></polygon><polygon points="-13,13 -3.2,2 -4.8,1 -2,3.2"></polygon><polygon points="13,13 3.2,2 4.8,1 2,3.2"></polygon></g>
+          <circle cx="0" cy="0" r="5.5" fill="none" stroke="#993C1D" stroke-width="0.9"></circle>
+          <circle cx="0" cy="0" r="2.6" fill="#E8A33D"></circle>
+        </g>
+      </svg>
+      <span translate="no" style="white-space:nowrap; font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:22px; letter-spacing:0.18em; color:var(--cs-umber); text-transform:uppercase;">Casa Solaris</span>
+    </a>
+    <nav class="cs-nav-links" style="display:flex; align-items:center; gap:28px;">
+      <div class="cs-dd" style="position:relative;">
+        <a href="/nl/vakantieappartement-burgau/" aria-haspopup="true" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; white-space:nowrap; color:var(--cs-umber); display:flex; align-items:center; gap:6px; padding:12px 0;" style-hover="color:var(--cs-terracotta);"><span translate="no">Burgau</span><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 L5 6.5 L8 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+        <div class="cs-dd-menu" role="menu" style="position:absolute; top:100%; left:-20px; min-width:280px; flex-direction:column; background:#FFFDF8; border:0.5px solid rgba(153,60,29,0.18); border-radius:3px; box-shadow:0 3px 12px rgba(74,27,12,0.18); padding:8px 0; z-index:60;">
+          <a role="menuitem" href="/nl/vakantieappartement-burgau/" class="cs-dd-item" style="display:flex; align-items:center; gap:12px; padding:10px 18px; color:var(--cs-umber); white-space:nowrap;" style-hover="background:var(--cs-stone); color:var(--cs-terracotta);"><span style="flex:none; width:32px; height:32px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"></path><path d="M5 9.5V21h14V9.5"></path><path d="M10 21v-6h4v6"></path></svg></span><span style="display:flex; flex-direction:column; gap:2px;"><span style="font-size:15px; line-height:1.2;">Het appartement</span><span style="font-size:12px; line-height:1.3; color:var(--color-text-secondary);">Begane grond, terras en zwembad</span></span></a>
+          <a role="menuitem" href="/nl/appartement-met-zwembad-burgau/" class="cs-dd-item" style="display:flex; align-items:center; gap:12px; padding:10px 18px; color:var(--cs-umber); white-space:nowrap;" style-hover="background:var(--cs-stone); color:var(--cs-terracotta);"><span style="flex:none; width:32px; height:32px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"></path><path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5H6V11a2 2 0 0 0-4 0Z"></path><path d="M4 18v2"></path><path d="M20 18v2"></path></svg></span><span style="display:flex; flex-direction:column; gap:2px;"><span style="font-size:15px; line-height:1.2;">Voorzieningen</span><span style="font-size:12px; line-height:1.3; color:var(--color-text-secondary);">Keuken, wifi, kinderspullen</span></span></a>
+        </div>
+      </div>
+      <div class="cs-dd" style="position:relative;">
+        <a href="/nl/vakantieappartement-praia-da-luz/#apartment" aria-haspopup="true" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; white-space:nowrap; color:var(--cs-umber); display:flex; align-items:center; gap:6px; padding:12px 0;" style-hover="color:var(--cs-terracotta);"><span translate="no">Praia da Luz</span><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 L5 6.5 L8 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+        <div class="cs-dd-menu" role="menu" style="position:absolute; top:100%; left:-20px; min-width:280px; flex-direction:column; background:#FFFDF8; border:0.5px solid rgba(153,60,29,0.18); border-radius:3px; box-shadow:0 3px 12px rgba(74,27,12,0.18); padding:8px 0; z-index:60;">
+          <a role="menuitem" href="/nl/vakantieappartement-praia-da-luz/#apartment" class="cs-dd-item" style="display:flex; align-items:center; gap:12px; padding:10px 18px; color:var(--cs-umber); white-space:nowrap;" style-hover="background:var(--cs-stone); color:var(--cs-terracotta);"><span style="flex:none; width:32px; height:32px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"></path><path d="M5 9.5V21h14V9.5"></path><path d="M10 21v-6h4v6"></path></svg></span><span style="display:flex; flex-direction:column; gap:2px;"><span style="font-size:15px; line-height:1.2;">Het appartement</span><span style="font-size:12px; line-height:1.3; color:var(--color-text-secondary);">Zeezicht, twee zwembaden, gym</span></span></a>
+          <a role="menuitem" href="/nl/vakantieappartement-praia-da-luz/#amenities" class="cs-dd-item" style="display:flex; align-items:center; gap:12px; padding:10px 18px; color:var(--cs-umber); white-space:nowrap;" style-hover="background:var(--cs-stone); color:var(--cs-terracotta);"><span style="flex:none; width:32px; height:32px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"></path><path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5H6V11a2 2 0 0 0-4 0Z"></path><path d="M4 18v2"></path><path d="M20 18v2"></path></svg></span><span style="display:flex; flex-direction:column; gap:2px;"><span style="font-size:15px; line-height:1.2;">Voorzieningen</span><span style="font-size:12px; line-height:1.3; color:var(--color-text-secondary);">Wifi, Netflix, parkeren</span></span></a>
+        </div>
+      </div>
+      <a href="/nl/overwinteren-algarve-burgau/" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; white-space:nowrap; color:var(--cs-umber);" style-hover="color:var(--cs-terracotta);">Overwinteren</a>
+      <div class="cs-dd" style="position:relative;">
+        <a href="/nl/wat-te-doen-in-burgau/" aria-haspopup="true" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; white-space:nowrap; color:var(--cs-umber); display:flex; align-items:center; gap:6px; padding:12px 0;" style-hover="color:var(--cs-terracotta);">Gids<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 L5 6.5 L8 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+        <div class="cs-dd-menu" role="menu" style="position:absolute; top:100%; left:-20px; min-width:280px; flex-direction:column; background:#FFFDF8; border:0.5px solid rgba(153,60,29,0.18); border-radius:3px; box-shadow:0 3px 12px rgba(74,27,12,0.18); padding:8px 0; z-index:60;">
+          <a role="menuitem" href="/nl/wat-te-doen-in-burgau/" class="cs-dd-item" style="display:flex; align-items:center; gap:12px; padding:10px 18px; color:var(--cs-umber); white-space:nowrap;" style-hover="background:var(--cs-stone); color:var(--cs-terracotta);"><span style="flex:none; width:32px; height:32px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m15.5 8.5-2 5-5 2 2-5Z"></path></svg></span><span style="display:flex; flex-direction:column; gap:2px;"><span style="font-size:15px; line-height:1.2;">Wat te doen in <span translate="no">Burgau</span></span><span style="font-size:12px; line-height:1.3; color:var(--color-text-secondary);">Stranden, wandelingen, de haven</span></span></a>
+          <a role="menuitem" href="/nl/vakantieappartement-praia-da-luz/#guide" class="cs-dd-item" style="display:flex; align-items:center; gap:12px; padding:10px 18px; color:var(--cs-umber); white-space:nowrap;" style-hover="background:var(--cs-stone); color:var(--cs-terracotta);"><span style="flex:none; width:32px; height:32px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m15.5 8.5-2 5-5 2 2-5Z"></path></svg></span><span style="display:flex; flex-direction:column; gap:2px;"><span style="font-size:15px; line-height:1.2;">Wat te doen in <span translate="no">Praia da Luz</span></span><span style="font-size:12px; line-height:1.3; color:var(--color-text-secondary);">Strand, boulevard, restaurants</span></span></a>
+        </div>
+      </div>
+      <a href="/nl/blog/" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; white-space:nowrap; color:var(--cs-terracotta);" style-hover="color:var(--cs-terracotta);">Blog</a>
+      <a href="/nl/appartement-burgau-boeken/" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; white-space:nowrap; color:var(--cs-parchment); background:var(--cs-terracotta); padding:11px 22px; border-radius:3px;" style-hover="background:var(--cs-sunset); color:var(--cs-parchment);">Beschikbaarheid</a>
+      <span class="cs-langs" translate="no" style="display:flex; align-items:center; gap:0;"><a href="/blog/" hreflang="en" lang="en" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; color:var(--color-text-secondary); padding:9px 6px;" style-hover="color:var(--cs-terracotta);">EN</a><a href="/pt/blog/" hreflang="pt-PT" lang="pt" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; color:var(--color-text-secondary); padding:9px 6px;" style-hover="color:var(--cs-terracotta);">PT</a><a href="/fr/blog/" hreflang="fr" lang="fr" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; color:var(--color-text-secondary); padding:9px 6px;" style-hover="color:var(--cs-terracotta);">FR</a><a href="/de/blog/" hreflang="de" lang="de" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; color:var(--color-text-secondary); padding:9px 6px;" style-hover="color:var(--cs-terracotta);">DE</a><span style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; color:var(--cs-umber); border:1px solid rgba(74,27,12,0.22); padding:9px 11px; border-radius:3px;">NL</span></span>
+    </nav>
+    <span class="cs-nav-toggle" onClick="{{ toggleMenu }}" aria-label="Menu" style="align-items:center; justify-content:center; width:42px; height:42px; margin:-8px -8px -8px 0; cursor:pointer; color:var(--cs-umber);">
+      <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}"><svg class="cs-x" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"></line><line x1="19" y1="5" x2="5" y2="19"></line></svg></sc-if><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="17" x2="21" y2="17"></line></svg>
+    </span>
+  </div>
+</header>
+
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+<div style="max-height:calc(100vh - 63px); overflow-y:auto; position:fixed; top:63px; left:0; right:0; z-index:49; background:rgba(250,246,238,0.98); backdrop-filter:blur(10px); border-bottom:0.5px solid rgba(153,60,29,0.18); box-shadow:0 10px 26px rgba(74,27,12,0.16); padding:8px 24px 22px; display:flex; flex-direction:column;">
+  <button type="button" onClick="{{ toggleMenu }}" aria-label="Menu sluiten" style="align-self:flex-end; display:flex; align-items:center; gap:8px; min-height:44px; margin:4px 0 0; padding:0 2px; background:transparent; border:0; cursor:pointer; font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.18em; text-transform:uppercase; color:var(--cs-terracotta);">Sluiten <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"></line><line x1="19" y1="5" x2="5" y2="19"></line></svg></button>
+    <div class="cs-mlang" translate="no" style="display:flex; flex-wrap:wrap; gap:22px; padding:16px 0; border-bottom:0.5px solid rgba(153,60,29,0.14);"><a href="/blog/" hreflang="en" lang="en" style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-text-secondary);">English</a><a href="/pt/blog/" hreflang="pt-PT" lang="pt" style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-text-secondary);">Português</a><a href="/fr/blog/" hreflang="fr" lang="fr" style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-text-secondary);">Français</a><a href="/de/blog/" hreflang="de" lang="de" style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--color-text-secondary);">Deutsch</a><span style="font-family:'Trebuchet MS',sans-serif; font-size:12px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--cs-terracotta);">Nederlands</span></div>
+    <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.26em; text-transform:uppercase; color:var(--cs-terracotta); margin:20px 0 2px;"><span translate="no">Burgau</span></p>
+    <a href="/nl/vakantieappartement-burgau/" style="display:flex; align-items:center; gap:12px; font-size:16px; color:var(--cs-umber); padding:11px 0; border-bottom:0.5px solid rgba(153,60,29,0.14); text-decoration:none;"><span style="flex:none; width:30px; height:30px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"></path><path d="M5 9.5V21h14V9.5"></path><path d="M10 21v-6h4v6"></path></svg></span>Het appartement</a>
+    <a href="/nl/appartement-met-zwembad-burgau/" style="display:flex; align-items:center; gap:12px; font-size:16px; color:var(--cs-umber); padding:11px 0; border-bottom:0.5px solid rgba(153,60,29,0.14); text-decoration:none;"><span style="flex:none; width:30px; height:30px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"></path><path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5H6V11a2 2 0 0 0-4 0Z"></path></svg></span>Voorzieningen</a>
+    <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.26em; text-transform:uppercase; color:var(--cs-terracotta); margin:20px 0 2px;"><span translate="no">Praia da Luz</span></p>
+    <a href="/nl/vakantieappartement-praia-da-luz/#apartment" style="display:flex; align-items:center; gap:12px; font-size:16px; color:var(--cs-umber); padding:11px 0; border-bottom:0.5px solid rgba(153,60,29,0.14); text-decoration:none;"><span style="flex:none; width:30px; height:30px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"></path><path d="M5 9.5V21h14V9.5"></path><path d="M10 21v-6h4v6"></path></svg></span>Het appartement</a>
+    <a href="/nl/vakantieappartement-praia-da-luz/#amenities" style="display:flex; align-items:center; gap:12px; font-size:16px; color:var(--cs-umber); padding:11px 0; border-bottom:0.5px solid rgba(153,60,29,0.14); text-decoration:none;"><span style="flex:none; width:30px; height:30px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"></path><path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5H6V11a2 2 0 0 0-4 0Z"></path></svg></span>Voorzieningen</a>
+    <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.26em; text-transform:uppercase; color:var(--cs-terracotta); margin:20px 0 2px;">Gids</p>
+    <a href="/nl/wat-te-doen-in-burgau/" style="display:flex; align-items:center; gap:12px; font-size:16px; color:var(--cs-umber); padding:11px 0; border-bottom:0.5px solid rgba(153,60,29,0.14); text-decoration:none;"><span style="flex:none; width:30px; height:30px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m15.5 8.5-2 5-5 2 2-5Z"></path></svg></span>Wat te doen in Burgau</a>
+    <a href="/nl/vakantieappartement-praia-da-luz/#guide" style="display:flex; align-items:center; gap:12px; font-size:16px; color:var(--cs-umber); padding:11px 0; border-bottom:0.5px solid rgba(153,60,29,0.14); text-decoration:none;"><span style="flex:none; width:30px; height:30px; border-radius:50%; background:var(--cs-stone); border:0.5px solid rgba(153,60,29,0.2); display:flex; align-items:center; justify-content:center; color:var(--cs-terracotta);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m15.5 8.5-2 5-5 2 2-5Z"></path></svg></span>Wat te doen in Praia da Luz</a>
+    <a href="/nl/overwinteren-algarve-burgau/" style="font-family:'Trebuchet MS',sans-serif; font-size:13px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--cs-umber); padding:16px 0; border-bottom:0.5px solid rgba(153,60,29,0.14); text-decoration:none; margin-top:14px;">Overwinteren</a>
+    <a href="/nl/blog/" style="font-family:'Trebuchet MS',sans-serif; font-size:13px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--cs-umber); padding:16px 0; border-bottom:0.5px solid rgba(153,60,29,0.14); text-decoration:none; border-bottom:0; padding-bottom:20px;">Blog</a>
+    <a href="/nl/appartement-burgau-boeken/" style="align-self:flex-start; margin-top:16px; font-family:'Trebuchet MS',sans-serif; font-size:13px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--cs-terracotta); border-bottom:2px solid var(--cs-terracotta); padding:6px 0; text-decoration:none;">Bekijk de beschikbaarheid →</a>
+  
+</div>
+</sc-if>
+
+<main data-screen-label="Blog index">
+  <section class="bl-wrap" style="padding:80px 32px 48px;">
+    <div style="max-width:1120px; margin:0 auto;">
+      <nav aria-label="Kruimelpad" style="margin:0 0 28px;">
+        <ol style="list-style:none; margin:0; padding:0; display:flex; gap:8px; font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.18em; text-transform:uppercase; color:rgba(74,27,12,0.6);">
+          <li><a href="/nl/vakantieappartement-burgau/" style="color:rgba(74,27,12,0.6);" style-hover="color:var(--cs-terracotta);">Home</a></li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page" style="color:var(--cs-terracotta);">Blog</li>
+        </ol>
+      </nav>
+      <p style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.32em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 18px;"><span translate="no">Burgau</span> · Westelijke Algarve</p>
+      <h1 class="bl-h1" style="font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:52px; line-height:1.1; letter-spacing:0.04em; text-transform:uppercase; color:var(--cs-umber); margin:0 0 20px;">Verhalen uit <span translate="no">Burgau</span></h1>
+      <p style="font-size:18px; line-height:1.8; color:rgba(74,27,12,0.75); margin:0; max-width:620px; text-wrap:pretty;">Seizoenen, kustwandelingen, stranden en praktische tips voor <span translate="no">Burgau</span>, <span translate="no">Praia da Luz</span> en de westelijke Algarve, van de eigenaren van <span translate="no">Casa Solaris</span>.</p>
+    </div>
+  </section>
+
+  <section class="bl-wrap" style="padding:0 32px 96px;">
+    <div style="max-width:1120px; margin:0 auto;">
+      <article class="bl-featured" style="display:grid; grid-template-columns:minmax(0,7fr) minmax(0,5fr); background:var(--cs-warm-white); border:0.5px solid rgba(153,60,29,0.18); border-radius:3px; overflow:hidden; box-shadow:0 2px 8px rgba(74,27,12,0.12);">
+        <a href="/nl/blog/wielrennen-algarve-winter-alternatief-canarische-eilanden/" style="display:block; position:relative; min-height:320px;" aria-hidden="true" tabindex="-1">
+          <img src="/images/blog-cycling-hero-inland-road-almadena.jpg" alt="Uitzicht over het stuur op een rustige weg in het binnenland met een parasolden bij Almádena" width="2000" height="1500" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 55%;">
+        </a>
+        <div class="bl-featured-body" style="padding:44px 44px 46px; display:flex; flex-direction:column; justify-content:center; position:relative;">
+          <div style="position:absolute; top:0; left:0; right:0; height:2px; background:var(--cs-grad);"></div>
+          <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.24em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 14px;">Fietsen · Nieuwste</p>
+          <h2 style="font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:28px; line-height:1.25; letter-spacing:0.03em; text-transform:uppercase; color:var(--cs-umber); margin:0 0 14px; text-wrap:balance;"><a href="/nl/blog/wielrennen-algarve-winter-alternatief-canarische-eilanden/" style="color:inherit;" style-hover="color:var(--cs-terracotta);">Wielrennen in de winter, het alternatief voor de Canarische Eilanden: routes vanuit <span translate="no">Burgau</span> en <span translate="no">Luz</span></a></h2>
+          <p style="font-size:16px; line-height:1.7; color:rgba(74,27,12,0.75); margin:0 0 20px;">Drie flexibele rondes over rustig asfalt in de westelijke Algarve, met vertrek vanuit <span translate="no">Burgau</span> of <span translate="no">Praia da Luz</span>.</p>
+          <p style="display:flex; flex-wrap:wrap; gap:6px 16px; font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:rgba(74,27,12,0.6); margin:0 0 24px;"><time datetime="2026-12-20">20 december 2026</time><span>5 min leestijd</span></p>
+          <a href="/nl/blog/wielrennen-algarve-winter-alternatief-canarische-eilanden/" style="align-self:flex-start; font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--cs-parchment); background:var(--cs-terracotta); padding:14px 24px; border-radius:3px;" style-hover="background:var(--cs-sunset); color:var(--cs-parchment);">Lees het artikel</a>
+        </div>
+      </article>
+      <div style="height:28px;"></div>
+      <article class="bl-featured" style="display:grid; grid-template-columns:minmax(0,7fr) minmax(0,5fr); background:var(--cs-warm-white); border:0.5px solid rgba(153,60,29,0.18); border-radius:3px; overflow:hidden; box-shadow:0 2px 8px rgba(74,27,12,0.12);">
+        <a href="/blog/where-to-stay-near-lagos-praia-da-luz-burgau/" style="display:block; position:relative; min-height:320px;" aria-hidden="true" tabindex="-1">
+          <img src="/images/web/lagos-promenade-hero.jpg" alt="De boulevard met palmbomen langs de rivier in Lagos, Algarve" width="2000" height="1500" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 62%;">
+        </a>
+        <div class="bl-featured-body" style="padding:44px 44px 46px; display:flex; flex-direction:column; justify-content:center; position:relative;">
+          <div style="position:absolute; top:0; left:0; right:0; height:2px; background:var(--cs-grad);"></div>
+          <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.24em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 14px;">Waar overnachten</p>
+          <h2 style="font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:28px; line-height:1.25; letter-spacing:0.03em; text-transform:uppercase; color:var(--cs-umber); margin:0 0 14px; text-wrap:balance;"><a href="/blog/where-to-stay-near-lagos-praia-da-luz-burgau/" style="color:inherit;" style-hover="color:var(--cs-terracotta);">Naar de Algarve en Lagos in gedachten? Kenners kiezen liever voor deze 2 plekken op maar 15 minuten afstand</a></h2>
+          <p style="font-size:16px; line-height:1.7; color:rgba(74,27,12,0.75); margin:0 0 20px;">Lagos voor de jachthaven en de avonden, <span translate="no">Praia da Luz</span> en <span translate="no">Burgau</span> voor de dagen waarop je echt wilt uitrusten.</p>
+          <p style="display:flex; flex-wrap:wrap; gap:6px 16px; font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:rgba(74,27,12,0.6); margin:0 0 24px;"><time datetime="2026-11-18">18 november 2026</time><span>5 min leestijd</span></p>
+          <a href="/blog/where-to-stay-near-lagos-praia-da-luz-burgau/" style="align-self:flex-start; font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--cs-parchment); background:var(--cs-terracotta); padding:14px 24px; border-radius:3px;" style-hover="background:var(--cs-sunset); color:var(--cs-parchment);">Lees het artikel (Engels)</a>
+        </div>
+      </article>
+      <div style="height:28px;"></div>
+      <article class="bl-featured" style="display:grid; grid-template-columns:minmax(0,7fr) minmax(0,5fr); background:var(--cs-warm-white); border:0.5px solid rgba(153,60,29,0.18); border-radius:3px; overflow:hidden; box-shadow:0 2px 8px rgba(74,27,12,0.12);">
+        <a href="/blog/remote-work-algarve-burgau-luz/" style="display:block; position:relative; min-height:320px;" aria-hidden="true" tabindex="-1">
+          <img src="/images/work-desk.jpg" alt="De vaste werkplek in Casa Solaris in Burgau" width="2000" height="1500" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 50%;">
+        </a>
+        <div class="bl-featured-body" style="padding:44px 44px 46px; display:flex; flex-direction:column; justify-content:center; position:relative;">
+          <div style="position:absolute; top:0; left:0; right:0; height:2px; background:var(--cs-grad);"></div>
+          <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.24em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 14px;">Werken op afstand</p>
+          <h2 style="font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:28px; line-height:1.25; letter-spacing:0.03em; text-transform:uppercase; color:var(--cs-umber); margin:0 0 14px; text-wrap:balance;"><a href="/blog/remote-work-algarve-burgau-luz/" style="color:inherit;" style-hover="color:var(--cs-terracotta);">Op afstand werken in de westelijke Algarve: 500 Mbps glasvezel in <span translate="no">Burgau</span> en <span translate="no">Praia da Luz</span></a></h2>
+          <p style="font-size:16px; line-height:1.7; color:rgba(74,27,12,0.75); margin:0 0 20px;">Snel symmetrisch internet, een bureau, verwarming voor de koelere maanden en na het werk naar het strand.</p>
+          <p style="display:flex; flex-wrap:wrap; gap:6px 16px; font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:rgba(74,27,12,0.6); margin:0 0 24px;"><time datetime="2026-12-01">1 december 2026</time><span>5 min leestijd</span></p>
+          <a href="/blog/remote-work-algarve-burgau-luz/" style="align-self:flex-start; font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--cs-parchment); background:var(--cs-terracotta); padding:14px 24px; border-radius:3px;" style-hover="background:var(--cs-sunset); color:var(--cs-parchment);">Lees het artikel (Engels)</a>
+        </div>
+      </article>
+      <div style="height:28px;"></div>
+      <article class="bl-featured" style="display:grid; grid-template-columns:minmax(0,7fr) minmax(0,5fr); background:var(--cs-warm-white); border:0.5px solid rgba(153,60,29,0.18); border-radius:3px; overflow:hidden; box-shadow:0 2px 8px rgba(74,27,12,0.12);">
+        <a href="/blog/winter-sun-algarve-burgau-luz/" style="display:block; position:relative; min-height:320px;" aria-hidden="true" tabindex="-1">
+          <img src="/images/blog-burgau-harbour-boats-sunset.jpg" alt="Vissersboten in de haven van Burgau bij zonsondergang, westelijke Algarve" width="2000" height="1500" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 62%;">
+        </a>
+        <div class="bl-featured-body" style="padding:44px 44px 46px; display:flex; flex-direction:column; justify-content:center; position:relative;">
+          <div style="position:absolute; top:0; left:0; right:0; height:2px; background:var(--cs-grad);"></div>
+          <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.24em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 14px;">Seizoenen</p>
+          <h2 style="font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:28px; line-height:1.25; letter-spacing:0.03em; text-transform:uppercase; color:var(--cs-umber); margin:0 0 14px; text-wrap:balance;"><a href="/blog/winter-sun-algarve-burgau-luz/" style="color:inherit;" style-hover="color:var(--cs-terracotta);">Winterzon in de westelijke Algarve: waarom <span translate="no">Burgau</span> en <span translate="no">Luz</span> van november t/m februari op hun best zijn</a></h2>
+          <p style="font-size:16px; line-height:1.7; color:rgba(74,27,12,0.75); margin:0 0 20px;">Zachte middagen, bijna tien uur daglicht en een kust die gemaakt is om te wandelen, fietsen en golfen.</p>
+          <p style="display:flex; flex-wrap:wrap; gap:6px 16px; font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:rgba(74,27,12,0.6); margin:0 0 24px;"><time datetime="2026-11-08">8 november 2026</time><span>6 min leestijd</span></p>
+          <a href="/blog/winter-sun-algarve-burgau-luz/" style="align-self:flex-start; font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.16em; text-transform:uppercase; color:var(--cs-parchment); background:var(--cs-terracotta); padding:14px 24px; border-radius:3px;" style-hover="background:var(--cs-sunset); color:var(--cs-parchment);">Lees het artikel (Engels)</a>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer style="background:var(--cs-warm-white); padding:64px 32px 40px; border-top:4px solid transparent; border-image:var(--cs-grad) 1;">
+  <div class="cs-foot5" style="max-width:1160px; margin:0 auto; display:grid; grid-template-columns:minmax(0,1.3fr) repeat(4, minmax(0,1fr)); gap:44px 40px;">
+    <div style="grid-row:1 / span 2;">
+      <a href="/nl/" style="display:block;"><img src="/images/casa-solaris-lockup-light.png" alt="Casa Solaris, westelijke Algarve" style="width:100%; max-width:280px; height:auto; display:block;"></a>
+    </div>
+    <div>
+      <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.22em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 18px;"><span translate="no">Burgau</span></p>
+      <div style="display:flex; flex-direction:column; gap:12px;">
+        <a href="/nl/vakantieappartement-burgau/" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Het appartement</a>
+        <a href="/nl/appartement-met-zwembad-burgau/" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Voorzieningen</a>
+        <a href="/nl/wat-te-doen-in-burgau/" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Wat te doen in <span translate="no">Burgau</span></a>
+      </div>
+    </div>
+    <div>
+      <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.22em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 18px;"><span translate="no">Praia da Luz</span></p>
+      <div style="display:flex; flex-direction:column; gap:12px;">
+        <a href="/nl/vakantieappartement-praia-da-luz/#apartment" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Het appartement</a>
+        <a href="/nl/vakantieappartement-praia-da-luz/#amenities" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Voorzieningen</a>
+        <a href="/nl/vakantieappartement-praia-da-luz/#guide" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Wat te doen in <span translate="no">Praia da Luz</span></a>
+      </div>
+    </div>
+    <div>
+      <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.22em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 18px;">Plannen</p>
+      <div style="display:flex; flex-direction:column; gap:12px;">
+        <a href="/nl/" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Beide appartementen</a>
+        <a href="/nl/overwinteren-algarve-burgau/" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Overwinteren en lang verblijf</a>
+        <a href="/nl/blog/" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Blog</a>
+        <a href="/nl/appartement-burgau-boeken/" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Reserveren</a>
+      </div>
+    </div>
+    <div>
+      <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.22em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 18px;">Contact</p>
+      <div style="display:flex; flex-direction:column; gap:12px;">
+        <a href="/nl/appartement-burgau-boeken/" style="font-size:14px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Stuur een aanvraag</a>
+        <a href="https://www.booking.com/hotel/pt/casa-solaris-algarve.html" target="_blank" rel="noopener" style="font-size:14px; color:var(--color-text-secondary); display:inline-flex; align-items:center;" style-hover="color:var(--cs-terracotta);"><span style="display:inline-flex; align-items:center; justify-content:center; width:15px; height:15px; border-radius:3px; background:#003580; margin-right:6px; flex:none;"><span style="font-family:Georgia,serif; font-weight:700; font-size:9.5px; color:#fff; line-height:1;">B</span></span>Booking.com</a>
+        <a href="https://www.airbnb.pl/h/casasolarisalgarve" target="_blank" rel="noopener" style="font-size:14px; color:var(--color-text-secondary); display:inline-flex; align-items:center;" style-hover="color:var(--cs-terracotta);"><span style="display:inline-flex; align-items:center; justify-content:center; width:15px; height:15px; border-radius:3px; background:#FF385C; margin-right:6px; flex:none;"><svg width="9" height="9" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2C9 6 4 12.5 4 16.5A8 5.5 0 0 0 12 22a8 5.5 0 0 0 8-5.5C20 12.5 15 6 12 2z"></path></svg></span>Airbnb</a>
+      </div>
+    </div>
+    <div class="cs-foot-desc" style="grid-column:2 / span 2;">
+      <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.22em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 18px;">Kenmerken</p>
+      <ul style="list-style:none; margin:0 0 16px; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:10px 24px;">
+        <li style="display:flex; align-items:center; gap:9px; font-size:13.5px; line-height:1.4; color:var(--color-text-secondary);"><span style="flex:none; color:var(--cs-terracotta); display:flex;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path></svg></span>5 personen in Burgau, 4 in Luz</li>
+        <li style="display:flex; align-items:center; gap:9px; font-size:13.5px; line-height:1.4; color:var(--color-text-secondary);"><span style="flex:none; color:var(--cs-terracotta); display:flex;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"></path><path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"></path><path d="M2 17h20"></path></svg></span>Elk met 2 slaapkamers en 2 badkamers</li>
+        <li style="display:flex; align-items:center; gap:9px; font-size:13.5px; line-height:1.4; color:var(--color-text-secondary);"><span style="flex:none; color:var(--cs-terracotta); display:flex;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 5a2 2 0 0 0-2 2v11"></path><path d="M9 5a2 2 0 0 0-2 2v11"></path><path d="M7 13h10"></path><path d="M2 19c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"></path></svg></span>Zwembad bij beide appartementen</li>
+        <li style="display:flex; align-items:center; gap:9px; font-size:13.5px; line-height:1.4; color:var(--color-text-secondary);"><span style="flex:none; color:var(--cs-terracotta); display:flex;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11a9 9 0 0 1 18 0Z"></path><path d="M12 11v9"></path><path d="M2 21c2-1.3 4-1.3 6 0s4 1.3 6 0 4-1.3 6 0"></path></svg></span>6–8 minuten lopen naar het strand</li>
+        <li style="display:flex; align-items:center; gap:9px; font-size:13.5px; line-height:1.4; color:var(--color-text-secondary);"><span style="flex:none; color:var(--cs-terracotta); display:flex;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h.01"></path><path d="M2 8.82a15 15 0 0 1 20 0"></path><path d="M5 12.86a10 10 0 0 1 14 0"></path><path d="M8.5 16.43a5 5 0 0 1 7 0"></path></svg></span>500 Mb/s glasvezelwifi en Netflix</li>
+        <li style="display:flex; align-items:center; gap:9px; font-size:13.5px; line-height:1.4; color:var(--color-text-secondary);"><span style="flex:none; color:var(--cs-terracotta); display:flex;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M9 17V7h4a3 3 0 0 1 0 6H9"></path></svg></span>Gratis parkeren</li>
+      </ul>
+      <a href="/nl/appartement-burgau-boeken/" style="font-family:'Trebuchet MS',sans-serif; font-size:11px; font-weight:bold; letter-spacing:0.14em; text-transform:uppercase; color:var(--cs-terracotta); border-bottom:1px solid var(--cs-terracotta); padding-bottom:3px;" style-hover="color:var(--cs-sunset); border-color:var(--cs-sunset);">Alle kenmerken →</a>
+    </div>
+    <div class="cs-foot-ben" style="grid-column:4 / span 2;">
+      <p style="font-family:'Trebuchet MS',sans-serif; font-size:10px; font-weight:bold; letter-spacing:0.22em; text-transform:uppercase; color:var(--cs-terracotta); margin:0 0 18px;">In beide appartementen</p>
+      <ul style="list-style:none; margin:0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:10px 24px;">
+          <li><a href="/nl/#included" style="font-size:13.5px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Zwembaden</a></li>
+          <li><a href="/nl/#included" style="font-size:13.5px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Zo op het strand</a></li>
+          <li><a href="/nl/#included" style="font-size:13.5px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Supersnelle wifi en Netflix</a></li>
+          <li><a href="/nl/#included" style="font-size:13.5px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Keuken en eethoek</a></li>
+          <li><a href="/nl/#included" style="font-size:13.5px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Klaar voor baby’s en kinderen</a></li>
+          <li><a href="/nl/#included" style="font-size:13.5px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Brandschoon</a></li>
+          <li><a href="/nl/#included" style="font-size:13.5px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Makkelijk bereikbaar, gratis parkeren</a></li>
+          <li><a href="/nl/#included" style="font-size:13.5px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Airconditioning en verwarming</a></li>
+          <li><a href="/nl/#included" style="font-size:13.5px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Groepen tot 8 personen, met kinderen</a></li>
+          <li><a href="/nl/#included" style="font-size:13.5px; color:var(--color-text-secondary);" style-hover="color:var(--cs-terracotta);">Design en kwaliteit</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="cs-foot-bottom" style="max-width:1160px; margin:40px auto 0; padding-top:24px; border-top:0.5px solid var(--color-border); display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:12px;">
+    <p style="font-size:12px; color:var(--color-text-tertiary); margin:0;">© 2026 <span translate="no">Casa Solaris</span>. Alle rechten voorbehouden.</p>
+    <p style="font-size:13px; color:var(--cs-umber); margin:0; display:flex; align-items:center; gap:7px;">Gemaakt met de warmte van de Algarve. <svg width="13" height="13" viewBox="0 0 24 24" fill="#D85A30" aria-label="love" role="img" style="flex:none;"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.8 4.5c2.1 0 3.6 1.1 4.6 2.6.9-1.5 2.5-2.6 4.6-2.6 3.8 0 5.9 3.8 4.4 7.2C19.5 16.4 12 21 12 21z"></path></svg></p>
+    <span aria-hidden="true"></span>
+  </div>
+  <div style="max-width:1160px; margin:14px auto 0; display:flex; justify-content:center; flex-wrap:wrap; gap:16px;">
+    <a href="/sitemap.xml" style="font-size:11px; color:var(--color-text-tertiary); text-decoration:underline;" style-hover="color:var(--cs-terracotta);">Sitemap</a>
+    <a href="/llms.txt" style="font-size:11px; color:var(--color-text-tertiary); text-decoration:underline;" style-hover="color:var(--cs-terracotta);">llms.txt</a>
+    <a href="/llms-full.txt" style="font-size:11px; color:var(--color-text-tertiary); text-decoration:underline;" style-hover="color:var(--cs-terracotta);">llms-full.txt</a>
+    <a href="/agent-guide-en.txt" style="font-size:11px; color:var(--color-text-tertiary); text-decoration:underline;" style-hover="color:var(--cs-terracotta);">Versie voor AI-assistenten (EN)</a>
+  </div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { menuOpen: false };
+  renderVals() {
+    return {
+      menuOpen: this.state.menuOpen,
+      toggleMenu: () => this.setState((s) => ({ menuOpen: !s.menuOpen }))
+    };
+  }
+}
+</script>
+</body>
+</html>

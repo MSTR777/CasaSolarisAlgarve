@@ -2,8 +2,13 @@
   if (window.__csCookie) return; window.__csCookie = true;
   var KEY = 'cs-consent';
   var lng = (document.documentElement.lang || '').toLowerCase();
-  var pt = lng.indexOf('pt') === 0, fr = lng.indexOf('fr') === 0, de = lng.indexOf('de') === 0;
-  var T = de ? {
+  var pt = lng.indexOf('pt') === 0, fr = lng.indexOf('fr') === 0, de = lng.indexOf('de') === 0, nl = lng.indexOf('nl') === 0;
+  var T = nl ? {
+    label: 'Cookie-instellingen', title: 'Cookies',
+    text: 'We gebruiken cookies die nodig zijn om de site te laten werken en, met jouw toestemming, analyse- en marketingcookies van Google. Je kunt je keuze hier altijd wijzigen.',
+    nec: 'Noodzakelijk', necSub: 'Altijd aan', ana: 'Analyse', anaSub: 'Google Analytics: welke pagina\u2019s worden gelezen', mkt: 'Marketing', mktSub: 'Advertentiemeting van Google',
+    all: 'Alles accepteren', none: 'Alles weigeren', saved: 'Keuze opgeslagen'
+  } : de ? {
     label: 'Cookie-Einstellungen', title: 'Cookies',
     text: 'Wir verwenden Cookies, die für den Betrieb der Website notwendig sind, und mit Ihrer Einwilligung Analyse- und Marketing-Cookies von Google. Sie können Ihre Auswahl hier jederzeit ändern.',
     nec: 'Notwendig', necSub: 'Immer aktiv', ana: 'Analyse', anaSub: 'Google Analytics: aufgerufene Seiten', mkt: 'Marketing', mktSub: 'Google-Anzeigenmessung',
@@ -96,7 +101,7 @@
     function lift(){
       var bar = document.querySelector('.cs-mbar, .cs-mobile-book, [data-sticky-book]'), h = 0;
       if (bar) { var cs = getComputedStyle(bar); if (cs.display !== 'none' && cs.position === 'fixed') h = bar.getBoundingClientRect().height; }
-      w.style.bottom = h ? 'calc(' + (h + 12) + 'px + env(safe-area-inset-bottom))' : '';
+      if (h) w.style.setProperty('bottom', 'calc(' + (h + 12) + 'px + env(safe-area-inset-bottom))', 'important'); else w.style.removeProperty('bottom');
     }
     // First visit (no stored choice): show the panel so the visitor can actually decide.
     // Without this almost nobody opens the small icon, analytics_storage stays 'denied' and GA4 shows no data.
