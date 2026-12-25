@@ -72,13 +72,21 @@
   </url>
   <url>
     <loc>https://www.casasolarisalgarve.com/blog/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.casasolarisalgarve.com/fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.casasolarisalgarve.com/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://www.casasolarisalgarve.com/blog/christmas-day-portugal-burgau-swim/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/blog/christmas-day-portugal-burgau-swim/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/blog/dia-de-natal-portugal-banho-burgau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/blog/christmas-day-portugal-burgau-swim/"/>
   </url>
   <url>
     <loc>https://www.casasolarisalgarve.com/blog/alternative-to-canary-islands-winter-road-cycling-burgau-luz/</loc>
@@ -186,13 +194,21 @@
   </url>
   <url>
     <loc>https://www.casasolarisalgarve.com/pt/blog/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.casasolarisalgarve.com/fr/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.casasolarisalgarve.com/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://www.casasolarisalgarve.com/pt/blog/dia-de-natal-portugal-banho-burgau/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.casasolarisalgarve.com/blog/christmas-day-portugal-burgau-swim/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.casasolarisalgarve.com/pt/blog/dia-de-natal-portugal-banho-burgau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.casasolarisalgarve.com/blog/christmas-day-portugal-burgau-swim/"/>
   </url>
   <url>
     <loc>https://www.casasolarisalgarve.com/pt/blog/onde-ficar-perto-de-lagos-praia-da-luz-burgau/</loc>
